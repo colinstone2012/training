@@ -12,7 +12,7 @@ Status: LOADED = media exists (vid/ videos, img/ stills) and fills the slot; WAI
 - **M1-07** — m1.html lesson 1.5 — `VIDEO - M1-07 plotter boot + waypoint set` — LOADED (video)
 - **M1-09** — m7.html lesson 7.3 — `STILLS - M1-09 bait board` — WAITING
 - **M1-10** — m1.html lesson 1.7 — `VIDEO - M1-10 cleats, lines, fenders detail` — LOADED (video)
-- **M1-11** — m1.html lesson 1.6 — `VIDEO - M1-11 gear locker pan` — LOADED (video)
+- **M1-11** — m1.html lesson 1.6 — `VIDEO - M1-11 safety gear locker` — LOADED (video; replaced take, 8 Dec)
 - **M2-01** — m2.html lesson 2.6 — `VIDEO - M2-01 lifejacket donning + child fit` — WAITING
 - **M2-02** — m2.html lesson 2.7 — `VIDEO - M2-02 the skipper's briefing` — WAITING
 - **M2-03** — m2.html lesson 2.5 — `VIDEO - M2-03 checklist on camera` — LOADED (video)
@@ -49,7 +49,7 @@ Status: LOADED = media exists (vid/ videos, img/ stills) and fills the slot; WAI
 - **M6-04** — m3.html lesson 3.5 — `STILLS - M6-04 equipment layout` — LOADED (stills)
 - **M6-05** — m3.html lesson 3.5 — `VIDEO - M6-05 flare demonstration` — WAITING
 - **M6N-01** — m6.html lesson 6.6 — `VIDEO - M6N-01 mooring pickup on camera` — WAITING (new slot)
-- **M7-02** — m8.html lesson 8.6 — `VIDEO - M7-02 staged MOB drill` — WAITING
+- **M7-02** — m8.html lesson 8.6 — `VIDEO - M7-02 staged MOB drill` — LOADED (video)
 - **M7-03** — m8.html lesson 8.3 — `VIDEO - M7-03 engine-fail response` — WAITING
 - **M7-04** — m8.html lesson 8.7 — `VIDEO - M7-04 grounding response` — WAITING
 - **M7N-01** — m7.html lesson 7.5 — `VIDEO - M7N-01 caulerpa: what it looks like and where it is` — WAITING (new slot)
@@ -111,7 +111,7 @@ Status: LOADED = media exists (vid/ videos, img/ stills) and fills the slot; WAI
 - **M6-05** — WAITING
 - **M6N-01** — WAITING (new slot)
 - **M7-01** — UNUSED ID
-- **M7-02** — WAITING
+- **M7-02** — LOADED (video)
 - **M7-03** — WAITING
 - **M7-04** — WAITING
 - **M7N-01** — WAITING (new slot)
