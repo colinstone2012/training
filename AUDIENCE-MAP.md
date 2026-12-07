@@ -19,7 +19,7 @@ Build switch: add class `no-club` to `<body>` to hide every marked block for a p
 | M9 (all) | Every lesson + intro | entirely club content (fuel dock, wash-down, check-out, defect reporting, trip report) |
 | finish | Practical session / Waka Ops sign-off block | club programme detail |
 
-M1: ALL lessons marked club (1.1, 1.3-1.7 + intro) except 1.2 "The engine & drive" which stays shared as the general outboard-basics section (per brief 4.2). M4.1 SBC RULE callout and M6.2 windlass/chain-counter/safety-clip li are marked. M9.2's fuel-dock electrics bullet carries [COLIN: confirm fuel-dock electrics SOP] pending the club answer.
+M1: ALL lessons marked club (1.1, 1.3-1.7 + intro) per brief 4.2; lesson 1.2 (The engine & drive) is SPLIT - the general outboard basics stay shared (what a kill cord does, tell-tale, trim up/down concept, steering check practice) and eight SF545-specific blocks are club-marked (Yamaha 115 HP para, kill-cord location, display-data clause, two-switch layout, bait-board clearance, steering para, both checks). Verified in-render: with body.no-club the shared text remains and the specific blocks hide. M4.1 SBC RULE callout and M6.2 windlass/chain-counter/safety-clip li are marked. M9.2's fuel-dock electrics bullet carries [COLIN: confirm fuel-dock electrics SOP] pending the club answer.
 
 Everything unmarked is shared seamanship (rules of the water, buoyage, weather, VHF basics, emergencies) and ships in the public build.
 

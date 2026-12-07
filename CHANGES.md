@@ -154,3 +154,7 @@ One real defect was caught by the audit and FIXED: lesson 8.11 had lost the 8-st
 - m1: wrapped as club content per brief 4.2 - all lessons + intro marked, 1.2 (The engine & drive) left shared as the outboard-basics exception; the fuel-para wrapper repaired to a clean <p>.
 - m9.2: the electrics-off bullet now carries [COLIN: confirm fuel-dock electrics SOP] instead of stating the unresolved rule as settled.
 - m8 collision lesson reference check: no stale "Lesson 7.9" ref present (the earlier report was from a stale copy); m8.2's Pan-Pan step is named in the ladder intro with the M3.1 refresher.
+
+## Post-audit repairs 2 (reviewer findings)
+
+- m1 lesson 1.2 split per the reviewer: general outboard basics stay shared; eight SF545-specific blocks (Yamaha 115 HP, kill-cord location, display data, two-switch trim layout, bait-board clearance, steering para, both knowledge checks) carry data-audience="club". Block-level wrappers use div (span+block is invalid HTML and silently unwrapped - caught by a live build-switch test). Build switch verified: no-club hides the specific blocks and keeps the shared text.
