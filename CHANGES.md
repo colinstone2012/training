@@ -175,3 +175,10 @@ Exact wording added in the three places: home page (under the course intro), eve
 
 ### Section C (practical checklist, quiz gate, version, acknowledge page, annual review) - DEFERRED per Colin
 Not built. The WakaOps data notes were NOT written either (they belong to section C).
+
+
+## Chart symbols + the 440 kg load rule (Colin's addendum, post-restructure)
+
+- Both SBC plotter reference sheets installed in M5.7 The chart: sheet 1 (chart-symbols.png, replaces the earlier graphic with the branded version) and sheet 2 (chart-symbols-2.png, marks/zones/seabed) with its own sub-heading.
+- The SF545's load rule added where people-on-board is taught: M1.1 (440 kg all-up, people + gear, VERIFY marker on the plate source) and a short clause in M2.6's lifejacket inventory li. Fuel's inclusion in the 440 kg figure is left to the VERIFY source.
+- Logged [VERIFY] items: the load rating (m1.1); the two new chart sheets need no claims.
