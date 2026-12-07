@@ -1,90 +1,97 @@
 # MEDIA-MAP.md - every media placeholder, where it lives now, and its status
 
-Status: LOADED = the media file exists in vid/ and fills the slot automatically; WAITING = Colin/Sam to supply the media (the club media slots are placeholders until then); UNUSED ID = a gap in the old numbering that is deliberately NOT filled.
+Status: LOADED = the media file exists (vid/ for videos, img/ for stills) and fills the slot automatically; WAITING = media to be supplied; UNUSED ID = old-numbering gaps deliberately not filled.
 
-- **M0-01** — m0.html lesson intro — `VIDEO - M0-01 welcome from the club`
-- **M1-01** — m1.html lesson 1.1 — `VIDEO - M1-01 slow walkaround`
-- **M1-01** — m1.html lesson intro — `VIDEO - M1-01 slow walkaround`
-- **M1-02** — m1.html lesson 1.1 — `VIDEO - M1-02 cockpit 360°`
-- **M1-03** — m1.html lesson 1.2 — `VIDEO - M1-03 engine start + kill cord`
-- **M1-03** — m4.html lesson 4.1 — `VIDEO - M1-03/04 refresher`
-- **M1-03** — m4.html lesson intro — `VIDEO - M1-03/04 refresher`
-- **M1-04** — m1.html lesson 1.2 — `VIDEO - M1-04 trim &amp; tilt demo`
-- **M1-05** — m1.html lesson 1.3 — `VIDEO - M1-05 fuel gauge + fuel dock fill`
-- **M1-06** — m1.html lesson 1.4 — `VIDEO - M1-06 battery switch panel`
-- **M1-07** — m1.html lesson 1.5 — `VIDEO - M1-07 plotter boot + waypoint set`
-- **M1-10** — m1.html lesson 1.7 — `VIDEO - M1-10 cleats, lines, fenders detail`
-- **M1-11** — m1.html lesson 1.6 — `VIDEO - M1-11 gear locker pan`
-- **M2-01** — m2.html lesson 2.6 — `VIDEO - M2-01 lifejacket donning + child fit`
-- **M2-02** — m2.html lesson 2.7 — `VIDEO - M2-02 the skipper's briefing`
-- **M2-03** — m2.html lesson 2.5 — `VIDEO - M2-03 checklist on camera`
-- **M2-04** — m2.html lesson 2.1 — `VIDEO - M2-04 marine forecast reading`
-- **M2-04** — m2.html lesson intro — `VIDEO - M2-04 marine forecast reading`
-- **M2-05** — m2.html lesson 2.8 — `VIDEO - M2-05 trip report filed in app`
-- **M2-08** — m2.html lesson 2.1 — `VIDEO - M2-08 app recording weather`
-- **M3-05** — m5.html lesson 5.10 — `STILLS - M3-05 flag cards + phonetic list`
-- **M3-06** — m7.html lesson 7.2 — `STILLS - M3-06 towing stills`
-- **M3-06** — m7.html lesson intro — `STILLS - M3-06 towing stills`
-- **M3-07** — m7.html lesson 7.4 — `STILLS - M3-07 reserve boundary + measure stick + official app`
-- **M3-09** — m5.html lesson 5.9 — `VIDEO - M3-09 Westhaven: heading out and coming home`
-- **M3-09** — m5.html lesson intro — `VIDEO - M3-09 Westhaven: heading out and coming home`
-- **M3-10** — m5.html lesson 5.9 — `VIDEO - M3-10 Half Moon Bay: heading out and coming home`
-- **M3-11** — m5.html lesson 5.9 — `VIDEO - M3-11 Gulf Harbour: heading out and coming home`
-- **M4-02** — m4.html lesson 4.2 — `VIDEO - M4-02 throttle bursts + pivot`
-- **M4-03** — m4.html lesson 4.5 — `VIDEO - M4-03 departing berth`
-- **M4-04** — m4.html lesson 4.4 — `VIDEO - M4-04 marina transit`
-- **M4-05** — m4.html lesson 4.3 — `VIDEO - M4-05 hold station`
-- **M4-06a** — m4.html lesson 4.9 — `VIDEO - M4-06a berth approach`
-- **M4-06b** — m4.html lesson 4.9 — `VIDEO - M4-06b securing`
-- **M4-07** — m4.html lesson 4.8 — `VIDEO - M4-07 pontoon alongside`
-- **M4-08** — m4.html lesson 4.6 — `VIDEO - M4-08 choppy-day run with trim demo`
-- **M5-01** — m6.html lesson 6.3 — `VIDEO - M5-01 anchorage selection overhead`
-- **M5-02** — m6.html lesson 6.2 — `VIDEO - M5-02 windlass + chain counter`
-- **M5-03** — m6.html lesson 6.4 — `VIDEO - M5-03 deploy + set`
-- **M5-05** — m6.html lesson 6.5 — `VIDEO - M5-05 retrieve + trip reset`
-- **M5-06** — m6.html lesson 6.1 — `VIDEO - M5-06 knot tutorial`
-- **M5-06** — m6.html lesson intro — `VIDEO - M5-06 knot tutorial`
-- **M5-07** — m6.html lesson 6.7 — `VIDEO - M5-07 beach approach`
-- **M6-01** — m3.html lesson 3.1 — `VIDEO - M6-01 VHF controls + squelch`
-- **M6-01** — m3.html lesson intro — `VIDEO - M6-01 VHF controls + squelch`
-- **M6-02** — m3.html lesson 3.1 — `VIDEO - M6-02 scripted Mayday`
-- **M6-02** — m8.html lesson 8.2 — `VIDEO - M6-02 refresher`
-- **M6-02** — m8.html lesson intro — `VIDEO - M6-02 refresher`
-- **M6-03** — m3.html lesson 3.2 — `VIDEO - M6-03 EPIRB locate/show`
-- **M6-04** — m3.html lesson 3.3 — `VIDEO - M6-04 grab bag laid out`
-- **M6-05** — m3.html lesson 3.3 — `VIDEO - M6-05 flare demonstration`
-- **M7-02** — m8.html lesson 8.5 — `VIDEO - M7-02 staged MOB drill`
-- **M7-03** — m8.html lesson 8.3 — `VIDEO - M7-03 engine-fail response`
-- **M7-04** — m8.html lesson 8.6 — `VIDEO - M7-04 grounding response`
-- **M7N-01** — m7.html lesson 7.5 — `VIDEO - M7N-01 caulerpa: what it looks like and where it is`
-- **M7N-02** — m7.html lesson 7.6 — `VIDEO - M7N-02 dolphins off the bow — how to behave`
-- **M7N-03** — m7.html lesson 7.7 — `VIDEO - M7N-03 plotting a route on the SF545 plotter`
-- **M7N-04** — m7.html lesson 7.8 — `VIDEO - M7N-04 crew care on the water`
+- **M0-01** — m0.html lesson intro — `VIDEO - M0-01 welcome from the club` — LOADED (stills)
+- **M1-01** — m1.html lesson 1.1 — `VIDEO - M1-01 slow walkaround` — LOADED (video)
+- **M1-01** — m1.html lesson intro — `VIDEO - M1-01 slow walkaround` — LOADED (video)
+- **M1-02** — m1.html lesson 1.1 — `VIDEO - M1-02 cockpit 360°` — LOADED (video)
+- **M1-03** — m1.html lesson 1.2 — `VIDEO - M1-03 engine start + kill cord` — LOADED (video)
+- **M1-03** — m4.html lesson 4.1 — `VIDEO - M1-03/04 refresher` — LOADED (video)
+- **M1-03** — m4.html lesson intro — `VIDEO - M1-03/04 refresher` — LOADED (video)
+- **M1-04** — m1.html lesson 1.2 — `VIDEO - M1-04 trim &amp; tilt demo` — WAITING
+- **M1-05** — m1.html lesson 1.3 — `VIDEO - M1-05 fuel gauge + fuel dock fill` — WAITING
+- **M1-06** — m1.html lesson 1.4 — `VIDEO - M1-06 battery switch panel` — LOADED (video)
+- **M1-07** — m1.html lesson 1.5 — `VIDEO - M1-07 plotter boot + waypoint set` — LOADED (video)
+- **M1-09** — m7.html lesson 7.3 — `STILLS - M1-09 bait board` — WAITING
+- **M1-10** — m1.html lesson 1.7 — `VIDEO - M1-10 cleats, lines, fenders detail` — LOADED (video)
+- **M1-11** — m1.html lesson 1.6 — `VIDEO - M1-11 gear locker pan` — LOADED (video)
+- **M2-01** — m2.html lesson 2.6 — `VIDEO - M2-01 lifejacket donning + child fit` — WAITING
+- **M2-02** — m2.html lesson 2.7 — `VIDEO - M2-02 the skipper's briefing` — WAITING
+- **M2-03** — m2.html lesson 2.5 — `VIDEO - M2-03 checklist on camera` — LOADED (video)
+- **M2-04** — m2.html lesson 2.1 — `VIDEO - M2-04 marine forecast reading` — LOADED (video)
+- **M2-04** — m2.html lesson intro — `VIDEO - M2-04 marine forecast reading` — LOADED (video)
+- **M2-05** — m2.html lesson 2.8 — `VIDEO - M2-05 trip report filed in app` — WAITING
+- **M2-08** — m2.html lesson 2.1 — `VIDEO - M2-08 app recording weather` — WAITING
+- **M3-05** — m5.html lesson 5.10 — `STILLS - M3-05 flag cards + phonetic list` — WAITING
+- **M3-06** — m7.html lesson 7.2 — `STILLS - M3-06 towing stills` — WAITING
+- **M3-06** — m7.html lesson intro — `STILLS - M3-06 towing stills` — WAITING
+- **M3-07** — m7.html lesson 7.4 — `STILLS - M3-07 reserve boundary + measure stick + official app` — LOADED (stills)
+- **M3-09** — m5.html lesson 5.9 — `VIDEO - M3-09 Westhaven: heading out and coming home` — LOADED (video)
+- **M3-09** — m5.html lesson intro — `VIDEO - M3-09 Westhaven: heading out and coming home` — LOADED (video)
+- **M3-10** — m5.html lesson 5.9 — `VIDEO - M3-10 Half Moon Bay: heading out and coming home` — LOADED (video)
+- **M3-11** — m5.html lesson 5.9 — `VIDEO - M3-11 Gulf Harbour: heading out and coming home` — LOADED (video)
+- **M4-02** — m4.html lesson 4.2 — `VIDEO - M4-02 throttle bursts + pivot` — WAITING
+- **M4-03** — m4.html lesson 4.5 — `VIDEO - M4-03 departing berth` — WAITING
+- **M4-04** — m4.html lesson 4.4 — `VIDEO - M4-04 marina transit` — WAITING
+- **M4-05** — m4.html lesson 4.3 — `VIDEO - M4-05 hold station` — WAITING
+- **M4-06a** — m4.html lesson 4.9 — `VIDEO - M4-06a berth approach` — WAITING
+- **M4-06b** — m4.html lesson 4.9 — `VIDEO - M4-06b securing` — WAITING
+- **M4-07** — m4.html lesson 4.8 — `VIDEO - M4-07 pontoon alongside` — WAITING
+- **M4-08** — m4.html lesson 4.6 — `VIDEO - M4-08 choppy-day run with trim demo` — WAITING
+- **M5-01** — m6.html lesson 6.3 — `VIDEO - M5-01 anchorage selection overhead` — WAITING
+- **M5-02** — m6.html lesson 6.2 — `VIDEO - M5-02 windlass + chain counter` — WAITING
+- **M5-03** — m6.html lesson 6.4 — `VIDEO - M5-03 deploy + set` — WAITING
+- **M5-05** — m6.html lesson 6.5 — `VIDEO - M5-05 retrieve + trip reset` — WAITING
+- **M5-06** — m6.html lesson 6.1 — `VIDEO - M5-06 knot tutorial` — LOADED (video)
+- **M5-06** — m6.html lesson intro — `VIDEO - M5-06 knot tutorial` — LOADED (video)
+- **M5-07** — m6.html lesson 6.7 — `VIDEO - M5-07 beach approach` — WAITING
+- **M6-01** — m3.html lesson 3.1 — `VIDEO - M6-01 VHF controls + squelch` — WAITING
+- **M6-01** — m3.html lesson intro — `VIDEO - M6-01 VHF controls + squelch` — WAITING
+- **M6-02** — m3.html lesson 3.1 — `VIDEO - M6-02 scripted Mayday` — WAITING
+- **M6-02** — m8.html lesson 8.2 — `VIDEO - M6-02 refresher` — WAITING
+- **M6-02** — m8.html lesson intro — `VIDEO - M6-02 refresher` — WAITING
+- **M6-03** — m3.html lesson 3.2 — `VIDEO - M6-03 EPIRB locate/show` — WAITING
+- **M6-04** — m3.html lesson 3.3 — `VIDEO - M6-04 grab bag laid out` — WAITING
+- **M6-05** — m3.html lesson 3.3 — `VIDEO - M6-05 flare demonstration` — WAITING
+- **M7-02** — m8.html lesson 8.5 — `VIDEO - M7-02 staged MOB drill` — WAITING
+- **M7-03** — m8.html lesson 8.3 — `VIDEO - M7-03 engine-fail response` — WAITING
+- **M7-04** — m8.html lesson 8.6 — `VIDEO - M7-04 grounding response` — WAITING
+- **M7N-01** — m7.html lesson 7.5 — `VIDEO - M7N-01 caulerpa: what it looks like and where it is` — WAITING (new slot)
+- **M7N-02** — m7.html lesson 7.6 — `VIDEO - M7N-02 dolphins off the bow — how to behave` — WAITING (new slot)
+- **M7N-03** — m7.html lesson 7.7 — `VIDEO - M7N-03 plotting a route on the SF545 plotter` — WAITING (new slot)
+- **M7N-04** — m7.html lesson 7.8 — `VIDEO - M7N-04 crew care on the water` — WAITING (new slot)
+- **M9N-01** — m9.html lesson 9.2 — `VIDEO - M9N-01 fuel dock fill on camera` — WAITING (new slot)
+- **M9N-01** — m9.html lesson intro — `VIDEO - M9N-01 fuel dock fill on camera` — WAITING (new slot)
+- **M9N-02** — m9.html lesson 9.4 — `VIDEO - M9N-02 wash-down walkthrough` — WAITING (new slot)
+- **M9N-03** — m9.html lesson 9.5 — `VIDEO - M9N-03 check-out in the app` — WAITING (new slot)
 
-## Status
+## Status summary
 
-- **M0-01** — WAITING
-- **M1-01** — LOADED
-- **M1-02** — LOADED
-- **M1-03** — LOADED
+- **M0-01** — LOADED (stills)
+- **M1-01** — LOADED (video)
+- **M1-02** — LOADED (video)
+- **M1-03** — LOADED (video)
 - **M1-04** — WAITING
 - **M1-05** — WAITING
-- **M1-06** — LOADED
-- **M1-07** — LOADED
-- **M1-10** — LOADED
-- **M1-11** — LOADED
+- **M1-06** — LOADED (video)
+- **M1-07** — LOADED (video)
+- **M1-08** — UNUSED ID
+- **M1-09** — WAITING
+- **M1-10** — LOADED (video)
+- **M1-11** — LOADED (video)
 - **M2-01** — WAITING
 - **M2-02** — WAITING
-- **M2-03** — LOADED
-- **M2-04** — LOADED
+- **M2-03** — LOADED (video)
+- **M2-04** — LOADED (video)
 - **M2-05** — WAITING
 - **M2-08** — WAITING
 - **M3-05** — WAITING
 - **M3-06** — WAITING
-- **M3-07** — WAITING
-- **M3-09** — LOADED
-- **M3-10** — LOADED
-- **M3-11** — LOADED
+- **M3-07** — LOADED (stills)
+- **M3-09** — LOADED (video)
+- **M3-10** — LOADED (video)
+- **M3-11** — LOADED (video)
 - **M4-02** — WAITING
 - **M4-03** — WAITING
 - **M4-04** — WAITING
@@ -96,14 +103,16 @@ Status: LOADED = the media file exists in vid/ and fills the slot automatically;
 - **M5-01** — WAITING
 - **M5-02** — WAITING
 - **M5-03** — WAITING
+- **M5-04** — UNUSED ID
 - **M5-05** — WAITING
-- **M5-06** — LOADED
+- **M5-06** — LOADED (video)
 - **M5-07** — WAITING
 - **M6-01** — WAITING
 - **M6-02** — WAITING
 - **M6-03** — WAITING
 - **M6-04** — WAITING
 - **M6-05** — WAITING
+- **M7-01** — UNUSED ID
 - **M7-02** — WAITING
 - **M7-03** — WAITING
 - **M7-04** — WAITING
@@ -111,6 +120,6 @@ Status: LOADED = the media file exists in vid/ and fills the slot automatically;
 - **M7N-02** — WAITING (new slot)
 - **M7N-03** — WAITING (new slot)
 - **M7N-04** — WAITING (new slot)
-- **M1-08** — UNUSED ID (gap in the old numbering; deliberately not filled)
-- **M5-04** — UNUSED ID (gap in the old numbering; deliberately not filled)
-- **M7-01** — UNUSED ID (gap in the old numbering; deliberately not filled)
+- **M9N-01** — WAITING (new slot)
+- **M9N-02** — WAITING (new slot)
+- **M9N-03** — WAITING (new slot)
