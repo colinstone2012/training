@@ -184,3 +184,4 @@ Not built. The WakaOps data notes were NOT written either (they belong to sectio
 - Logged [VERIFY] items: the load rating (m1.1); the two new chart sheets need no claims.
 
 - The chart sheets' raster rules (no anchoring over cables, no fishing in reserves/prohibited areas, drying-height timing) carry an adjacent [VERIFY] note covering MPI/DOC/bylaw sources - the artwork's claims are part of the course.
+- M2.6's what's-on-board para (jacket counts, port-seat stowage, 6 persons, 440 kg) is club-marked; the 440 kg claim there carries its own [VERIFY] marker. The shared lifejacket rule and fitting teaching stay public.
