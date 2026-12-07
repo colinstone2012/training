@@ -45,7 +45,7 @@ Status: LOADED = media exists (vid/ videos, img/ stills) and fills the slot; WAI
 - **M6-01** — m3.html lesson 3.1 — `VIDEO - M6-01 VHF controls + squelch` — WAITING
 - **M6-02** — m3.html lesson 3.1 — `VIDEO - M6-02 scripted Mayday` — WAITING
 - **M6-02** — m8.html lesson 8.2 — `VIDEO - M6-02 refresher` — WAITING
-- **M6-03** — m3.html lesson 3.4 — `VIDEO - M6-03 EPIRB locate/show` — WAITING
+- **M6-03** — m3.html lesson 3.4 — `VIDEO - M6-03 EPIRB locate/show` — LOADED (video)
 - **M6-04** — m3.html lesson 3.5 — `STILLS - M6-04 equipment layout` — LOADED (stills)
 - **M6-05** — m3.html lesson 3.5 — `VIDEO - M6-05 flare demonstration` — WAITING
 - **M6N-01** — m6.html lesson 6.6 — `VIDEO - M6N-01 mooring pickup on camera` — WAITING (new slot)
@@ -106,7 +106,7 @@ Status: LOADED = media exists (vid/ videos, img/ stills) and fills the slot; WAI
 - **M5-07** — WAITING
 - **M6-01** — WAITING
 - **M6-02** — WAITING
-- **M6-03** — WAITING
+- **M6-03** — LOADED (video)
 - **M6-04** — LOADED (stills)
 - **M6-05** — WAITING
 - **M6N-01** — WAITING (new slot)
