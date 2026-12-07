@@ -158,3 +158,20 @@ One real defect was caught by the audit and FIXED: lesson 8.11 had lost the 8-st
 ## Post-audit repairs 2 (reviewer findings)
 
 - m1 lesson 1.2 split per the reviewer: general outboard basics stay shared; eight SF545-specific blocks (Yamaha 115 HP, kill-cord location, display data, two-switch trim layout, bait-board clearance, steering para, both knowledge checks) carry data-audience="club". Block-level wrappers use div (span+block is invalid HTML and silently unwrapped - caught by a live build-switch test). Build switch verified: no-club hides the specific blocks and keeps the shared text.
+
+## Addendum 1: content gaps & assessment (section C deferred per Colin)
+
+### New lessons
+- M3.2 "Giving your position" (M3N-01 slot): plotter lat/long read correctly over the radio + the landmark fallback; the VHF lesson's Mayday note links to it; practice prompt included.
+- M3.3 "Do I need a radio licence?": certificate required for routine VHF (Trip Reports), anyone may use it in an emergency [VERIFY: Maritime NZ / Coastguard]; club call signs noted.
+- M3 old lessons renumbered 3.4 EPIRB, 3.5 Flares, 3.6 Fire, 3.7 Coastguard; m8's m3 refresher anchors and texts updated to match (Pan-Pan 3.1, EPIRB 3.4, contacts 3.7, extinguisher 3.6). Meta: 52 minutes.
+- M2.1 gains an "Auckland's local weather" section (sea breeze, funnelling, afternoon build-up, barometer trend) with M2N-01 and [COLIN: local examples]. Meta: 68 minutes.
+- M4.7 "Plotter down: getting home" (M4N-01): landmark/transit steering, compass basics, phone app backup, when to slow/call; old lessons renumbered 4.8-4.10 and m9's berthing anchor updated. Meta: 71 minutes.
+- M6.6 gains the numbered "Picking up a mooring" procedure (M6N-01) ahead of the existing etiquette text. Meta: 63 minutes.
+- M8.5 "Towing another boat" (M8N-01) after Being towed: help vs call, passing the line, bridle, tow length/speed, alongside; DANGER callout "never stand in line with a towline under load"; [VERIFY] on the towing-authority claim. M8.6-8.13 renumbered (MOB gains the "After the pickup" section: cold shock, hypothermia, horizontal positioning, delayed effects, medical link to 8.8). Meta: 68 minutes.
+
+### Not-a-qualification statement (brief B)
+Exact wording added in the three places: home page (under the course intro), every module footer, finish.html footer. Logged [VERIFY: legal review] - Colin to have the wording reviewed.
+
+### Section C (practical checklist, quiz gate, version, acknowledge page, annual review) - DEFERRED per Colin
+Not built. The WakaOps data notes were NOT written either (they belong to section C).
