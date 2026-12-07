@@ -67,6 +67,24 @@ footer{background:var(--navydeep);color:rgba(255,255,255,.85);text-align:center;
 footer .tag{font-family:'Hanken Grotesk',sans-serif;font-size:18px;color:#fff;margin-bottom:6px}
 footer .tag em{font-style:normal;color:var(--gold)}
 footer .fine{font-family:'Space Mono',ui-monospace,monospace;font-size:10.5px;color:rgba(255,255,255,.55);margin-top:8px}
+.markbar{background:var(--navy);color:#fff;padding:9px 14px;border-radius:3px 9px 0 0;font-family:'Hanken Grotesk','DM Sans',sans-serif;font-weight:700;font-size:14.5px}
+.markbar small{display:block;font-family:'Space Mono',ui-monospace,monospace;font-weight:400;font-size:10px;letter-spacing:.06em;color:var(--gold);margin-top:2px}
+.markgrid{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin:11px 0}
+@media(max-width:560px){.markgrid{grid-template-columns:1fr}}
+.mark-card{border:1px solid var(--surfacesec);border-radius:2px 9px 2px 9px;overflow:hidden;background:#FFFEF2}
+.mark-art{background:#EAE3D2;padding:4px 10px 0}
+.mark-art svg{display:block;width:100%;height:auto}
+.mark-body{padding:9px 12px 11px}
+.mark-title{font-family:'Hanken Grotesk','DM Sans',sans-serif;font-weight:800;font-size:14.5px;color:var(--navy);display:flex;align-items:center;gap:7px;margin-bottom:5px}
+.mark-swatch{width:12px;height:12px;border-radius:2.5px;flex:0 0 auto;display:inline-block}
+.mark-spec{display:grid;grid-template-columns:76px 1fr;column-gap:8px;row-gap:2px;font-size:12.6px;line-height:1.42}
+.mark-spec dt{font-family:'Space Mono',ui-monospace,monospace;font-size:9.5px;letter-spacing:.09em;color:var(--muted);padding-top:2px}
+.mark-spec dd{margin:0}
+.mark-note{background:var(--surfacemuted);border-left:3px solid var(--gold);padding:6px 10px;font-size:12.6px;margin-top:8px;border-radius:0 2px 2px 0}
+.mark-foot{font-size:12.5px;color:var(--muted);margin:9px 0 0}
+.clocktrick{background:var(--navy);color:#fff;padding:13px 16px;border-radius:3px 10px 3px 10px;margin:12px 0;font-size:13.5px;line-height:1.55}
+.clocktrick .ct-tag{font-family:'Space Mono',ui-monospace,monospace;font-size:10px;letter-spacing:.1em;color:var(--gold);display:block;margin-bottom:4px}
+.clocktrick strong{color:var(--gold)}
 hr{border:none;border-top:1px solid var(--surfacesec);margin:14px 0}
 @media(max-width:640px){
 nav.toc{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;padding:8px 12px;scrollbar-width:none}
@@ -140,182 +158,202 @@ h1{font-size:30px}
   <text x="10" y="372" font-size="11" fill="#3E4A54">Also 5 kn: within 200 m of a dive flag, whenever anyone aboard is hanging over the side, and when towing someone. Marinas are all structures — 5 kn throughout.</text>
   <text x="10" y="390" font-size="11" fill="#3E4A54">5 kn ≈ walking pace. Getting it wrong costs $200 and the harbour patrol does check.</text>
 </svg></div></section><section class="lesson" id="m3-3-3"><h2>Lesson 3.3 — Who goes first: power meets power <span class="mins">≈ 9 min</span></h2><div class="slot"><span class="slot-tag">&#187;&#187; CLUB MEDIA SLOT</span><span class="slot-body">VIDEO - M3-01b crossing diagram from the helm</span></div>
-<p>When two engine boats come together, one <strong>gives way</strong> (lets the other go first — slow down and pass behind) and the other <strong>keeps going</strong>. Three situations:</p>
-<p><strong>Coming in from the side:</strong> if the other boat is on your <strong>right</strong>, you give way. Slow down and pass behind them.</p><div class="svgwrap"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 360" class="diagram">
+<p>When two engine boats come together, one <strong>gives way</strong> (lets the other go first — slow down and pass behind) and the other <strong>keeps going</strong>. First, learn to <strong>read where the other boat is</strong> — every boat wears the same three zones:</p><div class="svgwrap"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 430" class="diagram">
   <defs>
-  <marker id="cxR" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" refX="11" refY="6.5" orient="auto"><path d="M0,0 L13,6.5 L0,13 Z" fill="#B03A2E"/></marker>
-  <marker id="cxG" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" refX="11" refY="6.5" orient="auto"><path d="M0,0 L13,6.5 L0,13 Z" fill="#3E6E8C"/></marker>
-  <marker id="cxK" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 Z" fill="#8A8378"/></marker>
-  <g id="cxboatY">
-    <rect x="-4" y="28" width="8" height="9" rx="1.5" fill="#0F1D2B"/>
-    <path d="M0,-38 C7,-34 13,-26 14,-12 C14.8,0 14,18 12,28 L-12,28 C-14,18 -14.8,0 -14,-12 C-13,-26 -7,-34 0,-38 Z" fill="#1A2A3A"/>
-    <path d="M0,-30 C5.5,-27 10,-20 10.5,-10 C11,2 10.5,16 9,24 L-9,24 C-10.5,16 -11,2 -10.5,-10 C-10,-20 -5.5,-27 0,-30 Z" fill="#DDE3E8"/>
-    <path d="M-8,-8 Q0,-3 8,-8" stroke="#9FB4C4" stroke-width="1.6" fill="none"/>
-    <circle cx="0" cy="1" r="3" fill="#14120E" opacity="0.85"/>
-    <rect x="-8" y="9" width="6.5" height="9" rx="2" fill="#C9CFD4"/>
-    <rect x="1.5" y="9" width="6.5" height="9" rx="2" fill="#C9CFD4"/>
-    <circle cx="-12.6" cy="-15" r="3.2" fill="#B03A2E"/>
-    <circle cx="12.6" cy="-15" r="3.2" fill="#1F7A44"/>
-  </g>
-  <g id="cxboatT">
-    <rect x="-4" y="28" width="8" height="9" rx="1.5" fill="#27465C"/>
-    <path d="M0,-38 C7,-34 13,-26 14,-12 C14.8,0 14,18 12,28 L-12,28 C-14,18 -14.8,0 -14,-12 C-13,-26 -7,-34 0,-38 Z" fill="#3E6E8C"/>
-    <path d="M0,-30 C5.5,-27 10,-20 10.5,-10 C11,2 10.5,16 9,24 L-9,24 C-10.5,16 -11,2 -10.5,-10 C-10,-20 -5.5,-27 0,-30 Z" fill="#D8E2E8"/>
-    <path d="M-8,-8 Q0,-3 8,-8" stroke="#B7C9D4" stroke-width="1.6" fill="none"/>
-    <circle cx="0" cy="1" r="3" fill="#14120E" opacity="0.85"/>
-    <rect x="-8" y="9" width="6.5" height="9" rx="2" fill="#C9CFD4"/>
-    <rect x="1.5" y="9" width="6.5" height="9" rx="2" fill="#C9CFD4"/>
-    <circle cx="-12.6" cy="-15" r="3.2" fill="#B03A2E"/>
-    <circle cx="12.6" cy="-15" r="3.2" fill="#1F7A44"/>
+  <marker id="z1a" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#14120E"/></marker>
+  <g id="z1boat">
+    <path d="M0,-165 A165,165 0 0 0 0,165 Z" fill="#B03A2E" opacity="0.3"/>
+    <path d="M0,-165 A165,165 0 0 1 0,165 Z" fill="#1F7A44" opacity="0.3"/>
+    <path d="M143,82 A165,165 0 0 1 -143,82 Z" fill="#8A8378" opacity="0.42"/>
+    <rect x="-6" y="42" width="12" height="14" rx="2" fill="#0F1D2B"/>
+    <path d="M0,-58 C10,-52 20,-40 21,-18 C22,0 21,27 18,42 L-18,42 C-21,27 -22,0 -21,-18 C-20,-40 -10,-52 0,-58 Z" fill="#1A2A3A"/>
+    <path d="M0,-46 C8,-41 15,-31 15.5,-15 C16,0 15.5,24 13,37 L-13,37 C-15,24 -16,0 -15.5,-15 C-15,-31 -8,-41 0,-46 Z" fill="#DDE3E8"/>
+    <circle cx="-18.6" cy="-22" r="4.4" fill="#B03A2E"/>
+    <circle cx="18.6" cy="-22" r="4.4" fill="#1F7A44"/>
   </g></defs>
-  <rect width="640" height="360" fill="#EFEAE0"/>
-  <text x="10" y="24" font-size="13.5" font-weight="bold" fill="#14120E">CROSSING — other boat on your STARBOARD side: you give way</text>
-
-  <g transform="translate(555,150) rotate(-90)"><use xlink:href="#cxboatT" href="#cxboatT"/></g>
-  <path d="M495,150 L428,150" stroke="#3E6E8C" stroke-width="3" fill="none" marker-end="url(#cxG)"/>
-  <text x="435" y="118" font-size="11" fill="#3E6E8C" text-anchor="middle">THEM — stand on, holds course &amp; speed</text>
-  <text x="462" y="205" font-size="10.5" fill="#8A3A2E">you see her red side</text>
-
-  <g stroke="#B03A2E" stroke-width="2.4"><line x1="342" y1="142" x2="358" y2="158"/><line x1="358" y1="142" x2="342" y2="158"/></g>
-  <text x="350" y="176" font-size="10.5" fill="#8A3A2E" text-anchor="middle">if nobody acts — collision</text>
-
-  <g transform="translate(205,295) rotate(45)"><use xlink:href="#cxboatY" href="#cxboatY"/></g>
-  <text x="128" y="336" font-size="11.5" font-weight="bold" fill="#14120E">YOU (give way)</text>
-
-  <path d="M230,274 C305,246 395,258 465,282 C520,300 572,282 592,232 C600,206 602,172 598,146" stroke="#B03A2E" stroke-width="3" fill="none" stroke-dasharray="8 6" marker-end="url(#cxR)"/>
-  <text x="325" y="322" font-size="12" font-weight="bold" fill="#B03A2E">turn right early &amp; big — pass ASTERN</text>
-
-  <line x1="228" y1="286" x2="556" y2="168" stroke="#8A8378" stroke-width="1.3" stroke-dasharray="3 5"/>
-  <text x="240" y="224" font-size="10.5" fill="#6B6458">steady bearing + closing = risk</text>
-
-  <text x="10" y="352" font-size="11" fill="#3E4A54">Rule 15: the give-way boat slows and turns right, early and big, passing astern. The stand-on boat holds course and speed.</text>
+  <rect width="640" height="430" fill="#EFEAE0"/>
+  <text x="10" y="24" font-size="13.5" font-weight="bold" fill="#14120E">YOUR ZONES — read where the other boat is</text>
+  <text x="10" y="44" font-size="10.8" fill="#3E4A54">Every boat has a red (port) side, a green (starboard) side and a grey stern zone behind.</text>
+  <g transform="translate(320,232)"><use xlink:href="#z1boat" href="#z1boat"/></g>
+  <line x1="320" y1="60" x2="320" y2="34" stroke="#14120E" stroke-width="2.4" marker-end="url(#z1a)"/>
+  <text x="334" y="42" font-size="11" font-weight="bold" fill="#14120E">DEAD AHEAD</text>
+  <text x="40" y="122" font-size="12" font-weight="bold" fill="#B03A2E">PORT (left)</text>
+  <text x="40" y="142" font-size="11" fill="#3E4A54">Boat in your RED zone:</text>
+  <text x="40" y="158" font-size="11" fill="#3E4A54">it gives way.</text>
+  <text x="40" y="176" font-size="11.5" font-weight="bold" fill="#14120E">You STAND ON.</text>
+  <text x="600" y="122" font-size="12" font-weight="bold" fill="#1F7A44" text-anchor="end">STARBOARD (right)</text>
+  <text x="600" y="142" font-size="11" fill="#3E4A54" text-anchor="end">Boat in your GREEN zone:</text>
+  <text x="600" y="160" font-size="11.5" font-weight="bold" fill="#14120E" text-anchor="end">YOU GIVE WAY.</text>
+  <text x="600" y="176" font-size="11" fill="#3E4A54" text-anchor="end">Slow, turn right, pass behind.</text>
+  <text x="320" y="420" font-size="11" fill="#3E4A54" text-anchor="middle"><tspan font-weight="bold" fill="#14120E">STERN ZONE</tspan> — a boat back here is overtaking you and must keep clear.</text>
 </svg></div>
-<p><strong>Head-on:</strong> both boats turn to the <strong>right</strong> and pass left-side to left-side.</p><div class="svgwrap"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 330" class="diagram">
+<p><strong>Coming in from the side:</strong> if the other boat is on your <strong>right</strong>, you give way. Slow down and pass behind them.</p><div class="svgwrap"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 430" class="diagram">
   <defs>
-  <marker id="hoR" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" refX="11" refY="6.5" orient="auto"><path d="M0,0 L13,6.5 L0,13 Z" fill="#B03A2E"/></marker>
-  <marker id="hoG" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" refX="11" refY="6.5" orient="auto"><path d="M0,0 L13,6.5 L0,13 Z" fill="#3E6E8C"/></marker>
-  <marker id="hoK" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 Z" fill="#8A8378"/></marker>
-  <g id="hoboatY">
+  <marker id="z2r" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" refX="11" refY="6.5" orient="auto"><path d="M0,0 L13,6.5 L0,13 Z" fill="#B03A2E"/></marker>
+  <marker id="z2g" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" refX="11" refY="6.5" orient="auto"><path d="M0,0 L13,6.5 L0,13 Z" fill="#3E6E8C"/></marker>
+  <g id="z2A">
+    <path d="M0,0 L0,-62 A62,62 0 0 0 -62,0 Z" fill="#B03A2E" opacity="0.3"/>
+    <path d="M0,0 L0,-62 A62,62 0 0 1 62,0 Z" fill="#1F7A44" opacity="0.3"/>
     <rect x="-4" y="28" width="8" height="9" rx="1.5" fill="#0F1D2B"/>
     <path d="M0,-38 C7,-34 13,-26 14,-12 C14.8,0 14,18 12,28 L-12,28 C-14,18 -14.8,0 -14,-12 C-13,-26 -7,-34 0,-38 Z" fill="#1A2A3A"/>
     <path d="M0,-30 C5.5,-27 10,-20 10.5,-10 C11,2 10.5,16 9,24 L-9,24 C-10.5,16 -11,2 -10.5,-10 C-10,-20 -5.5,-27 0,-30 Z" fill="#DDE3E8"/>
-    <path d="M-8,-8 Q0,-3 8,-8" stroke="#9FB4C4" stroke-width="1.6" fill="none"/>
-    <circle cx="0" cy="1" r="3" fill="#14120E" opacity="0.85"/>
-    <rect x="-8" y="9" width="6.5" height="9" rx="2" fill="#C9CFD4"/>
-    <rect x="1.5" y="9" width="6.5" height="9" rx="2" fill="#C9CFD4"/>
     <circle cx="-12.6" cy="-15" r="3.2" fill="#B03A2E"/>
     <circle cx="12.6" cy="-15" r="3.2" fill="#1F7A44"/>
   </g>
-  <g id="hoboatT">
+  <g id="z2B">
+    <path d="M0,0 L0,-62 A62,62 0 0 0 -62,0 Z" fill="#B03A2E" opacity="0.3"/>
+    <path d="M0,0 L0,-62 A62,62 0 0 1 62,0 Z" fill="#1F7A44" opacity="0.3"/>
     <rect x="-4" y="28" width="8" height="9" rx="1.5" fill="#27465C"/>
     <path d="M0,-38 C7,-34 13,-26 14,-12 C14.8,0 14,18 12,28 L-12,28 C-14,18 -14.8,0 -14,-12 C-13,-26 -7,-34 0,-38 Z" fill="#3E6E8C"/>
     <path d="M0,-30 C5.5,-27 10,-20 10.5,-10 C11,2 10.5,16 9,24 L-9,24 C-10.5,16 -11,2 -10.5,-10 C-10,-20 -5.5,-27 0,-30 Z" fill="#D8E2E8"/>
-    <path d="M-8,-8 Q0,-3 8,-8" stroke="#B7C9D4" stroke-width="1.6" fill="none"/>
-    <circle cx="0" cy="1" r="3" fill="#14120E" opacity="0.85"/>
-    <rect x="-8" y="9" width="6.5" height="9" rx="2" fill="#C9CFD4"/>
-    <rect x="1.5" y="9" width="6.5" height="9" rx="2" fill="#C9CFD4"/>
     <circle cx="-12.6" cy="-15" r="3.2" fill="#B03A2E"/>
     <circle cx="12.6" cy="-15" r="3.2" fill="#1F7A44"/>
   </g></defs>
-  <rect width="640" height="330" fill="#EFEAE0"/>
-  <text x="10" y="24" font-size="13.5" font-weight="bold" fill="#14120E">HEAD-ON — both alter to starboard and pass port-to-port</text>
-  <text x="10" y="52" font-size="11" fill="#8A3A2E">Seeing red + green together = you're looking at their front: head-on.</text>
-
-  <g transform="translate(255,95) rotate(180)"><use xlink:href="#hoboatT" href="#hoboatT"/></g>
-  <text x="300" y="80" font-size="11" fill="#3E6E8C">THEM — heading down</text>
-
-  <g transform="translate(245,235)"><use xlink:href="#hoboatY" href="#hoboatY"/></g>
-  <text x="245" y="292" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#14120E">YOU</text>
-
-  <path d="M258,198 C300,164 340,154 380,147" stroke="#B03A2E" stroke-width="3" fill="none" stroke-dasharray="8 6" marker-end="url(#hoR)"/>
-  <text x="315" y="140" font-size="11.5" font-weight="bold" fill="#B03A2E">YOU turn right…</text>
-
-  <path d="M242,132 C200,164 160,174 120,181" stroke="#B03A2E" stroke-width="3" fill="none" stroke-dasharray="8 6" marker-end="url(#hoR)"/>
-  <text x="150" y="205" font-size="11.5" font-weight="bold" fill="#B03A2E">…THEM turns right too (her right)</text>
-
-  <text x="478" y="150" font-size="12" font-weight="bold" fill="#14120E">pass port-to-port</text>
-  <text x="486" y="165" font-size="10.5" fill="#3E4A54">(red light to red light)</text>
-
-  <text x="10" y="316" font-size="11" fill="#3E4A54">Rule 14: neither boat is stand-on. Both turn to starboard — early and big.</text>
+  <rect width="640" height="430" fill="#EFEAE0"/>
+  <text x="10" y="24" font-size="13.5" font-weight="bold" fill="#14120E">CROSSING — the boat on your RIGHT goes first</text>
+  <text x="10" y="44" font-size="10.8" fill="#3E4A54">B is in your green zone, so you (A) give way.</text>
+  <g transform="translate(468,140) rotate(-90)"><use xlink:href="#z2B" href="#z2B"/></g>
+  <path d="M422,140 L205,140" stroke="#3E6E8C" stroke-width="2.6" stroke-dasharray="8 6" fill="none" marker-end="url(#z2g)"/>
+  <rect x="393" y="176" width="150" height="26" rx="13" fill="#EAB965"/>
+  <text x="468" y="193" font-size="12.5" font-weight="bold" fill="#14120E" text-anchor="middle">B &#183; STAND ON</text>
+  <text x="468" y="220" font-size="10.8" fill="#3E4A54" text-anchor="middle">B: hold your course and speed.</text>
+  <g transform="translate(190,300) rotate(45)"><use xlink:href="#z2A" href="#z2A"/></g>
+  <path d="M228,282 C330,220 430,228 512,308" stroke="#B03A2E" stroke-width="3" stroke-dasharray="8 6" fill="none" marker-end="url(#z2r)"/>
+  <rect x="88" y="360" width="140" height="26" rx="13" fill="#EAB965"/>
+  <text x="158" y="377" font-size="12.5" font-weight="bold" fill="#14120E" text-anchor="middle">A &#183; GIVE WAY</text>
+  <text x="20" y="408" font-size="10.8" fill="#3E4A54">A: B is in your green zone. Slow down, turn right early,</text>
+  <text x="20" y="422" font-size="10.8" fill="#3E4A54">and pass BEHIND B.</text>
 </svg></div>
-<p><strong>Passing them:</strong> coming up behind someone — even a sailboat — you're passing, and <strong>they keep their course. You keep clear.</strong></p><div class="svgwrap"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 330" class="diagram">
+<p><strong>The other way round:</strong> boat on your <strong>left</strong>? You're in <em>their</em> green zone, so <strong>they</strong> give way — hold a steady, predictable course so they can read what you're doing, and be ready to act if they don't.</p><div class="svgwrap"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 430" class="diagram">
   <defs>
-  <marker id="otR" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" refX="11" refY="6.5" orient="auto"><path d="M0,0 L13,6.5 L0,13 Z" fill="#B03A2E"/></marker>
-  <marker id="otG" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" refX="11" refY="6.5" orient="auto"><path d="M0,0 L13,6.5 L0,13 Z" fill="#3E6E8C"/></marker>
-  <marker id="otK" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 Z" fill="#8A8378"/></marker>
-  <g id="otboatY">
+  <marker id="z3r" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" refX="11" refY="6.5" orient="auto"><path d="M0,0 L13,6.5 L0,13 Z" fill="#B03A2E"/></marker>
+  <marker id="z3k" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 Z" fill="#8A8378"/></marker>
+  <g id="z3A">
+    <path d="M0,0 L0,-62 A62,62 0 0 0 -62,0 Z" fill="#B03A2E" opacity="0.3"/>
+    <path d="M0,0 L0,-62 A62,62 0 0 1 62,0 Z" fill="#1F7A44" opacity="0.3"/>
     <rect x="-4" y="28" width="8" height="9" rx="1.5" fill="#0F1D2B"/>
     <path d="M0,-38 C7,-34 13,-26 14,-12 C14.8,0 14,18 12,28 L-12,28 C-14,18 -14.8,0 -14,-12 C-13,-26 -7,-34 0,-38 Z" fill="#1A2A3A"/>
     <path d="M0,-30 C5.5,-27 10,-20 10.5,-10 C11,2 10.5,16 9,24 L-9,24 C-10.5,16 -11,2 -10.5,-10 C-10,-20 -5.5,-27 0,-30 Z" fill="#DDE3E8"/>
-    <path d="M-8,-8 Q0,-3 8,-8" stroke="#9FB4C4" stroke-width="1.6" fill="none"/>
-    <circle cx="0" cy="1" r="3" fill="#14120E" opacity="0.85"/>
-    <rect x="-8" y="9" width="6.5" height="9" rx="2" fill="#C9CFD4"/>
-    <rect x="1.5" y="9" width="6.5" height="9" rx="2" fill="#C9CFD4"/>
     <circle cx="-12.6" cy="-15" r="3.2" fill="#B03A2E"/>
     <circle cx="12.6" cy="-15" r="3.2" fill="#1F7A44"/>
   </g>
-  <g id="otboatT">
+  <g id="z3B">
+    <path d="M0,0 L0,-62 A62,62 0 0 0 -62,0 Z" fill="#B03A2E" opacity="0.3"/>
+    <path d="M0,0 L0,-62 A62,62 0 0 1 62,0 Z" fill="#1F7A44" opacity="0.3"/>
     <rect x="-4" y="28" width="8" height="9" rx="1.5" fill="#27465C"/>
     <path d="M0,-38 C7,-34 13,-26 14,-12 C14.8,0 14,18 12,28 L-12,28 C-14,18 -14.8,0 -14,-12 C-13,-26 -7,-34 0,-38 Z" fill="#3E6E8C"/>
     <path d="M0,-30 C5.5,-27 10,-20 10.5,-10 C11,2 10.5,16 9,24 L-9,24 C-10.5,16 -11,2 -10.5,-10 C-10,-20 -5.5,-27 0,-30 Z" fill="#D8E2E8"/>
-    <path d="M-8,-8 Q0,-3 8,-8" stroke="#B7C9D4" stroke-width="1.6" fill="none"/>
-    <circle cx="0" cy="1" r="3" fill="#14120E" opacity="0.85"/>
-    <rect x="-8" y="9" width="6.5" height="9" rx="2" fill="#C9CFD4"/>
-    <rect x="1.5" y="9" width="6.5" height="9" rx="2" fill="#C9CFD4"/>
     <circle cx="-12.6" cy="-15" r="3.2" fill="#B03A2E"/>
     <circle cx="12.6" cy="-15" r="3.2" fill="#1F7A44"/>
   </g></defs>
-  <rect width="640" height="330" fill="#EFEAE0"/>
-  <text x="10" y="24" font-size="13.5" font-weight="bold" fill="#14120E">OVERTAKING — can see their back? YOU keep clear (any boat type)</text>
-
-  <g transform="translate(300,100)"><use xlink:href="#otboatT" href="#otboatT"/></g>
-  <text x="300" y="164" font-size="11" fill="#3E6E8C" text-anchor="middle">THEM — holds course &amp; speed (any type)</text>
-
-  <g transform="translate(300,235)">
-    <use xlink:href="#otboatY" href="#otboatY"/>
-    <path d="M-10,32 L-10,48 M0,32 L0,52 M10,32 L10,48" stroke="#8A8378" stroke-width="1.6" opacity="0.7"/>
+  <rect width="640" height="430" fill="#EFEAE0"/>
+  <text x="10" y="24" font-size="13.5" font-weight="bold" fill="#14120E">CROSSING — other way round: the boat on the LEFT gives way</text>
+  <text x="10" y="44" font-size="10.8" fill="#3E4A54">Here B comes from your LEFT: YOU (A) are in B's green zone, so B gives way and you hold your course.</text>
+  <g transform="translate(172,140) rotate(90)"><use xlink:href="#z3B" href="#z3B"/></g>
+  <path d="M212,158 C300,258 390,318 540,332" stroke="#B03A2E" stroke-width="3" stroke-dasharray="8 6" fill="none" marker-end="url(#z3r)"/>
+  <rect x="97" y="52" width="150" height="26" rx="13" fill="#EAB965"/>
+  <text x="172" y="69" font-size="12.5" font-weight="bold" fill="#14120E" text-anchor="middle">B &#183; GIVE WAY</text>
+  <text x="172" y="96" font-size="10.8" fill="#3E4A54" text-anchor="middle">B: A is in my green zone. Turn right,</text>
+  <text x="172" y="110" font-size="10.8" fill="#3E4A54" text-anchor="middle">slow down and pass BEHIND A.</text>
+  <g transform="translate(470,300) rotate(90)"><use xlink:href="#z3A" href="#z3A"/></g>
+  <path d="M515,300 L615,300" stroke="#8A8378" stroke-width="2.4" stroke-dasharray="8 6" fill="none" marker-end="url(#z3k)"/>
+  <rect x="395" y="218" width="150" height="26" rx="13" fill="#EAB965"/>
+  <text x="470" y="235" font-size="12.5" font-weight="bold" fill="#14120E" text-anchor="middle">A &#183; STAND ON</text>
+  <text x="620" y="262" font-size="10.8" fill="#3E4A54" text-anchor="end">A: hold your course and speed,</text>
+  <text x="620" y="276" font-size="10.8" fill="#3E4A54" text-anchor="end">but be ready to act if B doesn't.</text>
+  <text x="20" y="418" font-size="11" fill="#3E4A54">Same rule, other side: whoever has the other boat on their <tspan font-weight="bold" fill="#14120E">RIGHT</tspan> gives way.</text>
+</svg></div>
+<p><strong>Head-on:</strong> both boats turn to the <strong>right</strong> and pass left-side to left-side.</p><div class="svgwrap"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 396" class="diagram">
+  <defs>
+  <marker id="z4r" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" refX="11" refY="6.5" orient="auto"><path d="M0,0 L13,6.5 L0,13 Z" fill="#B03A2E"/></marker>
+  <g id="z4A">
+    <path d="M0,0 L0,-62 A62,62 0 0 0 -62,0 Z" fill="#B03A2E" opacity="0.3"/>
+    <path d="M0,0 L0,-62 A62,62 0 0 1 62,0 Z" fill="#1F7A44" opacity="0.3"/>
+    <rect x="-4" y="28" width="8" height="9" rx="1.5" fill="#0F1D2B"/>
+    <path d="M0,-38 C7,-34 13,-26 14,-12 C14.8,0 14,18 12,28 L-12,28 C-14,18 -14.8,0 -14,-12 C-13,-26 -7,-34 0,-38 Z" fill="#1A2A3A"/>
+    <path d="M0,-30 C5.5,-27 10,-20 10.5,-10 C11,2 10.5,16 9,24 L-9,24 C-10.5,16 -11,2 -10.5,-10 C-10,-20 -5.5,-27 0,-30 Z" fill="#DDE3E8"/>
+    <circle cx="-12.6" cy="-15" r="3.2" fill="#B03A2E"/>
+    <circle cx="12.6" cy="-15" r="3.2" fill="#1F7A44"/>
   </g>
-  <text x="300" y="300" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#14120E">YOU (faster)</text>
-
-  <path d="M318,196 C380,172 448,152 462,110 C468,86 460,68 444,56" stroke="#B03A2E" stroke-width="3" fill="none" stroke-dasharray="8 6" marker-end="url(#otR)"/>
-  <path d="M426,44 C390,32 352,30 324,36" stroke="#8A8378" stroke-width="2" fill="none" stroke-dasharray="3 5" marker-end="url(#otK)"/>
-  <text x="482" y="118" font-size="11.5" font-weight="bold" fill="#B03A2E">pass well clear,</text>
-  <text x="482" y="133" font-size="11.5" font-weight="bold" fill="#B03A2E">then move back in</text>
-
-  <text x="10" y="316" font-size="11" fill="#3E4A54">Rule 13: the overtaking boat gives way — even to a yacht under sail or a kayak. Pass either side, well clear.</text>
+  <g id="z4B">
+    <path d="M0,0 L0,-62 A62,62 0 0 0 -62,0 Z" fill="#B03A2E" opacity="0.3"/>
+    <path d="M0,0 L0,-62 A62,62 0 0 1 62,0 Z" fill="#1F7A44" opacity="0.3"/>
+    <rect x="-4" y="28" width="8" height="9" rx="1.5" fill="#27465C"/>
+    <path d="M0,-38 C7,-34 13,-26 14,-12 C14.8,0 14,18 12,28 L-12,28 C-14,18 -14.8,0 -14,-12 C-13,-26 -7,-34 0,-38 Z" fill="#3E6E8C"/>
+    <path d="M0,-30 C5.5,-27 10,-20 10.5,-10 C11,2 10.5,16 9,24 L-9,24 C-10.5,16 -11,2 -10.5,-10 C-10,-20 -5.5,-27 0,-30 Z" fill="#D8E2E8"/>
+    <circle cx="-12.6" cy="-15" r="3.2" fill="#B03A2E"/>
+    <circle cx="12.6" cy="-15" r="3.2" fill="#1F7A44"/>
+  </g></defs>
+  <rect width="640" height="396" fill="#EFEAE0"/>
+  <text x="10" y="24" font-size="13.5" font-weight="bold" fill="#14120E">HEAD-ON — both boats turn RIGHT</text>
+  <text x="10" y="44" font-size="10.8" fill="#3E4A54">Neither boat has right of way. Both turn to starboard, early and clearly, and pass left side to left side.</text>
+  <g transform="translate(252,140) rotate(180)"><use xlink:href="#z4B" href="#z4B"/></g>
+  <g transform="translate(252,280)"><use xlink:href="#z4A" href="#z4A"/></g>
+  <path d="M262,250 C304,216 344,206 386,199" stroke="#B03A2E" stroke-width="3" stroke-dasharray="8 6" fill="none" marker-end="url(#z4r)"/>
+  <path d="M244,210 C202,240 166,248 126,254" stroke="#B03A2E" stroke-width="3" stroke-dasharray="8 6" fill="none" marker-end="url(#z4r)"/>
+  <rect x="186" y="48" width="132" height="26" rx="13" fill="#EAB965"/>
+  <text x="252" y="65" font-size="12.5" font-weight="bold" fill="#14120E" text-anchor="middle">B &#183; TURN RIGHT</text>
+  <rect x="186" y="344" width="132" height="26" rx="13" fill="#EAB965"/>
+  <text x="252" y="361" font-size="12.5" font-weight="bold" fill="#14120E" text-anchor="middle">A &#183; TURN RIGHT</text>
+  <text x="478" y="204" font-size="12" font-weight="bold" fill="#14120E">pass left side</text>
+  <text x="478" y="220" font-size="12" font-weight="bold" fill="#14120E">to left side</text>
+  <text x="478" y="238" font-size="10.5" fill="#3E4A54">(red light to red light)</text>
+  <text x="10" y="376" font-size="10.8" fill="#3E4A54">Seeing BOTH their red and green lights (or their bow straight on) = head-on.</text>
+  <text x="10" y="390" font-size="11" font-weight="bold" fill="#14120E">Make your turn big enough that the other skipper can see it.</text>
+</svg></div>
+<p><strong>Passing them:</strong> coming up behind someone — even a sailboat — you're passing, and <strong>they keep their course. You keep clear.</strong></p><div class="svgwrap"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 340" class="diagram">
+  <defs>
+  <marker id="z5r" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" refX="11" refY="6.5" orient="auto"><path d="M0,0 L13,6.5 L0,13 Z" fill="#B03A2E"/></marker>
+  <g id="z5A">
+    <path d="M0,0 L0,-62 A62,62 0 0 0 -62,0 Z" fill="#B03A2E" opacity="0.3"/>
+    <path d="M0,0 L0,-62 A62,62 0 0 1 62,0 Z" fill="#1F7A44" opacity="0.3"/>
+    <path d="M75,43 A86,86 0 0 1 -75,43 Z" fill="#8A8378" opacity="0.42"/>
+    <rect x="-4" y="28" width="8" height="9" rx="1.5" fill="#0F1D2B"/>
+    <path d="M0,-38 C7,-34 13,-26 14,-12 C14.8,0 14,18 12,28 L-12,28 C-14,18 -14.8,0 -14,-12 C-13,-26 -7,-34 0,-38 Z" fill="#1A2A3A"/>
+    <path d="M0,-30 C5.5,-27 10,-20 10.5,-10 C11,2 10.5,16 9,24 L-9,24 C-10.5,16 -11,2 -10.5,-10 C-10,-20 -5.5,-27 0,-30 Z" fill="#DDE3E8"/>
+    <circle cx="-12.6" cy="-15" r="3.2" fill="#B03A2E"/>
+    <circle cx="12.6" cy="-15" r="3.2" fill="#1F7A44"/>
+  </g>
+  <g id="z5B">
+    <path d="M0,0 L0,-62 A62,62 0 0 0 -62,0 Z" fill="#B03A2E" opacity="0.3"/>
+    <path d="M0,0 L0,-62 A62,62 0 0 1 62,0 Z" fill="#1F7A44" opacity="0.3"/>
+    <rect x="-4" y="28" width="8" height="9" rx="1.5" fill="#27465C"/>
+    <path d="M0,-38 C7,-34 13,-26 14,-12 C14.8,0 14,18 12,28 L-12,28 C-14,18 -14.8,0 -14,-12 C-13,-26 -7,-34 0,-38 Z" fill="#3E6E8C"/>
+    <path d="M0,-30 C5.5,-27 10,-20 10.5,-10 C11,2 10.5,16 9,24 L-9,24 C-10.5,16 -11,2 -10.5,-10 C-10,-20 -5.5,-27 0,-30 Z" fill="#D8E2E8"/>
+    <circle cx="-12.6" cy="-15" r="3.2" fill="#B03A2E"/>
+    <circle cx="12.6" cy="-15" r="3.2" fill="#1F7A44"/>
+  </g></defs>
+  <rect width="640" height="340" fill="#EFEAE0"/>
+  <text x="10" y="24" font-size="13.5" font-weight="bold" fill="#14120E">OVERTAKING — the boat passing keeps clear</text>
+  <text x="10" y="44" font-size="10.8" fill="#3E4A54">Coming up from behind (in their grey stern zone)? You're overtaking. Pass wide and don't cut back in.</text>
+  <g transform="translate(335,135) rotate(-90)"><use xlink:href="#z5A" href="#z5A"/></g>
+  <g transform="translate(565,272) rotate(-90)"><use xlink:href="#z5B" href="#z5B"/></g>
+  <path d="M600,298 C500,338 390,338 285,310" stroke="#B03A2E" stroke-width="3" stroke-dasharray="8 6" fill="none" marker-end="url(#z5r)"/>
+  <rect x="240" y="206" width="150" height="26" rx="13" fill="#EAB965"/>
+  <text x="315" y="223" font-size="12.5" font-weight="bold" fill="#14120E" text-anchor="middle">A &#183; STAND ON</text>
+  <text x="315" y="250" font-size="10.8" fill="#3E4A54" text-anchor="middle">A: hold course and speed.</text>
+  <rect x="480" y="178" width="150" height="26" rx="13" fill="#EAB965"/>
+  <text x="555" y="195" font-size="12.5" font-weight="bold" fill="#14120E" text-anchor="middle">B &#183; GIVE WAY</text>
+  <text x="622" y="222" font-size="10.8" fill="#3E4A54" text-anchor="end">B: you're overtaking —</text>
+  <text x="622" y="236" font-size="10.8" fill="#3E4A54" text-anchor="end">keep clear until well past.</text>
+  <text x="10" y="324" font-size="11" fill="#3E4A54"><tspan font-weight="bold" fill="#14120E">Applies to every boat</tspan> — even a powerboat passing a sailboat.</text>
 </svg></div>
 <p>Two habits that prevent most crashes:</p>
 <ul class="chevlist"><li><span class="chev">&#187;&#187;</span><strong>Turn early and turn big.</strong> A small nudge of the wheel at distance looks like "maybe they'll move". A big, obvious turn says "I've seen you".</li><li><span class="chev">&#187;&#187;</span><strong>If they don't move — you still must.</strong> Having "right of way" means nothing if the other skipper isn't looking. The rule is: avoid the crash, whatever it takes.</li></ul>
 <p><strong>The whole table, one place:</strong></p>
 <table><thead><tr><th>Situation</th><th>Who gives way</th></tr></thead><tbody><tr><td>Another power boat on your <strong>right</strong></td><td>You</td></tr><tr><td>You're on another boat's <strong>right</strong></td><td>They do</td></tr><tr><td><strong>Head-on</strong> with a power boat</td><td>Both turn right</td></tr><tr><td>You're <strong>passing</strong> anyone (can see their back)</td><td>You</td></tr><tr><td>A <strong>sail, paddle or oar</strong> boat crossing</td><td>You (unless you're passing them)</td></tr><tr><td>A <strong>yacht under motor</strong></td><td>Treat it as a power boat</td></tr><tr><td>A boat that <strong>can't manoeuvre</strong> (restricted, fishing with gear down)</td><td>You — big clearance</td></tr><tr><td><strong>In a river</strong></td><td>Upstream boats let downstream boats come through</td></tr></tbody></table>
-<div class="svgwrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 410" class="diagram">
-  <rect width="680" height="410" fill="#EFEAE0"/>
-  <text x="10" y="24" font-size="13.5" font-weight="bold" fill="#14120E">DAY SHAPES — black shapes tell you what a boat is up to</text>
-  <text x="10" y="44" font-size="11" fill="#8A3A2E">Read the shape, know the move before they make it. (Rules 25–30 — the same worldwide.)</text>
-  <text x="20" y="78" font-size="11.5" font-weight="bold" fill="#003153">ON OTHER BOATS — what it means for you</text>
-  <!-- row1 shapes -->
-  <path d="M-8,86 L8,86 L0,102 Z" fill="#14120E" transform="translate(100,0)"/>
-  <path d="M-8,86 L8,86 L0,98 Z" fill="#14120E" transform="translate(270,0)"/><path d="M-8,110 L8,110 L0,98 Z" fill="#14120E" transform="translate(270,0)"/>
-  <circle cx="440" cy="92" r="7" fill="#14120E"/><circle cx="440" cy="108" r="7" fill="#14120E"/>
-  <circle cx="610" cy="88" r="6.5" fill="#14120E"/><path d="M602,98 L618,98 L610,110 Z" fill="#14120E"/><circle cx="610" cy="120" r="6.5" fill="#14120E"/>
-  <!-- row1 labels -->
-  <g font-size="10.5" fill="#3E4A54" text-anchor="middle">
-    <text x="100" y="146" font-size="11" font-weight="bold" fill="#14120E">MOTOR + SAIL</text><text x="100" y="160">black cone, point down</text><text x="100" y="174">give extra room</text>
-    <text x="270" y="146" font-size="11" font-weight="bold" fill="#14120E">TRAWLING — nets in the water</text><text x="270" y="160">two cones, points together</text><text x="270" y="174">big clearance</text>
-    <text x="440" y="146" font-size="11" font-weight="bold" fill="#14120E">NOT UNDER COMMAND</text><text x="440" y="160">two balls — can't move</text><text x="440" y="174">keep well clear</text>
-    <text x="610" y="146" font-size="11" font-weight="bold" fill="#14120E">RESTRICTED (dredger…)</text><text x="610" y="160">ball–diamond–ball</text><text x="610" y="174">keep well clear</text>
-  </g>
-  <text x="20" y="252" font-size="11.5" font-weight="bold" fill="#003153">BOATS WITH LIMITS — give them a wide berth</text>
-  <circle cx="140" cy="300" r="8" fill="#14120E"/>
-  <circle cx="340" cy="288" r="7" fill="#14120E"/><circle cx="340" cy="304" r="7" fill="#14120E"/><circle cx="340" cy="320" r="7" fill="#14120E"/>
-  <rect x="533" y="286" width="14" height="22" fill="#14120E"/>
-  <g font-size="10.5" fill="#3E4A54" text-anchor="middle">
-    <text x="140" y="346" font-size="11" font-weight="bold" fill="#14120E">ANCHORED</text><text x="140" y="360">one black ball (day) — slow, give room</text>
-    <text x="340" y="346" font-size="11" font-weight="bold" fill="#14120E">AGROUND</text><text x="340" y="360">three black balls</text>
-    <text x="540" y="346" font-size="11" font-weight="bold" fill="#14120E">CONSTRAINED BY DRAFT</text><text x="540" y="360">black cylinder — big ships</text><text x="540" y="374">stay out of the channel</text>
-  </g>
-  <text x="10" y="400" font-size="11" fill="#3E4A54">Black shapes, hung high. If you can't tell what it is — slow down and keep clear anyway.</text>
-</svg></div><p><strong>Two worked crossings:</strong></p>
+<div class="markbar">DAY SHAPES — black shapes, hung high, tell you what a boat is doing<small>Spot the shape, know the boat's limits before you get close. Same worldwide (COLREGs Rules 25–30). Gold ring = the shape.</small></div>
+<div class="markgrid">
+<div class="mark-card"><div class="mark-art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 130" role="img" aria-label="Motor-sailing yacht: one cone, point down"><path d="M20,112 Q30,107 40,112 T60,112 T80,112 T100,112 T120,112 T140,112 T160,112 T180,112 T200,112 T220,112 T240,112 T260,112 T280,112" stroke="#5B7C93" stroke-width="1.6" fill="none"/><path d="M62,98 C72,110 188,110 198,98 L190,90 L70,90 Z" fill="#1A2A3A"/><path d="M128,22 L128,88 L94,88 Z" fill="#FFFEF2" stroke="#1A2A3A" stroke-width="1.6"/><path d="M132,28 L132,88 L164,88 Z" fill="#E8EDF2" stroke="#1A2A3A" stroke-width="1.6"/><line x1="130" y1="18" x2="130" y2="90" stroke="#1A2A3A" stroke-width="2.4"/><circle cx="130" cy="15" r="14" fill="none" stroke="#C9973B" stroke-width="2.4"/><path d="M122,10 L138,10 L130,22 Z" fill="#14120E"/><text x="228" y="122" font-size="10" fill="#3E4A54" font-style="italic">engine on</text></svg></div><div class="mark-body"><div class="mark-title"><span class="mark-swatch" style="background:#14120E"></span>MOTOR-SAILING</div><dl class="mark-spec"><dt>WHO</dt><dd>A yacht with its engine on</dd><dt>SHAPE</dt><dd>One cone, point DOWN</dd></dl><div class="mark-note">It's a powerboat now: normal give-way rules apply.</div></div></div>
+<div class="mark-card"><div class="mark-art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 130" role="img" aria-label="Fishing vessel: two cones, points together"><path d="M20,112 Q30,107 40,112 T60,112 T80,112 T100,112 T120,112 T140,112 T160,112 T180,112 T200,112 T220,112 T240,112 T260,112 T280,112" stroke="#5B7C93" stroke-width="1.6" fill="none"/><path d="M55,90 L205,90 L196,106 L68,106 Z" fill="#1A2A3A"/><rect x="118" y="66" width="36" height="24" rx="2" fill="#DDE3E8" stroke="#1A2A3A" stroke-width="1.6"/><line x1="196" y1="90" x2="208" y2="64" stroke="#1A2A3A" stroke-width="2.6"/><path d="M208,64 C220,92 244,100 260,96" stroke="#3E4A54" stroke-width="1.6" fill="none" stroke-dasharray="3 4"/><circle cx="90" cy="46" r="15" fill="none" stroke="#C9973B" stroke-width="2.4"/><path d="M82,52 L98,52 L90,40 Z" fill="#14120E"/><path d="M82,42 L98,42 L90,54 Z" fill="#14120E"/><text x="228" y="122" font-size="10" fill="#3E4A54" font-style="italic">net out</text></svg></div><div class="mark-body"><div class="mark-title"><span class="mark-swatch" style="background:#14120E"></span>FISHING</div><dl class="mark-spec"><dt>WHO</dt><dd>Trawling or nets out</dd><dt>SHAPE</dt><dd>Two cones, points together</dd></dl><div class="mark-note">Nets trail well behind. Give a big berth, never cross close astern.</div></div></div>
+<div class="mark-card"><div class="mark-art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 130" role="img" aria-label="Vessel not under command: two black balls"><path d="M20,112 Q30,107 40,112 T60,112 T80,112 T100,112 T120,112 T140,112 T160,112 T180,112 T200,112 T220,112 T240,112 T260,112 T280,112" stroke="#5B7C93" stroke-width="1.6" fill="none"/><path d="M40,90 L260,90 L250,106 L52,106 Z" fill="#1A2A3A"/><rect x="80" y="78" width="26" height="12" fill="#C9973B"/><rect x="110" y="78" width="26" height="12" fill="#5B7C93"/><rect x="140" y="78" width="26" height="12" fill="#B03A2E"/><rect x="212" y="64" width="30" height="26" rx="2" fill="#DDE3E8" stroke="#1A2A3A" stroke-width="1.6"/><circle cx="60" cy="38" r="8" fill="#14120E"/><circle cx="60" cy="54" r="8" fill="#14120E"/><circle cx="60" cy="46" r="15" fill="none" stroke="#C9973B" stroke-width="2.4"/></svg></div><div class="mark-body"><div class="mark-title"><span class="mark-swatch" style="background:#14120E"></span>NOT UNDER COMMAND</div><dl class="mark-spec"><dt>WHO</dt><dd>Breakdown, can't steer</dd><dt>SHAPE</dt><dd>Two black balls</dd></dl><div class="mark-note">It can't move out of your way. Keep well clear.</div></div></div>
+<div class="mark-card"><div class="mark-art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 130" role="img" aria-label="Restricted in ability: ball, diamond, ball"><path d="M20,112 Q30,107 40,112 T60,112 T80,112 T100,112 T120,112 T140,112 T160,112 T180,112 T200,112 T220,112 T240,112 T260,112 T280,112" stroke="#5B7C93" stroke-width="1.6" fill="none"/><path d="M40,90 L260,90 L250,106 L52,106 Z" fill="#1A2A3A"/><rect x="80" y="78" width="26" height="12" fill="#5B7C93"/><rect x="110" y="78" width="26" height="12" fill="#C9973B"/><rect x="140" y="78" width="26" height="12" fill="#DDE3E8"/><rect x="212" y="64" width="30" height="26" rx="2" fill="#DDE3E8" stroke="#1A2A3A" stroke-width="1.6"/><path d="M74,86 L98,52" stroke="#C9973B" stroke-width="4" stroke-linecap="round"/><circle cx="64" cy="30" r="6" fill="#14120E"/><path d="M64,36 L71,44 L64,52 L57,44 Z" fill="#14120E"/><circle cx="64" cy="58" r="6" fill="#14120E"/><circle cx="64" cy="44" r="17" fill="none" stroke="#C9973B" stroke-width="2.4"/></svg></div><div class="mark-body"><div class="mark-title"><span class="mark-swatch" style="background:#14120E"></span>RESTRICTED IN ABILITY</div><dl class="mark-spec"><dt>WHO</dt><dd>Dredger, diver or cable work</dd><dt>SHAPE</dt><dd>Ball, diamond, ball</dd></dl><div class="mark-note">It can't move out of your way. Keep well clear.</div></div></div>
+<div class="mark-card"><div class="mark-art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 130" role="img" aria-label="At anchor: one black ball, forward"><path d="M20,112 Q30,107 40,112 T60,112 T80,112 T100,112 T120,112 T140,112 T160,112 T180,112 T200,112 T220,112 T240,112 T260,112 T280,112" stroke="#5B7C93" stroke-width="1.6" fill="none"/><path d="M70,92 C80,104 200,104 210,92 L202,84 L78,84 Z" fill="#1A2A3A"/><rect x="128" y="72" width="32" height="12" rx="2" fill="#DDE3E8" stroke="#1A2A3A" stroke-width="1.4"/><circle cx="214" cy="72" r="7" fill="#14120E"/><circle cx="214" cy="72" r="14" fill="none" stroke="#C9973B" stroke-width="2.4"/><g stroke="#3E4A54" stroke-width="2" fill="none"><circle cx="58" cy="98" r="3"/><line x1="58" y1="101" x2="58" y2="118"/><line x1="52" y1="106" x2="64" y2="106"/><path d="M50,114 Q58,122 66,114"/></g><text x="82" y="126" font-size="10" fill="#3E4A54" font-style="italic">anchored</text></svg></div><div class="mark-body"><div class="mark-title"><span class="mark-swatch" style="background:#14120E"></span>AT ANCHOR</div><dl class="mark-spec"><dt>WHO</dt><dd>Any vessel anchored</dd><dt>SHAPE</dt><dd>One black ball, forward</dd></dl><div class="mark-note">Slow down and give room. Watch for swimmers.</div></div></div>
+<div class="mark-card"><div class="mark-art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 130" role="img" aria-label="Aground: three black balls"><path d="M20,112 Q30,107 40,112 T60,112 T80,112 T100,112 T120,112 T140,112 T160,112 T180,112 T200,112 T220,112 T240,112 T260,112 T280,112" stroke="#5B7C93" stroke-width="1.6" fill="none"/><g transform="rotate(-6 150 92)"><path d="M60,88 L250,88 L238,104 L74,104 Z" fill="#1A2A3A"/><rect x="96" y="76" width="24" height="12" fill="#C9973B"/><rect x="124" y="76" width="24" height="12" fill="#5B7C93"/><rect x="152" y="76" width="24" height="12" fill="#B03A2E"/><rect x="206" y="62" width="28" height="26" rx="2" fill="#DDE3E8" stroke="#1A2A3A" stroke-width="1.6"/></g><path d="M118,112 Q150,96 196,112 Z" fill="#D9C49A"/><circle cx="60" cy="32" r="7" fill="#14120E"/><circle cx="60" cy="47" r="7" fill="#14120E"/><circle cx="60" cy="62" r="7" fill="#14120E"/><circle cx="60" cy="47" r="17" fill="none" stroke="#C9973B" stroke-width="2.4"/></svg></div><div class="mark-body"><div class="mark-title"><span class="mark-swatch" style="background:#14120E"></span>AGROUND</div><dl class="mark-spec"><dt>WHO</dt><dd>Stuck on the bottom</dd><dt>SHAPE</dt><dd>Three black balls</dd></dl><div class="mark-note">It's shallow there. Keep well away.</div></div></div>
+<div class="mark-card"><div class="mark-art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 130" role="img" aria-label="Constrained by draft: black cylinder"><path d="M20,112 Q30,107 40,112 T60,112 T80,112 T100,112 T120,112 T140,112 T160,112 T180,112 T200,112 T220,112 T240,112 T260,112 T280,112" stroke="#5B7C93" stroke-width="1.6" fill="none"/><path d="M28,90 L272,90 L264,106 L38,106 Z" fill="#1A2A3A"/><rect x="66" y="78" width="28" height="12" fill="#C9973B"/><rect x="98" y="78" width="28" height="12" fill="#5B7C93"/><rect x="130" y="78" width="28" height="12" fill="#B03A2E"/><rect x="222" y="66" width="32" height="24" rx="2" fill="#DDE3E8" stroke="#1A2A3A" stroke-width="1.6"/><rect x="146" y="26" width="15" height="24" fill="#14120E"/><circle cx="153" cy="38" r="17" fill="none" stroke="#C9973B" stroke-width="2.4"/></svg></div><div class="mark-body"><div class="mark-title"><span class="mark-swatch" style="background:#14120E"></span>CONSTRAINED BY DRAFT</div><dl class="mark-spec"><dt>WHO</dt><dd>Big ship stuck to the deep channel</dd><dt>SHAPE</dt><dd>Black cylinder</dd></dl><div class="mark-note">It can't leave the channel. Stay out of its way.</div></div></div>
+</div>
+<p class="mark-foot">Can't tell what the shape is? Slow down and keep clear anyway. At night these boats show lights instead (Lesson 3.5).</p>
+<p><strong>Two worked crossings:</strong></p>
 <ul class="chevlist"><li><span class="chev">&#187;&#187;</span><em>Scenario A:</em> You're heading to Motuihe; a launch is crossing from your right, 300 m off, steady bearing. You're the give-way boat — slow now, turn right early and pass well behind her stern. A steady bearing + closing distance = you're colliding unless one of you acts, and that one is you.</li><li><span class="chev">&#187;&#187;</span><em>Scenario B:</em> Same crossing, but the launch is on your LEFT. She gives way to you — but you hold a steady, predictable course and speed so her skipper can see exactly what you're doing. If she doesn't act, you act: turn right (away) or slow hard.</li></ul>
 <div class="check"><span class="check-tag">&#187;&#187; KNOWLEDGE CHECK</span>A boat is approaching from your right at a crossing angle. Who slows first? (You do — the boat on your right goes first. Pass behind them, early and clearly.)</div>
 <div class="check"><span class="check-tag">&#187;&#187; KNOWLEDGE CHECK</span>You're coming up behind a slow fishing boat and can see its back. Who keeps clear? (You're passing them — you keep clear, every time.)</div>
@@ -372,7 +410,21 @@ h1{font-size:30px}
 <div class="check"><span class="check-tag">&#187;&#187; KNOWLEDGE CHECK</span>A container ship is coming up the channel at 6 knots. You're doing 20 in a 6-metre boat. Who moves, and why? (You — they take kilometres to stop, can barely see you, and the rule puts the move on the small boat: 500 m ahead, out of the channel.)</div>
 <hr></section><section class="lesson" id="m3-3-7"><h2>Lesson 3.7 — Buoys & marks: the water's signposts <span class="mins">≈ 12 min</span></h2><div class="slot"><span class="slot-tag">&#187;&#187; CLUB MEDIA SLOT</span><span class="slot-body">STILLS - M3-04 buoy marks annotated</span></div>
 <div class="slot"><span class="slot-tag">&#187;&#187; CLUB MEDIA SLOT</span><span class="slot-body">PHOTO - buoy</span></div>
-<p>NZ uses the red-left, green-right system (same as Europe). Five mark types cover everything:</p>
+<p>New Zealand uses the <strong>IALA System A</strong> (the same as Europe and Australia): <strong>red on your left, green on your right</strong> when you come in from the sea. Every buoy, pole and beacon is one of these <strong>six kinds</strong>. You tell them apart by <strong>colour</strong>, <strong>top mark</strong> (the shape on top) and, at night, the <strong>light</strong>. Floating buoys, poles and fixed beacons all follow the same colours and top marks.</p>
+<p><strong>The IALA marks at a glance</strong></p>
+<div class="markgrid">
+<div class="mark-card"><div class="mark-art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 140" role="img" aria-label="Port mark: red can buoy and red square-topped beacon"><path d="M15,116 Q25,111 35,116 T55,116 T75,116 T95,116 T115,116 T135,116 T155,116 T175,116 T195,116 T215,116 T235,116 T255,116 T275,116" stroke="#5B7C93" stroke-width="1.6" fill="none"/><ellipse cx="100" cy="114" rx="26" ry="6" fill="#14120E"/><path d="M82,112 L118,112 L112,74 L88,74 Z" fill="#B03A2E"/><line x1="100" y1="74" x2="100" y2="60" stroke="#14120E" stroke-width="2.2"/><rect x="91" y="48" width="18" height="13" fill="#B03A2E" stroke="#14120E" stroke-width="1"/><path d="M40,60 L40,114" stroke="#14120E" stroke-width="2"/><rect x="40" y="118" width="18" height="5" fill="#14120E" transform="rotate(-90 40 120)" opacity="0"/><path d="M36,114 L44,114 L42,120 L38,120 Z" fill="#14120E"/><rect x="30" y="46" width="20" height="14" fill="#B03A2E" stroke="#14120E" stroke-width="1"/><line x1="40" y1="60" x2="40" y2="60" stroke="#14120E"/></svg></div><div class="mark-body"><div class="mark-title"><span class="mark-swatch" style="background:#B03A2E"></span>Port mark</div><dl class="mark-spec"><dt>COLOUR</dt><dd>red</dd><dt>TOP MARK</dt><dd>can (flat top)</dd><dt>LIGHT</dt><dd>red flashes</dd><dt>MEANS</dt><dd>the <strong>left edge</strong> of the channel coming in from sea. Keep it on your LEFT coming in.</dd></dl></div></div>
+<div class="mark-card"><div class="mark-art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 140" role="img" aria-label="Starboard mark: green cone buoy and green cone-topped beacon"><path d="M15,116 Q25,111 35,116 T55,116 T75,116 T95,116 T115,116 T135,116 T155,116 T175,116 T195,116 T215,116 T235,116 T255,116 T275,116" stroke="#5B7C93" stroke-width="1.6" fill="none"/><ellipse cx="100" cy="114" rx="26" ry="6" fill="#14120E"/><path d="M82,112 L118,112 L114,84 L86,84 Z" fill="#1F7A44"/><path d="M100,52 L84,84 L116,84 Z" fill="#1F7A44" stroke="#14120E" stroke-width="1"/><path d="M36,114 L44,114 L42,64 L38,64 Z" fill="#1F7A44"/><path d="M40,40 L28,64 L52,64 Z" fill="#1F7A44" stroke="#14120E" stroke-width="1"/></svg></div><div class="mark-body"><div class="mark-title"><span class="mark-swatch" style="background:#1F7A44"></span>Starboard mark</div><dl class="mark-spec"><dt>COLOUR</dt><dd>green</dd><dt>TOP MARK</dt><dd>cone (pointed top)</dd><dt>LIGHT</dt><dd>green flashes</dd><dt>MEANS</dt><dd>the <strong>right edge</strong> of the channel coming in from sea. Keep it on your RIGHT coming in.</dd></dl></div></div>
+<div class="mark-card"><div class="mark-art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 140" role="img" aria-label="Cardinal mark: black and yellow with two cones up"><path d="M15,116 Q25,111 35,116 T55,116 T75,116 T95,116 T115,116 T135,116 T155,116 T175,116 T195,116 T215,116 T235,116 T255,116 T275,116" stroke="#5B7C93" stroke-width="1.6" fill="none"/><ellipse cx="100" cy="114" rx="26" ry="6" fill="#14120E"/><path d="M82,112 L118,112 L110,74 L90,74 Z" fill="#F5C542"/><path d="M90,74 L110,74 L108,58 L92,58 Z" fill="#14120E"/><line x1="100" y1="56" x2="100" y2="42" stroke="#14120E" stroke-width="2.2"/><path d="M100,30 L93,42 L107,42 Z" fill="#14120E"/><path d="M100,42 L93,54 L107,54 Z" fill="#14120E" transform="translate(0,-12)"/><path d="M36,114 L44,114 L40,60 L40,60 Z" fill="#F5C542"/><path d="M36,114 L44,114 L40,58 L40,58 Z" fill="#14120E" opacity="0"/><rect x="36" y="60" width="8" height="28" fill="#14120E"/><rect x="36" y="88" width="8" height="26" fill="#F5C542"/><line x1="40" y1="58" x2="40" y2="44" stroke="#14120E" stroke-width="2.2"/><path d="M40,32 L33,44 L47,44 Z" fill="#14120E"/><path d="M40,44 L33,56 L47,56 Z" fill="#14120E"/></svg></div><div class="mark-body"><div class="mark-title"><span class="mark-swatch" style="background:linear-gradient(135deg,#14120E 50%,#F5C542 50%)"></span>Cardinal marks</div><dl class="mark-spec"><dt>COLOUR</dt><dd>black and yellow</dd><dt>TOP MARK</dt><dd>two black cones</dd><dt>LIGHT</dt><dd>white, quick flashes</dd><dt>MEANS</dt><dd>danger nearby. <strong>Pass on the side it's named after</strong>, as in the clock diagram below.</dd></dl></div></div>
+<div class="mark-card"><div class="mark-art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 140" role="img" aria-label="Isolated danger mark: black with red bands, two black balls"><path d="M15,116 Q25,111 35,116 T55,116 T75,116 T95,116 T115,116 T135,116 T155,116 T175,116 T195,116 T215,116 T235,116 T255,116 T275,116" stroke="#5B7C93" stroke-width="1.6" fill="none"/><ellipse cx="100" cy="114" rx="26" ry="6" fill="#14120E"/><path d="M82,112 L118,112 L112,72 L88,72 Z" fill="#14120E"/><rect x="86" y="86" width="28" height="14" fill="#B03A2E"/><line x1="100" y1="70" x2="100" y2="56" stroke="#14120E" stroke-width="2.2"/><circle cx="100" cy="50" r="6" fill="#14120E"/><circle cx="100" cy="36" r="6" fill="#14120E"/><rect x="36" y="60" width="8" height="26" fill="#14120E"/><rect x="36" y="66" width="8" height="7" fill="#B03A2E"/><rect x="36" y="80" width="8" height="6" fill="#B03A2E"/><path d="M36,114 L44,114 L40,60 L40,60 Z" fill="#14120E" opacity="0"/><line x1="40" y1="58" x2="40" y2="44" stroke="#14120E" stroke-width="2.2"/><circle cx="40" cy="38" r="6" fill="#14120E"/><circle cx="40" cy="24" r="6" fill="#14120E"/></svg></div><div class="mark-body"><div class="mark-title"><span class="mark-swatch" style="background:linear-gradient(135deg,#14120E 50%,#B03A2E 50%)"></span>Isolated danger</div><dl class="mark-spec"><dt>COLOUR</dt><dd>black with red bands</dd><dt>TOP MARK</dt><dd>two black balls</dd><dt>LIGHT</dt><dd>white, 2 flashes at a time</dd><dt>MEANS</dt><dd>a small danger <strong>right under the mark</strong>, safe water all round. Give it a wide berth. (Think: red-back spider.)</dd></dl></div></div>
+<div class="mark-card"><div class="mark-art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 140" role="img" aria-label="Safe water mark: red and white stripes, one red ball"><defs><clipPath id="swb"><path d="M82,112 L118,112 L114,72 L86,72 Z"/></clipPath></defs><path d="M15,116 Q25,111 35,116 T55,116 T75,116 T95,116 T115,116 T135,116 T155,116 T175,116 T195,116 T215,116 T235,116 T255,116 T275,116" stroke="#5B7C93" stroke-width="1.6" fill="none"/><ellipse cx="100" cy="114" rx="26" ry="6" fill="#14120E"/><path d="M82,112 L118,112 L114,72 L86,72 Z" fill="#FFFEF2" stroke="#14120E" stroke-width="1"/><g clip-path="url(#swb)"><rect x="84" y="70" width="7" height="44" fill="#B03A2E"/><rect x="98" y="70" width="7" height="44" fill="#B03A2E"/><rect x="112" y="70" width="7" height="44" fill="#B03A2E"/></g><line x1="100" y1="70" x2="100" y2="58" stroke="#14120E" stroke-width="2.2"/><circle cx="100" cy="51" r="7" fill="#B03A2E" stroke="#14120E" stroke-width="1"/><path d="M36,114 L44,114 L40,60 L40,60 Z" fill="#FFFEF2" stroke="#14120E" stroke-width="1"/><g clip-path="url(#swb)"><rect x="36" y="60" width="4" height="54" fill="#B03A2E"/><rect x="43" y="60" width="3" height="54" fill="#B03A2E"/></g><rect x="36" y="60" width="8" height="54" fill="none" stroke="#14120E" stroke-width="1"/><line x1="40" y1="58" x2="40" y2="46" stroke="#14120E" stroke-width="2.2"/><circle cx="40" cy="39" r="7" fill="#B03A2E" stroke="#14120E" stroke-width="1"/></svg></div><div class="mark-body"><div class="mark-title"><span class="mark-swatch" style="background:linear-gradient(90deg,#B03A2E 33%,#FFFEF2 33% 66%,#B03A2E 66%)"></span>Safe water</div><dl class="mark-spec"><dt>COLOUR</dt><dd>red and white vertical stripes</dd><dt>TOP MARK</dt><dd>one red ball</dd><dt>LIGHT</dt><dd>white, long flash or steady rhythm</dd><dt>MEANS</dt><dd><strong>safe water all round</strong>, often the start of a channel. Pass either side. (Think: barber's pole.)</dd></dl></div></div>
+<div class="mark-card"><div class="mark-art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 140" role="img" aria-label="Special mark: all yellow with yellow X"><path d="M15,116 Q25,111 35,116 T55,116 T75,116 T95,116 T115,116 T135,116 T155,116 T175,116 T195,116 T215,116 T235,116 T255,116 T275,116" stroke="#5B7C93" stroke-width="1.6" fill="none"/><ellipse cx="100" cy="114" rx="26" ry="6" fill="#14120E"/><path d="M82,112 L118,112 L110,70 L90,70 Z" fill="#F5C542"/><line x1="100" y1="68" x2="100" y2="56" stroke="#14120E" stroke-width="2.2"/><g stroke="#F5C542" stroke-width="5" stroke-linecap="round"><line x1="92" y1="30" x2="108" y2="46"/><line x1="108" y1="30" x2="92" y2="46"/></g><rect x="36" y="58" width="8" height="56" fill="#F5C542"/><line x1="40" y1="56" x2="40" y2="46" stroke="#14120E" stroke-width="2.2"/><g stroke="#F5C542" stroke-width="5" stroke-linecap="round"><line x1="32" y1="22" x2="48" y2="38"/><line x1="48" y1="22" x2="32" y2="38"/></g></svg></div><div class="mark-body"><div class="mark-title"><span class="mark-swatch" style="background:#F5C542"></span>Special mark</div><dl class="mark-spec"><dt>COLOUR</dt><dd>yellow</dd><dt>TOP MARK</dt><dd>yellow X (if fitted)</dd><dt>LIGHT</dt><dd>yellow flashes</dd><dt>MEANS</dt><dd>a <strong>special area</strong>: cables, pipelines, swimming or racing zones, spoil grounds. Check the chart to see what it is.</dd></dl></div></div>
+</div>
+<p><strong>See them on our own water</strong></p>
+<p>Each video takes you out of an SBC marina and back, showing the marks exactly as you'll see them over the bow, with your position on the plotter.</p>
+<div class="slot"><span class="slot-tag">&#187;&#187; CLUB MEDIA SLOT</span><span class="slot-body">VIDEO - M3-09 Westhaven: heading out and coming home</span></div>
+<div class="slot"><span class="slot-tag">&#187;&#187; CLUB MEDIA SLOT</span><span class="slot-body">VIDEO - M3-10 Half Moon Bay: heading out and coming home</span></div>
+<div class="slot"><span class="slot-tag">&#187;&#187; CLUB MEDIA SLOT</span><span class="slot-body">VIDEO - M3-11 Gulf Harbour: heading out and coming home</span></div>
 <p><strong>1. Channel edge marks.</strong> Coming in from the sea: <strong>red cans on your LEFT, green cones on your RIGHT.</strong> Heading back out, swap. At night they flash <strong>red</strong> or <strong>green</strong> to match.</p><div class="svgwrap"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 350" class="diagram">
   <defs><marker id="l7K" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 Z" fill="#5B7C93"/></marker>
   <marker id="l7D" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" refX="11" refY="6.5" orient="auto"><path d="M0,0 L13,6.5 L0,13 Z" fill="#1A2A3A"/></marker>
@@ -411,7 +463,7 @@ h1{font-size:30px}
   <text x="10" y="342" font-size="11" fill="#3E4A54">IALA Region A (NZ): red-left, green-right coming in from the sea. Heading back OUT, swap them around.</text>
 </svg></div>
 <table><thead><tr><th>Edge</th><th>Coming in from sea</th><th>Light</th></tr></thead><tbody><tr><td><strong>Port side</strong></td><td>red can (flat top)</td><td>red flashes</td></tr><tr><td><strong>Starboard side</strong></td><td>green cone (pointed top)</td><td>green flashes</td></tr></tbody></table>
-<p><strong>2. Black-and-yellow danger buoys ("cardinals").</strong> Two cones on top tell you which way the danger lies; the light tells you it's a cardinal. Pass on the named side:</p>
+<p><strong>2. Cardinal marks (black and yellow).</strong> These sit next to a danger: a rock, reef, wreck or shallow bank. The mark is named after the compass side the <strong>safe water</strong> is on, so <strong>pass on the side it's named after</strong>. A North mark: pass north of it. The danger is on the other side:</p>
 <table><thead><tr><th>Buoy</th><th>Cones</th><th>Light (white)</th></tr></thead><tbody><tr><td><strong>North</strong></td><td>both up</td><td>constant quick flashes</td></tr><tr><td><strong>East</strong></td><td>one up, one down</td><td>3 quick flashes</td></tr><tr><td><strong>South</strong></td><td>both down</td><td>6 quick + 1 long flash</td></tr><tr><td><strong>West</strong></td><td>both sideways</td><td>9 quick flashes</td></tr></tbody></table>
 <div class="svgwrap"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 680 500" class="diagram">
 <defs>
@@ -450,10 +502,8 @@ h1{font-size:30px}
       <path d="M-26,6 C-18,14 18,14 26,6 L18,-8 C10,-14 -10,-14 -18,-8 Z" fill="#1A2A3A" transform="rotate(-12)"/>
       <path d="M-30,16 Q-22,10 -14,16 T2,16 T18,16 T34,16" stroke="#5B7C93" stroke-width="2" fill="none"/>
       <text y="42" font-size="11" font-weight="bold" fill="#8A3A2E" text-anchor="middle">THE DANGER — wreck, rock or shallow</text>
-    </g><g transform="translate(340,125)"><use xlink:href="#cNmark" href="#cNmark"/><path d="M0,-52 L-7,-40 L7,-40 Z" fill="#14120E"/><path d="M0,-64 L-7,-52 L7,-52 Z" fill="#14120E"/></g><text x="318" y="118" font-size="11.5" font-weight="bold" fill="#14120E" text-anchor="end">NORTH — constant quick white</text><text x="318" y="134" font-size="10.5" fill="#3E5A66" text-anchor="end">pass on its NORTH side</text><g transform="translate(480,265)"><use xlink:href="#cEmark" href="#cEmark"/><path d="M0,-38 L-7,-49 L7,-49 Z" fill="#14120E"/><path d="M-7,-49 L7,-49 L0,-61 Z" fill="#14120E"/></g><text x="528" y="260" font-size="11.5" font-weight="bold" fill="#14120E" text-anchor="start">EAST — 3 quick flashes</text><text x="528" y="276" font-size="10.5" fill="#3E5A66" text-anchor="start">pass on its EAST side</text><g transform="translate(340,400)"><use xlink:href="#cSmark" href="#cSmark"/><path d="M-7,-40 L7,-40 L0,-52 Z" fill="#14120E"/><path d="M-7,-52 L7,-52 L0,-64 Z" fill="#14120E"/></g><text x="340" y="464" font-size="11.5" font-weight="bold" fill="#14120E" text-anchor="middle">SOUTH — 6 quick + 1 long</text><text x="340" y="480" font-size="10.5" fill="#3E5A66" text-anchor="middle">pass on its SOUTH side</text><g transform="translate(200,265)"><use xlink:href="#cWmark" href="#cWmark"/><path d="M-7,-38 L7,-38 L0,-49 Z" fill="#14120E"/><path d="M0,-49 L-7,-61 L7,-61 Z" fill="#14120E"/></g><text x="150" y="260" font-size="11.5" font-weight="bold" fill="#14120E" text-anchor="end">WEST — 9 quick flashes</text><text x="150" y="276" font-size="10.5" fill="#3E5A66" text-anchor="end">pass on its WEST side</text><path d="M506,265 L522,265" stroke="#5B7C93" stroke-width="2.4" marker-end="url(#crdA)"/><path d="M340,434 L340,450" stroke="#5B7C93" stroke-width="2.4" marker-end="url(#crdA)"/><path d="M174,265 L158,265" stroke="#5B7C93" stroke-width="2.4" marker-end="url(#crdA)"/><text x="10" y="492" font-size="11" fill="#3E4A54">Clock-face trick: East = 3 flashes, South = 6 + 1 long, West = 9 — and North never stops. Yellow/black bands as drawn; the cones are what you read first.</text></svg></div><p>Memory trick: think of a clock face — 3, 6, 9 o'clock for East, South, West.</p>
-<p><strong>3. Black-and-red striped buoy</strong> — the danger is right underneath it. Flash-flashes twice. Give it a wide berth.</p>
-<p><strong>4. Red-and-white striped buoy</strong> — safe water all around, often the start of a channel. Pass any side.</p>
-<p><strong>5. All-yellow buoy</strong> — "special": a zone with its own rules. Check your chart or the app for what it means.</p>
+    </g><g transform="translate(340,125)"><use xlink:href="#cNmark" href="#cNmark"/><path d="M0,-52 L-7,-40 L7,-40 Z" fill="#14120E"/><path d="M0,-64 L-7,-52 L7,-52 Z" fill="#14120E"/></g><text x="318" y="118" font-size="11.5" font-weight="bold" fill="#14120E" text-anchor="end">NORTH — constant quick white</text><text x="318" y="134" font-size="10.5" fill="#3E5A66" text-anchor="end">pass on its NORTH side</text><g transform="translate(480,265)"><use xlink:href="#cEmark" href="#cEmark"/><path d="M0,-38 L-7,-49 L7,-49 Z" fill="#14120E"/><path d="M-7,-49 L7,-49 L0,-61 Z" fill="#14120E"/></g><text x="528" y="260" font-size="11.5" font-weight="bold" fill="#14120E" text-anchor="start">EAST — 3 quick flashes</text><text x="528" y="276" font-size="10.5" fill="#3E5A66" text-anchor="start">pass on its EAST side</text><g transform="translate(340,400)"><use xlink:href="#cSmark" href="#cSmark"/><path d="M-7,-40 L7,-40 L0,-52 Z" fill="#14120E"/><path d="M-7,-52 L7,-52 L0,-64 Z" fill="#14120E"/></g><text x="340" y="464" font-size="11.5" font-weight="bold" fill="#14120E" text-anchor="middle">SOUTH — 6 quick + 1 long</text><text x="340" y="480" font-size="10.5" fill="#3E5A66" text-anchor="middle">pass on its SOUTH side</text><g transform="translate(200,265)"><use xlink:href="#cWmark" href="#cWmark"/><path d="M-7,-38 L7,-38 L0,-49 Z" fill="#14120E"/><path d="M0,-49 L-7,-61 L7,-61 Z" fill="#14120E"/></g><text x="150" y="260" font-size="11.5" font-weight="bold" fill="#14120E" text-anchor="end">WEST — 9 quick flashes</text><text x="150" y="276" font-size="10.5" fill="#3E5A66" text-anchor="end">pass on its WEST side</text><path d="M506,265 L522,265" stroke="#5B7C93" stroke-width="2.4" marker-end="url(#crdA)"/><path d="M340,434 L340,450" stroke="#5B7C93" stroke-width="2.4" marker-end="url(#crdA)"/><path d="M174,265 L158,265" stroke="#5B7C93" stroke-width="2.4" marker-end="url(#crdA)"/><text x="10" y="492" font-size="11" fill="#3E4A54">Clock-face trick: East = 3 flashes, South = 6 + 1 long, West = 9 — and North never stops. Yellow/black bands as drawn; the cones are what you read first.</text></svg></div><div class="clocktrick"><span class="ct-tag">&#187;&#187; THE CLOCK-FACE TRICK</span>Count the quick white flashes and picture a clock: <strong>3</strong> flashes = East (3 o'clock), <strong>6</strong> + one long flash = South (6 o'clock), <strong>9</strong> = West (9 o'clock). North flashes non-stop (12 o'clock). For the top marks: North's cones both point <strong>up</strong>, South's both point <strong>down</strong>. East's point <strong>out</strong> (like an egg), West's point <strong>in</strong> (like a wine glass).</div>
+<p><strong>3–6. The others.</strong> Isolated danger (black and red), safe water (red and white) and special (yellow) marks are in the cards above.</p>
 <p><strong>Two marks in a line?</strong> That's a <strong>transit</strong> — keep the two marks lined up and you're on the safe path. If they drift apart, you're sliding off. (Same trick tells you whether your anchor is holding — Module 5.)</p>
 <p><strong>The wreck buoy</strong> — <strong>blue and yellow</strong>, flashing alternately — marks a <strong>new wreck</strong> until it's cleared or permanent marks are set. Keep well clear; a fresh wreck is an uncharted hazard.</p>
 <p><strong>Orange-and-black posts and buoys</strong> mark ski lanes — go straight through on the right side of the lane. <strong>Black-and-white</strong> ones mark reserved areas. And never tie your boat to any marker — they're there to keep people alive, not hold your boat.</p>
