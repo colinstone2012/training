@@ -136,3 +136,13 @@ Full-course legal-claim sweep happens in the clean-up phase.
 - Callout conversions (wording unchanged): M4.1 club-underway-conditions para -> SBC RULE; M7.3 swimming-off bullet -> DANGER; M7.8 carbon-monoxide bullet -> DANGER; M6.4 "Never winch alone" bullet -> DANGER (promoted out of the deploy list).
 - Strap-lines: all ten set (M0 WELCOME ABOARD, M1 KNOW YOUR BOAT, M2 BEFORE YOU GO, M3 HELP IS A CALL AWAY, M4 AT THE HELM, M5 ON THE WATER, M6 ANCHORED, M7 OUT ON THE GULF, M8 WHEN IT GOES SIDEWAYS, M9 HOME AND HOSED).
 - Numbered lists for procedures and bullets for factors were already the site convention - verified during the pass, no conversions needed.
+
+## No-text-lost audit (final)
+
+Automated audit: every <p>/<li> block (60+ chars) from main's m0-m7 was checked against the restructured tree (entity-normalised). 414 blocks checked; every unmatched block is one of:
+- meta-line and quiz-format rewrites (intentional, logged above);
+- the m0 lesson-0.2/0.3 rebuild (intro paras replaced - logged in phase 2a);
+- VERIFY-marker insertions and cross-ref fixes (m1 fuel, m2 lifejacket law, m2 briefing ref);
+- the logged merges (m2 trip-report + two-independent paras; m6(old) 6.1 fitting li deduped into m2.6's existing version; old 6.3 li merged into 2.8);
+- the old-M6 fire-sequence variant - PARKED in /tmp/sbc/m8-fire-sequence.html (old 7.4 already held the sequence; the parked file keeps the alternate wording).
+One real defect was caught by the audit and FIXED: lesson 8.11 had lost the 8-step abandon-ship ordered list in the old-7.9 split - restored from main's copy.
