@@ -5,6 +5,7 @@ One pass for Colin. Markers with a real URL are already sourced - check the clai
 - **VERIFY** — `m1.html` — url — Haines Hunter SF545 Certificate of Survey load rating
 - **COLIN** — `m2.html` — local examples — the specific headlands, channels and build-up signs you teach on the water
 - **VERIFY** — `m2.html` — url
+- **VERIFY** — `m2.html` — url — Haines Hunter SF545 Certificate of Survey load rating
 - **VERIFY** — `m2.html` — url
 - **VERIFY** — `m3.html` — url — Maritime NZ / Coastguard rules on unlicensed emergency use
 - **VERIFY** — `m5.html` — url — MPI fishing rules, DOC marine reserve rules, regional navigation bylaw
