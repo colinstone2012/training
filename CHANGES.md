@@ -127,3 +127,12 @@ Full-course legal-claim sweep happens in the clean-up phase.
 - Duplicate H1 removed, stray "<p>#</p>" removed (the old-M7 one from the brief's clean-up list).
 - Retitled "Module 8 - Emergencies", meta "Module 8 of 9 - about 56 minutes", quiz header M7->M8.
 - Note: the old-6.6 fire-sequence park file is confirmed redundant (old 7.4 already held the sequence) - no restore needed.
+
+## Phase 4 - Formatting system
+
+- Component CSS appended to all 12 pages (objectives box, key-takeaways box, four callout types, refresher-link style) - built from the existing palette variables only (navy/gold/surface + the site's existing #B03A2E red for DANGER).
+- Objectives box ("By the end of this module you'll be able to...", verbs-first) added to all ten modules; key-takeaways box added before the quiz (before the nextline on m0, which has no quiz).
+- All planted refresher links restyled to the .refresher component.
+- Callout conversions (wording unchanged): M4.1 club-underway-conditions para -> SBC RULE; M7.3 swimming-off bullet -> DANGER; M7.8 carbon-monoxide bullet -> DANGER; M6.4 "Never winch alone" bullet -> DANGER (promoted out of the deploy list).
+- Strap-lines: all ten set (M0 WELCOME ABOARD, M1 KNOW YOUR BOAT, M2 BEFORE YOU GO, M3 HELP IS A CALL AWAY, M4 AT THE HELM, M5 ON THE WATER, M6 ANCHORED, M7 OUT ON THE GULF, M8 WHEN IT GOES SIDEWAYS, M9 HOME AND HOSED).
+- Numbered lists for procedures and bullets for factors were already the site convention - verified during the pass, no conversions needed.
