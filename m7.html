@@ -8,15 +8,150 @@ body{font-family:'DM Sans',-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-
 header{background:var(--navydeep);color:#fff;padding:44px 20px 34px}
 .wrap{max-width:860px;margin:0 auto;padding:0 18px}
 .eyebrow{font-family:'Space Mono',ui-monospace,monospace;font-size:12px;letter-spacing:.12em;margin-bottom:10px}
-header .eyebrow{color:var(--gold)}
-h1{font-family:'Hanken Grotesk','DM Sans',sans-serif;font-size:clamp(30px,5.6vw,44px);font-weight:800;line-height:1.12;margin:8px 0 14px}
-main{padding:34px 0}
-.meta{color:var(--muted);font-size:14px}
-.notice{background:var(--surfacesec);border-left:4px solid var(--gold);padding:14px 18px;border-radius:0 6px 6px 0;margin-top:22px}
-.nextline{text-align:center;margin:40px 0 10px}
-.nextline a{color:var(--navy);font-weight:700;text-decoration:none;border-bottom:2px solid var(--gold)}
-em{font-style:italic}
-</style></head><body><header><div class="wrap"><div class="eyebrow">MODULE 7 &#183; SBC &#183; SUBSCRIPTION BOAT CLUB &#183; AUCKLAND</div><h1>Module 7 - <em>Out on the Gulf</em></h1></div></header><main><div class="wrap">
-<p class="meta">SBC Skipper &#183; Module 7 of 9 &#183; under rebuild</p>
-<div class="notice"><em>This page is being built as part of the course restructure. Content arrives in the next release.</em></div>
-<p class="nextline"><a href="m6.html">&#171;&#171; Previous</a> &#183; <a href="m8.html">Next module &#187;&#187;</a></p></div></main></body></html>
+header .eyebrow,.quiz .eyebrow{color:var(--gold)}
+.module>.eyebrow{color:var(--muted)}
+h1{font-family:'Hanken Grotesk','DM Sans',-apple-system,'Segoe UI',Roboto,sans-serif;font-size:40px;line-height:1.1;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--gold)}
+header .chip{font-family:'Space Mono',ui-monospace,monospace;font-size:12px;color:rgba(255,255,255,.75);margin-top:12px}
+.banner{width:100%;max-width:560px;display:block;margin:22px auto 0}
+.oct{clip-path:polygon(6% 0,94% 0,100% 12%,100% 88%,94% 100%,6% 100%,0 88%,0 12%)}
+nav.toc{background:var(--navy);display:flex;flex-wrap:wrap;gap:6px;padding:12px 16px;position:sticky;top:0;z-index:5}
+nav.toc a{font-family:'Space Mono',ui-monospace,monospace;color:#fff;text-decoration:none;font-size:12px;padding:5px 10px;border:1px solid rgba(255,255,255,.25);border-radius:2px}
+nav.toc a:hover{border-color:var(--gold);color:var(--gold)}
+nav.toc2{position:static;background:var(--surfacemuted);border-bottom:1px solid var(--surfacesec)}
+nav.toc2 a{color:var(--navy);border-color:rgba(0,49,83,.18)}
+nav.toc2 a:hover{border-color:var(--navy)}
+.modchips button{font-family:'DM Sans',sans-serif;background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35);padding:8px 16px;border-radius:2px 12px 2px 12px;font-size:13px;cursor:pointer;margin:3px}
+.modchips button.cur{background:var(--gold);color:var(--navy);border-color:var(--gold);font-weight:bold}
+main{padding:26px 0 40px}
+.module{max-width:860px;margin:0 auto 34px;padding:0 18px}
+.module h1{font-size:34px;margin:4px 0 14px;color:var(--navy)}
+.modintro{max-width:720px;margin:0 auto 18px}
+.lesson{background:#fff;border:1px solid var(--surfacesec);border-radius:2px 10px 2px 10px;padding:22px 24px;margin:16px auto;max-width:760px}
+.lesson h2{font-family:'Hanken Grotesk','DM Sans',sans-serif;font-size:20px;color:var(--navy);margin-bottom:10px}
+.mins{font-family:'Space Mono',ui-monospace,monospace;font-size:11px;color:var(--muted)}
+.lesson p{margin:8px 0}
+.lesson table{width:100%;border-collapse:collapse;margin:10px 0;font-size:13.5px}
+.lesson th{background:var(--navy);color:#fff;text-align:left;padding:7px 9px}
+.lesson td{border:1px solid var(--surfacesec);padding:7px 9px}
+.check{background:var(--surfacemuted);border-left:3px solid var(--gold);padding:11px 14px;margin:12px 0;font-size:14px}
+.check-tag{display:block;font-family:'Space Mono',ui-monospace,monospace;font-size:10px;letter-spacing:.1em;color:var(--muted);margin-bottom:4px}
+.slot{background:var(--surfacesec);border-left:3px solid var(--navy);padding:10px 14px;margin:12px 0;font-size:13px}
+.slot-tag{display:block;font-family:'Space Mono',ui-monospace,monospace;font-size:10px;letter-spacing:.1em;color:var(--muted);margin-bottom:4px}
+.chevlist{list-style:none;padding-left:0}
+.chevlist li{margin:7px 0;padding-left:26px;position:relative}
+.chev{position:absolute;left:0;font-family:'Space Mono',ui-monospace,monospace;color:var(--navy);font-weight:bold}
+.quiz{background:var(--navydeep);color:#fff;padding:30px 24px;max-width:860px;margin:24px auto;border-radius:2px 14px 2px 14px}
+.quiz h2{font-family:'Hanken Grotesk',sans-serif;font-size:24px;margin-bottom:8px;color:#fff}
+.quiz .lesson h2,.qcard{font-family:'DM Sans',sans-serif}
+.startbtn{font-family:'DM Sans',sans-serif;background:var(--gold);color:var(--navy);border:none;padding:11px 20px;border-radius:2px 12px 2px 12px;font-size:14px;font-weight:bold;cursor:pointer}
+.startbtn:hover{filter:brightness(1.06)}
+.quizapp{max-width:640px;margin:14px auto 0}
+.dots{text-align:center;margin-bottom:10px}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.25);margin:0 3px}
+.dot.done{background:var(--gold)}
+.dot.cur{background:#fff}
+.qcard{background:var(--navy);border-radius:3px;padding:18px 20px}
+.qmeta{font-family:'Space Mono',ui-monospace,monospace;font-size:11px;color:var(--gold);margin-bottom:8px}
+.qstem{font-size:16px;margin-bottom:12px}
+.opt{display:block;width:100%;text-align:left;background:rgba(255,255,255,.07);color:#fff;border:1px solid rgba(255,255,255,.25);padding:10px 12px;margin:6px 0;border-radius:2px;font-size:14px;cursor:pointer;font-family:'DM Sans',sans-serif}
+.opt:hover:not(:disabled){border-color:var(--gold)}
+.opt.correct{background:rgba(234,185,101,.25);border-color:var(--gold)}
+.opt.wrong{background:rgba(176,58,46,.3);border-color:#B03A2E}
+.why{display:none;margin-top:10px;font-size:13.5px;line-height:1.5}
+.why.show{display:block}
+.score{font-family:'Hanken Grotesk',sans-serif;font-size:22px;padding:10px;border-radius:3px}
+.score.pass{color:var(--gold)}
+.score.fail{color:#F3C1B0}
+footer{background:var(--navydeep);color:rgba(255,255,255,.85);text-align:center;padding:30px 16px;font-size:13px}
+footer .tag{font-family:'Hanken Grotesk',sans-serif;font-size:18px;color:#fff;margin-bottom:6px}
+footer .tag em{font-style:normal;color:var(--gold)}
+footer .fine{font-family:'Space Mono',ui-monospace,monospace;font-size:10.5px;color:rgba(255,255,255,.55);margin-top:8px}
+hr{border:none;border-top:1px solid var(--surfacesec);margin:14px 0}
+.svgwrap img{display:block;max-width:100%;height:auto}
+.tideshots{display:flex;gap:10px;margin:10px 0 4px}
+.tideshots img{width:50%;height:auto;display:block;border:1px solid var(--surfacesec);border-radius:3px}
+@media(max-width:640px){
+nav.toc{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;padding:8px 12px;scrollbar-width:none}
+nav.toc::-webkit-scrollbar{display:none}
+nav.toc a{white-space:nowrap;flex:0 0 auto}
+nav.toc2{position:static;max-height:80px;overflow-y:auto;flex-wrap:wrap}
+header{padding:32px 16px 26px}
+h1{font-size:30px}
+.lesson{padding:16px}
+}</style>
+<header><div class="wrap"><div class="eyebrow">&#8212; MODULE 7 &#183; SBC &#183; SUBSCRIPTION BOAT CLUB &#183; AUCKLAND</div><div class="eyebrow">— OUT ON THE GULF</div><h1>Module 7 - <em>Out on the Gulf</em></h1></div></header>
+<nav class="toc"><a href="index.html">Home</a><a href="m0.html">M0 Welcome</a><a href="m1.html">M1 Your boat</a><a href="m2.html">M2 Before you go</a><a href="m3.html">M3 Safety kit</a><a href="m4.html">M4 Boat handling</a><a href="m5.html">M5 Rules of the water</a><a href="m6.html">M6 Anchoring</a><a href="m7.html">M7 Out on the Gulf</a><a href="m8.html">M8 Emergencies</a><a href="m9.html">M9 Coming home</a><a href="glossary.html">Glossary</a></nav>
+<main><div class="wrap"><section class="module" id="module"><div class="modintro"><p><strong>SBC Skipper · Module 7 of 9 · ≈ 40 minutes · Quiz coming</strong></p>
+<p>The Gulf is what the membership is <em>for</em>. This module is the fun half — fishing, towing the kids on biscuits, watching dolphins off the bow — run the same way as everything else: the rules that protect the place and the people, learned once, used every time.</p>
+<hr></div>
+
+<section class="lesson" id="m7-7-1"><h2>Lesson 7.1 — Kids, alcohol &amp; who can drive <span class="mins">≈ 4 min</span></h2>
+<ul class="chevlist"><li><span class="chev">&#187;&#187;</span><strong>Alcohol:</strong> the skipper stays sober. Alcohol hits twice as hard on the water — sun, motion, spray. Both the patrol and the club will act on it.</li></li><li><span class="chev">&#187;&#187;</span><strong>Alcohol:</strong> the skipper stays sober. Alcohol hits twice as hard on the water — sun, motion, spray. Both the patrol and the club will act on it.</li><li><span class="chev">&#187;&#187;</span><strong>Kids driving:</strong> the law is about what the boat <strong>can do</strong>: if a boat <strong>can go</strong> faster than 10 knots, nobody under 15 drives it — unless someone <strong>15 or older</strong> is <strong>directly supervising from within arm's reach of the controls</strong> <code>[VERIFY: url — AT harbourmaster guidance: supervisor must be 15 or older]</code>. (It doesn't matter how slowly you're actually going — if the boat can do it, the rule applies.) <strong>On SBC boats it's stricter:</strong> the person who booked must be <strong>16 or older</strong>, passengers don't drive unless the skipper asks, and kids-at-the-wheel practice only happens with the club's say-so at induction.</li></li></ul>
+<div class="check"><span class="check-tag">&#187;&#187; KNOWLEDGE CHECK</span>Your 13-year-old takes the wheel while you sit in the bow; the boat is rolling along at a gentle 5 knots. The boat can do 35 knots. What's wrong with this picture? (Under 15 — the rule looks at what the boat CAN do, not how fast you're going today. And the supervising person must be <strong>15 or older</strong> and within arm's reach of the controls. <code>[VERIFY: url]</code> Plus it's not how SBC boats operate at all.)</div>
+<hr></section>
+
+<section class="lesson" id="m7-7-2"><h2>Lesson 7.2 — Towing people: skis, wakeboards &amp; biscuits <span class="mins">≈ 5 min</span></h2>
+<div class="slot"><span class="slot-tag">&#187;&#187; CLUB MEDIA SLOT</span><span class="slot-body">STILLS - M3-06 towing stills</span></div>
+<ul class="chevlist"><li><span class="chev">&#187;&#187;</span><strong>Alcohol:</strong> the skipper stays sober. Alcohol hits twice as hard on the water — sun, motion, spray. Both the patrol and the club will act on it.</li><li><span class="chev">&#187;&#187;</span><strong>Kids driving:</strong> the law is about what the boat <strong>can do</strong>: if a boat <strong>can go</strong> faster than 10 knots, nobody under 15 drives it — unless someone <strong>15 or older</strong> is <strong>directly supervising from within arm's reach of the controls</strong> <code>[VERIFY: url — AT harbourmaster guidance: supervisor must be 15 or older]</code>. (It doesn't matter how slowly you're actually going — if the boat can do it, the rule applies.) <strong>On SBC boats it's stricter:</strong> the person who booked must be <strong>16 or older</strong>, passengers don't drive unless the skipper asks, and kids-at-the-wheel practice only happens with the club's say-so at induction.</li><li><span class="chev">&#187;&#187;</span><strong>Towing a skier or biscuit:</strong> the person being towed wears a lifejacket. <strong>If you tow above 5 knots</strong>, someone <strong>10 or older</strong> must be aboard who tells the driver immediately if anything goes wrong. <strong>No towing after dark.</strong> 5 knots in the slow zones. On our boats: the <strong>ski pole is for skiers and wakeboarders only</strong> — tubes and biscuits tow from a bridle on both back cleats.</li></li><li><span class="chev">&#187;&#187;</span><strong>Bait board:</strong> fit it for fishing; <strong>remove it before tilting the engine</strong> — the cowling strikes it.</li><li><span class="chev">&#187;&#187;</span><strong>Rods and tackle:</strong> stowed forward on the berths while underway; sinkers down by the reel, never swinging on the rod tip; loose hooks and knives stowed; a bucket of water and rags ready before the lines go in.</li><li><span class="chev">&#187;&#187;</span><strong>Lines and the propeller:</strong> all lines in before the engine goes in gear.</li><li><span class="chev">&#187;&#187;</span><strong>Filleting onboard is against club policy</strong> — use the Kai Ika service at Z Pier.</li><li><span class="chev">&#187;&#187;</span><strong>Swimming off the boat:</strong> engine off, key out, propeller hazard briefed — the ladder is beside the prop.</li><li><span class="chev">&#187;&#187;</span><strong>Towing:</strong> ski pole only for release-able tows (skier/wakeboarder); direct-towed toys via a <strong>bridle</strong> (a V-shaped rope pair) on both rear cleats; observer 10+ aboard; towed person in a lifejacket; no towing after dark.</li></li></ul>
+<div class="check"><span class="check-tag">&#187;&#187; KNOWLEDGE CHECK</span>One more biscuit run at 20:30, sunset at 20:40? (Fine — lifejacket on, watcher aboard, done before dark. Towing stops at sunset, every time.)</div>
+<p><em><a href="m2.html#m2-2-6">↩ Refresher: lifejackets — Module 2.6.</a></em> The towed person wears one, every time.</p>
+<hr></section>
+
+<section class="lesson" id="m7-7-3" data-audience="club"><h2>Lesson 7.3 — Fishing on an SBC boat <span class="mins">≈ 5 min</span></h2>
+<div class="slot"><span class="slot-tag">&#187;&#187; CLUB MEDIA SLOT</span><span class="slot-body">STILLS - M1-09 bait board</span></div>
+<ul class="chevlist"><li><span class="chev">&#187;&#187;</span><strong>Bait board:</strong> fit it for fishing; <strong>remove it before tilting the engine</strong> — the cowling strikes it.</li></li><li><span class="chev">&#187;&#187;</span><strong>Bait board:</strong> fit it for fishing; <strong>remove it before tilting the engine</strong> — the cowling strikes it.</li><li><span class="chev">&#187;&#187;</span><strong>Rods and tackle:</strong> stowed forward on the berths while underway; sinkers down by the reel, never swinging on the rod tip; loose hooks and knives stowed; a bucket of water and rags ready before the lines go in.</li></li><li><span class="chev">&#187;&#187;</span><strong>Bait board:</strong> fit it for fishing; <strong>remove it before tilting the engine</strong> — the cowling strikes it.</li><li><span class="chev">&#187;&#187;</span><strong>Rods and tackle:</strong> stowed forward on the berths while underway; sinkers down by the reel, never swinging on the rod tip; loose hooks and knives stowed; a bucket of water and rags ready before the lines go in.</li><li><span class="chev">&#187;&#187;</span><strong>Lines and the propeller:</strong> all lines in before the engine goes in gear.</li></li><li><span class="chev">&#187;&#187;</span><strong>Bait board:</strong> fit it for fishing; <strong>remove it before tilting the engine</strong> — the cowling strikes it.</li><li><span class="chev">&#187;&#187;</span><strong>Rods and tackle:</strong> stowed forward on the berths while underway; sinkers down by the reel, never swinging on the rod tip; loose hooks and knives stowed; a bucket of water and rags ready before the lines go in.</li><li><span class="chev">&#187;&#187;</span><strong>Lines and the propeller:</strong> all lines in before the engine goes in gear.</li><li><span class="chev">&#187;&#187;</span><strong>Filleting onboard is against club policy</strong> — use the Kai Ika service at Z Pier.</li></li><li><span class="chev">&#187;&#187;</span><strong>Bait board:</strong> fit it for fishing; <strong>remove it before tilting the engine</strong> — the cowling strikes it.</li><li><span class="chev">&#187;&#187;</span><strong>Rods and tackle:</strong> stowed forward on the berths while underway; sinkers down by the reel, never swinging on the rod tip; loose hooks and knives stowed; a bucket of water and rags ready before the lines go in.</li><li><span class="chev">&#187;&#187;</span><strong>Lines and the propeller:</strong> all lines in before the engine goes in gear.</li><li><span class="chev">&#187;&#187;</span><strong>Filleting onboard is against club policy</strong> — use the Kai Ika service at Z Pier.</li><li><span class="chev">&#187;&#187;</span><strong>Swimming off the boat:</strong> engine off, key out, propeller hazard briefed — the ladder is beside the prop.</li></li></ul>
+<div class="check"><span class="check-tag">&#187;&#187; KNOWLEDGE CHECK</span>You're tilted up at anchor for lunch and want to run home. Checklist? (Bait board off, trim down, all lines and rods stowed, swimmers clear, lifejackets on before the engine starts.)</div>
+<hr></section>
+
+<section class="lesson" id="m7-7-4"><h2>Lesson 7.4 — Fishing rules &amp; protected places <span class="mins">≈ 7 min</span></h2>
+<section class="lesson" id="m3-3-11"><div class="slot"><span class="slot-tag">&#187;&#187; CLUB MEDIA SLOT</span><span class="slot-body">STILLS - M3-07 reserve boundary + measure stick + official app</span></div>
+<p>Fishing is half the reason people join SBC — and it has its own rulebook, from two places. <strong>Fisheries rules</strong> (sizes, daily limits, closures) come from the government's fisheries ministry (MPI). <strong>On-the-water rules</strong> (speed, ski lanes, obstructions) come from the Auckland Council navigation bylaw — the 5-knot material you already know from Lessons 3.2 and 3.7. Same habit covers both: check before you go, every time.</p>
+<p><strong>No licence needed</strong> — recreational sea fishing in New Zealand is free for everyone. Free doesn't mean rule-less: every species has <strong>minimum sizes</strong> and <strong>daily bag limits</strong>, they differ between areas, and they change. The area matters: all three SBC marinas sit in the <strong>Auckland (East) management area</strong> — the Hauraki Gulf side. The west coast (Kaipara, Manukau) is a different area with different numbers. <strong>Check the official app before every trip</strong> — the MPI fishing rules app works offline at the ramp: pick your area (Auckland East), pick the species, see today's limits. Never run last year's numbers.</p>
+<p><strong>Measure, don't guess.</strong> A plastic measure stick costs a few dollars — carry one. Undersized fish go back promptly, whatever the species. Keep your catch <strong>whole</strong> onboard: size limits need measurable fish (the club's no-filleting rule in Module 4 does the same job). Take only what you'll actually eat.</p>
+<p><strong>Rock lobsters (crayfish)</strong> are measured differently from finfish — by weight and body length, and the rules differ by species and by area. Check the app for today's rules, and keep them whole until you're home (the club's no-filleting rule covers all catch). And <strong>toheroa is closed by default</strong> — it can't be taken unless MPI declares an open season; check the current rules before you even think about it.</p>
+<p><strong>Marine reserves — absolute no-take.</strong> In our patch: <strong>Goat Island (Leigh), Tāwharanui, Long Bay-Okura and Te Matuku (Waiheke)</strong> — plus the one you can't miss from Westhaven: <strong>Motu Manawa–Pollen Island</strong>, 500 hectares of the inner Waitematā Harbour right next door. Inside a reserve boundary: no fishing of any kind, and no taking or harming any sea life — including shells, seaweed and rocks. Don't feed the fish. Swimming, snorkelling and boating through are fine. Ignoring this is prosecuted: in August 2026, three fishers were each fined $600 for fishing inside a marine reserve.</p>
+<p><strong>High protection areas — new in October 2025.</strong> New high protection and seafloor protection areas came into force in the Hauraki Gulf in October 2025, with fishing restrictions alongside the existing reserves. Check the DOC map for the current boundaries before you plan a fish spot — they are law the same way reserves are. <code>[VERIFY: url — DOC Hauraki Gulf high protection areas]</code></p>
+<p><strong>Temporary closures and rāhui are live rules too.</strong> As at October 2026: <strong>no mussels, pāua or packhorse cray within one nautical mile of Waiheke Island</strong> (in place until August 2028); <strong>cockles closed at Umupuia Beach</strong>; <strong>cockles, mussels, oysters and pipi closed at Te Mātā and Waipatukahu</strong> on the Coromandel side; and two-year <strong>rockpool collection bans</strong> around Whangaparāoa, Kawau Bay and Ōmaha. Several of these are rāhui — closures requested by iwi and put in place through the fisheries rules, so these particular closures are enforceable; they also carry real cultural weight. The boundaries and any changes are mapped on MPI's website — treat them like a chart.</p>
+<p><strong>Selling or trading catch is illegal</strong> — recreationally caught seafood cannot be sold, bought or swapped. Full stop.</p>
+<p><strong>See something wrong?</strong> Undersized fish kept, lines in a reserve, nets where they shouldn't be: call <strong>0800 4 POACHER (0800 476 224)</strong> — anonymous, and it gets acted on.</p>
+<div class="check"><span class="check-tag">&#187;&#187; KNOWLEDGE CHECK</span>You're anchored inside the reserve boundary at Goat Island and a passenger hooks a snapper. What now? (Release it — inside a reserve nothing may be taken, even by accident. Move outside the boundary before anyone drops a line.)</div>
+<div class="check"><span class="check-tag">&#187;&#187; KNOWLEDGE CHECK</span>Half the crew wants pipi from the rocks at Army Bay for dinner. Fine? (No — rockpool collection is banned around Whangaparāoa right now, and shellfish rules change often: check the app for that spot, that day, every time.)</div>
+<hr>
+<p>#</p></section>
+<hr></section>
+
+<section class="lesson" id="m7-7-5"><h2>Lesson 7.5 — Caulerpa &amp; biosecurity <span class="mins">≈ 4 min</span></h2>
+<div class="slot"><span class="slot-tag">&#187;&#187; CLUB MEDIA SLOT</span><span class="slot-body">VIDEO - M7N-01 caulerpa: what it looks like and where it is</span></div>
+<p><strong>Exotic caulerpa</strong> is an invasive seaweed spreading through the Hauraki Gulf — and it travels on <strong>anchors, chain, and fishing or dive gear</strong>. Once it establishes it smothers the seabed, and the rules arrive fast.</p>
+<p><strong>Controlled Area Notices (CANs) set the rules</strong>, and they differ by area:</p>
+<ul class="chevlist"><li><span class="chev">&#187;&#187;</span><strong>Anchor ban zones</strong> — some areas ban anchoring outright (around Hauturu/Little Barrier, out to the 40 m contour). No anchor, no visiting.</li><li><span class="chev">&#187;&#187;</span><strong>Check-and-clean zones</strong> — you can anchor, but your gear must be <strong>clean of seaweed before you move on</strong>: lift and inspect anchor and chain, bag anything that comes up, bin it ashore.</li></ul>
+<p><strong>Before every trip:</strong> check the current CAN map — the zones change as the seaweed moves. <strong>The rules change, so the map — not this lesson — is the source of truth.</strong></p>
+<p>If you find seaweed on your gear: <strong>bag it and bin it ashore</strong> — never back over the side. To report suspected caulerpa outside known areas: <strong>0800 80 88 66</strong>. <code>[VERIFY: url — MPI caulerpa rules and current CAN map]</code></p>
+<hr></section>
+
+<section class="lesson" id="m7-7-6"><h2>Lesson 7.6 — Marine mammals &amp; seabirds <span class="mins">≈ 4 min</span></h2>
+<div class="slot"><span class="slot-tag">&#187;&#187; CLUB MEDIA SLOT</span><span class="slot-body">VIDEO - M7N-02 dolphins off the bow — how to behave</span></div>
+<p>The Gulf has resident dolphins, orca and — the reason to be careful — <strong>Bryde's whales</strong>, which surface low and slow and are easy to hurt. The rules for approaching whales and dolphins are simple:</p>
+<ul class="chevlist"><li><span class="chev">&#187;&#187;</span><strong>Slow down</strong> near any marine mammal — wake-crest speed or less.</li><li><span class="chev">&#187;&#187;</span><strong>Don't cut through a pod.</strong> Steer behind or well wide of them.</li><li><span class="chev">&#187;&#187;</span><strong>No more than a few boats close by</strong> — if other boats are already with the animals, stay out.</li><li><span class="chev">&#187;&#187;</span><strong>Let them leave.</strong> The animals decide when it's over — never chase, encircle or block them.</li></ul>
+<p><strong>Seabirds:</strong> give resting and nesting flocks a wide berth — don't land on colonies, and don't feed birds from the boat. <code>[VERIFY: DOC guidance — marine mammal approach rules and seabird colonies]</code></p>
+<hr></section>
+
+<section class="lesson" id="m7-7-7"><h2>Lesson 7.7 — Navigating the Gulf <span class="mins">≈ 6 min</span></h2>
+<div class="slot"><span class="slot-tag">&#187;&#187; CLUB MEDIA SLOT</span><span class="slot-body">VIDEO - M7N-03 plotting a route on the SF545 plotter</span></div>
+<p><strong>Set the route on the plotter before you leave the dock</strong>, then check it against what the chart can't show you:</p>
+<ul class="chevlist"><li><span class="chev">&#187;&#187;</span><strong>Route:</strong> plot start → fishing spot → lunch → home; the plotter gives distance and time — compare both against your fuel plan and your daylight window.</li><li><span class="chev">&#187;&#187;</span><strong>Hazards:</strong> run the route through the chart — shallow patches, rocks and reefs sit where the fun spots are. <code>[COLIN: local hazards list — the specific reefs, rocks and channels members will actually cross]</code></li><li><span class="chev">&#187;&#187;</span><strong>Shipping channels:</strong> big ships can't dodge — cross at right angles, keep clear of berthed ships (Module 5.6).</li><li><span class="chev">&#187;&#187;</span><strong>Cable zones:</strong> charted — no anchoring in them (Module 6.3).</li><li><span class="chev">&#187;&#187;</span><strong>Today's operating limit:</strong> the app shows which band the club is operating in — plan inside it (Module 2.4).</li></ul>
+<hr></section>
+
+<section class="lesson" id="m7-7-8"><h2>Lesson 7.8 — Looking after your crew <span class="mins">≈ 5 min</span></h2>
+<div class="slot"><span class="slot-tag">&#187;&#187; CLUB MEDIA SLOT</span><span class="slot-body">VIDEO - M7N-04 crew care on the water</span></div>
+<ul class="chevlist"><li><span class="chev">&#187;&#187;</span><strong>Seasickness:</strong> look at the horizon, fresh air, stay out of the cabin. Sufferers sit amidships where the ride is softest.</li><li><span class="chev">&#187;&#187;</span><strong>Sun and dehydration:</strong> hats, sunscreen, water — the spray and breeze hide how hard the sun hits out here.</li><li><span class="chev">&#187;&#187;</span><strong>Staying warm:</strong> wind chill is real — layers on the way home, when everyone is wet and the sun is low.</li><li><span class="chev">&#187;&#187;</span><strong>Carbon monoxide:</strong> a running engine exhausts CO at the transom — <strong>no one sits on the swim platform or near the exhaust while the engine runs.</strong></li><li><span class="chev">&#187;&#187;</span><strong>Propellers:</strong> engine off, key out, before anyone swims (Lesson 7.3).</li></ul>
+<hr></section>
+
+<section class="quiz" id="quiz"><div class="eyebrow">&#8212; M7 QUIZ</div><h2>Test the module</h2>
+<p style="color:#fff;opacity:.85">Quiz coming — questions are being rebuilt for the new module structure.</p>
+</section></section>
+<p class="nextline"><a href="m6.html">&#171;&#171; Previous</a> &#183; <a href="m8.html">Next module &#187;&#187;</a></p></div></main>
+<footer><div class="tag">The fleet is waiting. <em>Sea you out there.</em></div>
+<div class="fine">&#187;&#187; SBC &#183; SUBSCRIPTION BOAT CLUB &#183; AUCKLAND &#183; BRAND MANUAL 2.0 PALETTE &#8212; LOGO LOCKUP PENDING ASSET PACK</div></footer><script src="media.js" defer></script>
+</body></html>

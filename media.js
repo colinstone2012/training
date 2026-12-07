@@ -3,7 +3,7 @@
   function idsOf(slot) {
     var el = slot.querySelector('.slot-body');
     if (!el) return [];
-    var m = el.textContent.match(/\b[MS]\d-\d\d[a-z]?(?:\/\d\d)?\b/g) || [];
+    var m = el.textContent.match(/\b[MS]\dN?-\d\d[a-z]?(?:\/\d\d)?\b/g) || [];
     var ids = [];
     m.forEach(function (raw) {
       var parts = raw.split('/');

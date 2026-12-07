@@ -1,22 +1,110 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;700;800&family=DM+Sans:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<title>SBC Skipper - Course complete</title><style>
+<title>SBC Skipper - Course complete: what's next</title><style>
 :root{--navy:#003153;--navydeep:#000435;--gold:#EAB965;--surface:#FFFEF2;--surfacemuted:#F7F4E9;--surfacesec:#F2EFE0;--muted:rgba(0,49,83,.62)}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:'DM Sans',-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;background:var(--surface);color:var(--navy);line-height:1.6}
 header{background:var(--navydeep);color:#fff;padding:44px 20px 34px}
 .wrap{max-width:860px;margin:0 auto;padding:0 18px}
 .eyebrow{font-family:'Space Mono',ui-monospace,monospace;font-size:12px;letter-spacing:.12em;margin-bottom:10px}
-header .eyebrow{color:var(--gold)}
-h1{font-family:'Hanken Grotesk','DM Sans',sans-serif;font-size:clamp(30px,5.6vw,44px);font-weight:800;line-height:1.12;margin:8px 0 14px}
-main{padding:34px 0}
-.meta{color:var(--muted);font-size:14px}
-.notice{background:var(--surfacesec);border-left:4px solid var(--gold);padding:14px 18px;border-radius:0 6px 6px 0;margin-top:22px}
-.nextline{text-align:center;margin:40px 0 10px}
-.nextline a{color:var(--navy);font-weight:700;text-decoration:none;border-bottom:2px solid var(--gold)}
-em{font-style:italic}
-</style></head><body><header><div class="wrap"><div class="eyebrow">SBC &#183; SUBSCRIPTION BOAT CLUB &#183; AUCKLAND</div><h1>Course complete - <em>what&#8217;s next</em></h1></div></header><main><div class="wrap">
-<p class="meta">The finish line</p>
-<div class="notice"><em>This page is being built as part of the course restructure. Content arrives in the next release.</em></div>
-<p class="nextline"><a href="m9.html">&#171;&#171; Previous</a> &#183; <a href="index.html">&#187;&#187; Back to the course</a></p></div></main></body></html>
+header .eyebrow,.quiz .eyebrow{color:var(--gold)}
+.module>.eyebrow{color:var(--muted)}
+h1{font-family:'Hanken Grotesk','DM Sans',-apple-system,'Segoe UI',Roboto,sans-serif;font-size:40px;line-height:1.1;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--gold)}
+header .chip{font-family:'Space Mono',ui-monospace,monospace;font-size:12px;color:rgba(255,255,255,.75);margin-top:12px}
+.banner{width:100%;max-width:560px;display:block;margin:22px auto 0}
+.oct{clip-path:polygon(6% 0,94% 0,100% 12%,100% 88%,94% 100%,6% 100%,0 88%,0 12%)}
+nav.toc{background:var(--navy);display:flex;flex-wrap:wrap;gap:6px;padding:12px 16px;position:sticky;top:0;z-index:5}
+nav.toc a{font-family:'Space Mono',ui-monospace,monospace;color:#fff;text-decoration:none;font-size:12px;padding:5px 10px;border:1px solid rgba(255,255,255,.25);border-radius:2px}
+nav.toc a:hover{border-color:var(--gold);color:var(--gold)}
+nav.toc2{position:static;background:var(--surfacemuted);border-bottom:1px solid var(--surfacesec)}
+nav.toc2 a{color:var(--navy);border-color:rgba(0,49,83,.18)}
+nav.toc2 a:hover{border-color:var(--navy)}
+.modchips button{font-family:'DM Sans',sans-serif;background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35);padding:8px 16px;border-radius:2px 12px 2px 12px;font-size:13px;cursor:pointer;margin:3px}
+.modchips button.cur{background:var(--gold);color:var(--navy);border-color:var(--gold);font-weight:bold}
+main{padding:26px 0 40px}
+.module{max-width:860px;margin:0 auto 34px;padding:0 18px}
+.module h1{font-size:34px;margin:4px 0 14px;color:var(--navy)}
+.modintro{max-width:720px;margin:0 auto 18px}
+.lesson{background:#fff;border:1px solid var(--surfacesec);border-radius:2px 10px 2px 10px;padding:22px 24px;margin:16px auto;max-width:760px}
+.lesson h2{font-family:'Hanken Grotesk','DM Sans',sans-serif;font-size:20px;color:var(--navy);margin-bottom:10px}
+.mins{font-family:'Space Mono',ui-monospace,monospace;font-size:11px;color:var(--muted)}
+.lesson p{margin:8px 0}
+.lesson table{width:100%;border-collapse:collapse;margin:10px 0;font-size:13.5px}
+.lesson th{background:var(--navy);color:#fff;text-align:left;padding:7px 9px}
+.lesson td{border:1px solid var(--surfacesec);padding:7px 9px}
+.check{background:var(--surfacemuted);border-left:3px solid var(--gold);padding:11px 14px;margin:12px 0;font-size:14px}
+.check-tag{display:block;font-family:'Space Mono',ui-monospace,monospace;font-size:10px;letter-spacing:.1em;color:var(--muted);margin-bottom:4px}
+.slot{background:var(--surfacesec);border-left:3px solid var(--navy);padding:10px 14px;margin:12px 0;font-size:13px}
+.slot-tag{display:block;font-family:'Space Mono',ui-monospace,monospace;font-size:10px;letter-spacing:.1em;color:var(--muted);margin-bottom:4px}
+.chevlist{list-style:none;padding-left:0}
+.chevlist li{margin:7px 0;padding-left:26px;position:relative}
+.chev{position:absolute;left:0;font-family:'Space Mono',ui-monospace,monospace;color:var(--navy);font-weight:bold}
+.quiz{background:var(--navydeep);color:#fff;padding:30px 24px;max-width:860px;margin:24px auto;border-radius:2px 14px 2px 14px}
+.quiz h2{font-family:'Hanken Grotesk',sans-serif;font-size:24px;margin-bottom:8px;color:#fff}
+.quiz .lesson h2,.qcard{font-family:'DM Sans',sans-serif}
+.startbtn{font-family:'DM Sans',sans-serif;background:var(--gold);color:var(--navy);border:none;padding:11px 20px;border-radius:2px 12px 2px 12px;font-size:14px;font-weight:bold;cursor:pointer}
+.startbtn:hover{filter:brightness(1.06)}
+.quizapp{max-width:640px;margin:14px auto 0}
+.dots{text-align:center;margin-bottom:10px}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.25);margin:0 3px}
+.dot.done{background:var(--gold)}
+.dot.cur{background:#fff}
+.qcard{background:var(--navy);border-radius:3px;padding:18px 20px}
+.qmeta{font-family:'Space Mono',ui-monospace,monospace;font-size:11px;color:var(--gold);margin-bottom:8px}
+.qstem{font-size:16px;margin-bottom:12px}
+.opt{display:block;width:100%;text-align:left;background:rgba(255,255,255,.07);color:#fff;border:1px solid rgba(255,255,255,.25);padding:10px 12px;margin:6px 0;border-radius:2px;font-size:14px;cursor:pointer;font-family:'DM Sans',sans-serif}
+.opt:hover:not(:disabled){border-color:var(--gold)}
+.opt.correct{background:rgba(234,185,101,.25);border-color:var(--gold)}
+.opt.wrong{background:rgba(176,58,46,.3);border-color:#B03A2E}
+.why{display:none;margin-top:10px;font-size:13.5px;line-height:1.5}
+.why.show{display:block}
+.score{font-family:'Hanken Grotesk',sans-serif;font-size:22px;padding:10px;border-radius:3px}
+.score.pass{color:var(--gold)}
+.score.fail{color:#F3C1B0}
+footer{background:var(--navydeep);color:rgba(255,255,255,.85);text-align:center;padding:30px 16px;font-size:13px}
+footer .tag{font-family:'Hanken Grotesk',sans-serif;font-size:18px;color:#fff;margin-bottom:6px}
+footer .tag em{font-style:normal;color:var(--gold)}
+footer .fine{font-family:'Space Mono',ui-monospace,monospace;font-size:10.5px;color:rgba(255,255,255,.55);margin-top:8px}
+hr{border:none;border-top:1px solid var(--surfacesec);margin:14px 0}
+.svgwrap img{display:block;max-width:100%;height:auto}
+.tideshots{display:flex;gap:10px;margin:10px 0 4px}
+.tideshots img{width:50%;height:auto;display:block;border:1px solid var(--surfacesec);border-radius:3px}
+@media(max-width:640px){
+nav.toc{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;padding:8px 12px;scrollbar-width:none}
+nav.toc::-webkit-scrollbar{display:none}
+nav.toc a{white-space:nowrap;flex:0 0 auto}
+nav.toc2{position:static;max-height:80px;overflow-y:auto;flex-wrap:wrap}
+header{padding:32px 16px 26px}
+h1{font-size:30px}
+.lesson{padding:16px}
+}</style>
+<header><div class="wrap"><div class="eyebrow">&#8212; SBC &#183; SUBSCRIPTION BOAT CLUB &#183; AUCKLAND</div><h1>Course complete - <em>what&#8217;s next</em></h1></div></header>
+<nav class="toc"><a href="index.html">Home</a><a href="m0.html">M0 Welcome</a><a href="m1.html">M1 Your boat</a><a href="m2.html">M2 Before you go</a><a href="m3.html">M3 Safety kit</a><a href="m4.html">M4 Boat handling</a><a href="m5.html">M5 Rules of the water</a><a href="m6.html">M6 Anchoring</a><a href="m7.html">M7 Out on the Gulf</a><a href="m8.html">M8 Emergencies</a><a href="m9.html">M9 Coming home</a><a href="glossary.html">Glossary</a></nav>
+<main><div class="wrap">
+<div data-audience="club"><section class="lesson" id="fin-next" style="background:var(--surfacesec)"><h2>What happens next <span class="mins">&#8212; the practical</span></h2>
+<p>You've done the theory; the last step is the water. <strong>Book your practical session in the app</strong> — a qualified SBC instructor takes you and up to four crew out on one of the club boats for the on-water pass.</p>
+<ul class="chevlist"><li><span class="chev">&#187;&#187;</span><strong>What it involves:</strong> the same skills this course taught — the check-in, the five-minute walk, low-speed control, berthing and departing, anchoring, the MOB drill — demonstrated and then done by you until it's boring.</li><li><span class="chev">&#187;&#187;</span><strong>How sign-off works in Waka Ops:</strong> the instructor records your practical pass against your membership in Waka Ops — that's what opens solo bookings on the fleet. Your module quizzes must all be passed before the session.</li><li><span class="chev">&#187;&#187;</span><strong>After that:</strong> book any boat, any base, any day. The fleet is waiting.</li></ul>
+<hr></section></div>
+
+<section class="lesson" id="fin-card" style="max-width:820px"><h2>The skipper card <span class="mins">— print me / save me</span></h2>
+<p>One page, everything that keeps a day boring. Print it, or screenshot it and keep it on your phone.</p>
+<div style="background:var(--surfacemuted);border:2px solid var(--navy);border-radius:4px;padding:18px 20px">
+<p style="margin-bottom:6px"><strong>GO / NO-GO</strong> — weather + tide + fuel + crew + skipper fatigue. Any doubt on any one = change the plan.</p>
+<p style="margin-bottom:6px"><strong>THE BRIEFING ORDER</strong> — 1 Vessel orientation &middot; 2 Safety gear locations &middot; 3 Lifejacket fitting &middot; 4 VHF &amp; Ch 16 &middot; 5 House rules &middot; 6 Onboard hazards &middot; 7 Medical &middot; 8 Emergencies.</p>
+<p style="margin-bottom:6px"><strong>MAYDAY</strong> (grave and imminent danger, Ch 16) — "Mayday, Mayday, Mayday — this is [vessel, callsign ×3] — Mayday [vessel, callsign] — position — nature — assistance required — people on board — conditions — Over." Then listen; repeat and activate the EPIRB.</p>
+<p style="margin-bottom:6px"><strong>NUMBERS</strong> — Emergency 111 &middot; Coastguard *500 (0800 BOATIE non-urgent) &middot; VHF Ch 16 always monitored &middot; Caulerpa 0800 80 88 66.</p>
+<p style="margin-bottom:6px"><strong>5-KNOT RULE</strong> — 5 kn within 50 m of any boat or person in the water, within 200 m of the shore or any structure, within 200 m of a divers flag, and whenever anyone is hanging over the side. <em>(Speed zones: <a href="m5.html#m5-5-2">Module 5.2</a>.)</em></p>
+<p style="margin:0"><strong>ANCHOR RATIO</strong> — 5:1 scope-to-depth, the club standard in all conditions. Lay the chain out; the anchor rides on what reaches the bottom. <em>(<a href="m6.html#m6-6-2">Module 6.2</a>.)</em></p>
+</div>
+<hr></section>
+
+<section class="lesson" id="fin-links"><h2>Back through the course</h2>
+<p><a href="m0.html">M0 Welcome &amp; key terms</a> &middot; <a href="m1.html">M1 Your boat</a> &middot; <a href="m2.html">M2 Before you go</a> &middot; <a href="m3.html">M3 Safety kit</a> &middot; <a href="m4.html">M4 Boat handling</a> &middot; <a href="m5.html">M5 Rules of the water</a> &middot; <a href="m6.html">M6 Anchoring</a> &middot; <a href="m7.html">M7 Out on the Gulf</a> &middot; <a href="m8.html">M8 Emergencies</a> &middot; <a href="m9.html">M9 Coming home</a> &middot; <a href="glossary.html">Glossary</a></p>
+<hr></section>
+</div></main>
+<p class="nextline" style="text-align:center;margin:40px 0"><a href="m9.html">&#171;&#171; Previous</a> &#183; <a href="index.html">&#187;&#187; Back to the course</a></p>
+<footer><div class="tag">The fleet is waiting. <em>Sea you out there.</em></div>
+<div class="fine">&#187;&#187; SBC &#183; SUBSCRIPTION BOAT CLUB &#183; AUCKLAND &#183; BRAND MANUAL 2.0 PALETTE</div></footer>
+</body></html>
