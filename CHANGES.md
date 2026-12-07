@@ -185,3 +185,8 @@ Not built. The WakaOps data notes were NOT written either (they belong to sectio
 
 - The chart sheets' raster rules (no anchoring over cables, no fishing in reserves/prohibited areas, drying-height timing) carry an adjacent [VERIFY] note covering MPI/DOC/bylaw sources - the artwork's claims are part of the course.
 - M2.6's what's-on-board para (jacket counts, port-seat stowage, 6 persons, 440 kg) is club-marked; the 440 kg claim there carries its own [VERIFY] marker. The shared lifejacket rule and fitting teaching stay public.
+
+## M6-04 media substitution (Colin)
+
+- The grab bag slot changed from VIDEO to STILLS: `VIDEO - M6-04 grab bag laid out` → `STILLS - M6-04 equipment layout`, filled by `img/M6-04.jpg` (Equipment Layout.png converted, 1800px jpg). The still and the SF545 bag-location/contents block are club-marked.
+- Live-verified: the still loads in the slot and the grab-bag text renders (a stray div close that truncated the section was caught and fixed).
