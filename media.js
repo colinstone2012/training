@@ -88,6 +88,10 @@
     });
   }
   var slots = document.querySelectorAll('.slot');
+  slots.forEach(function (slot) {
+    var b = slot.querySelector('.slot-body');
+    if (b && /\bapp\b|phone/i.test(b.textContent)) slot.classList.add('phone');
+  });
   var chain = Promise.resolve();
   slots.forEach(function (slot) { chain = chain.then(function () { return upgrade(slot); }); });
 })();
