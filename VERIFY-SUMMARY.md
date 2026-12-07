@@ -7,6 +7,7 @@ One pass for Colin. Markers with a real URL are already sourced - check the clai
 - **VERIFY** — `m2.html` — url
 - **VERIFY** — `m2.html` — url
 - **VERIFY** — `m3.html` — url — Maritime NZ / Coastguard rules on unlicensed emergency use
+- **VERIFY** — `m5.html` — url — MPI fishing rules, DOC marine reserve rules, regional navigation bylaw
 - **VERIFY** — `m6.html` — https://www.mpi.govt.nz/caulerpa-rules — MPI caulerpa rules and current CAN map
 - **VERIFY** — `m6.html` — url
 - **VERIFY** — `m7.html` — https://at.govt.nz/infringements-fines/harbourmaster-infringements — supervisor must be 15 or older
