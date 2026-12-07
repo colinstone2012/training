@@ -146,3 +146,11 @@ Automated audit: every <p>/<li> block (60+ chars) from main's m0-m7 was checked 
 - the logged merges (m2 trip-report + two-independent paras; m6(old) 6.1 fitting li deduped into m2.6's existing version; old 6.3 li merged into 2.8);
 - the old-M6 fire-sequence variant - PARKED in /tmp/sbc/m8-fire-sequence.html (old 7.4 already held the sequence; the parked file keeps the alternate wording).
 One real defect was caught by the audit and FIXED: lesson 8.11 had lost the 8-step abandon-ship ordered list in the old-7.9 split - restored from main's copy.
+
+## Post-audit repairs (reviewer findings)
+
+- m7 rebuilt cleanly: lessons 7.1-7.4 re-extracted with disjoint per-li parsing (the earlier regex crossed li boundaries), the nested old section removed from 7.4, stale refs fixed ("Lesson 3.2/3.7" -> Module 5.2/5.7; the no-filleting ref -> Lesson 7.3).
+- m7 legal-claim sweep: [VERIFY] markers added to the towing observer-age and no-towing-after-dark rules, no-licence-needed, size/measurement, crayfish, reserves, rāhui and selling-catch claims (14 markers on the page).
+- m1: wrapped as club content per brief 4.2 - all lessons + intro marked, 1.2 (The engine & drive) left shared as the outboard-basics exception; the fuel-para wrapper repaired to a clean <p>.
+- m9.2: the electrics-off bullet now carries [COLIN: confirm fuel-dock electrics SOP] instead of stating the unresolved rule as settled.
+- m8 collision lesson reference check: no stale "Lesson 7.9" ref present (the earlier report was from a stale copy); m8.2's Pan-Pan step is named in the ladder intro with the M3.1 refresher.

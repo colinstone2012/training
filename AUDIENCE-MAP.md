@@ -19,6 +19,8 @@ Build switch: add class `no-club` to `<body>` to hide every marked block for a p
 | M9 (all) | Every lesson + intro | entirely club content (fuel dock, wash-down, check-out, defect reporting, trip report) |
 | finish | Practical session / Waka Ops sign-off block | club programme detail |
 
+M1: ALL lessons marked club (1.1, 1.3-1.7 + intro) except 1.2 "The engine & drive" which stays shared as the general outboard-basics section (per brief 4.2). M4.1 SBC RULE callout and M6.2 windlass/chain-counter/safety-clip li are marked. M9.2's fuel-dock electrics bullet carries [COLIN: confirm fuel-dock electrics SOP] pending the club answer.
+
 Everything unmarked is shared seamanship (rules of the water, buoyage, weather, VHF basics, emergencies) and ships in the public build.
 
 Also marked: M4.1 SBC RULE callout (club underway conditions); M6.2 windlass-on-the-bow / chain-counter / safety-clip inventory li (SF545 hardware - the technique paragraphs stay shared).
