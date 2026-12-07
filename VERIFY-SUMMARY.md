@@ -8,6 +8,7 @@ One pass for Colin. Markers pointing at club docs (MTOP, Certificate of Survey) 
 - **VERIFY** — `m2.html` — on the club's MTOP and the SF545 Certificate of Survey — load rating
 - **VERIFY** — `m2.html` — url
 - **VERIFY** — `m3.html` — url — Maritime NZ / Coastguard rules on unlicensed emergency use
+- **VERIFY** — `m3.html` — url — Maritime NZ: false distress penalties
 - **VERIFY** — `m5.html` — url — MPI fishing rules, DOC marine reserve rules, regional navigation bylaw
 - **VERIFY** — `m6.html` — https://www.mpi.govt.nz/caulerpa-rules — MPI caulerpa rules and current CAN map
 - **VERIFY** — `m6.html` — url
