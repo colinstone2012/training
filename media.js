@@ -34,17 +34,20 @@
       var f = document.createElement('iframe');
       f.src = iframeUrl; f.style.width = '100%'; f.style.aspectRatio = '16 / 9'; f.style.border = '0';
       f.allow = 'fullscreen; picture-in-picture';
-      slot.appendChild(f);
+      var fi = document.createElement('div'); fi.className = 'phone'; fi.appendChild(f);
+      slot.appendChild(fi);
       return;
     }
     if (isVideo(src)) {
       var v = document.createElement('video');
       v.controls = true; v.preload = 'metadata'; v.style.width = '100%'; v.src = src;
-      slot.appendChild(v);
+      var pv = document.createElement('div'); pv.className = 'phone'; pv.appendChild(v);
+      slot.appendChild(pv);
     } else {
       var im = document.createElement('img');
       im.src = src; im.style.width = '100%';
-      slot.appendChild(im);
+      var pi = document.createElement('div'); pi.className = 'phone'; pi.appendChild(im);
+      slot.appendChild(pi);
     }
   }
   function knownMedia(src) {
@@ -90,7 +93,7 @@
   var slots = document.querySelectorAll('.slot');
   slots.forEach(function (slot) {
     var b = slot.querySelector('.slot-body');
-    if (b && /\bapp\b|phone/i.test(b.textContent)) slot.classList.add('phone');
+    if (b && /\bapp\b|phone/i.test(b.textContent)) slot.dataset.phone = '1';
   });
   var chain = Promise.resolve();
   slots.forEach(function (slot) { chain = chain.then(function () { return upgrade(slot); }); });
