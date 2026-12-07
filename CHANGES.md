@@ -29,3 +29,101 @@ Brief section 7 resolves section 2's redirect requirement: every old URL (`m0.ht
 
 ### Notes for later phases
 - Stray `<p>#</p>` spotted in `m0.html` (line ~101) in addition to the old M5/M7 ones the brief lists - add to the clean-up list.
+
+## Phase 2 (part 1) - M0 rebuild + glossary
+
+- M0 title unified: "Welcome & key terms" (title tag, header h1, module h1, strap).
+- Strap-line set to "WELCOME ABOARD" per brief section 6.5.
+- Removed the duplicate in-main H1 + eyebrow (duplicate-title fix).
+- Removed the duplicate M0-01 media slot (kept the top one).
+- Lesson 0.2 rebuilt as "Twelve terms that matter" - the brief's 12 must-know terms (kill cord drafted new, consistent with M1/M4 wording).
+- Lesson 0.3 deleted; all 34 terms moved to `glossary.html` (alphabetical), including the two near-duplicate plotter/chart entries kept verbatim.
+- Knowledge checks moved with their terms: cleat + knots checks stay in 0.2; scuppers + underway checks moved to the glossary "Test yourself" block (their terms are glossary-only now).
+- "How this course works" block added with `data-audience="club"` (induction-not-qualification line).
+- Meta line: "Module 0 of 9 - about 15 minutes" (6 + 8 lesson mins).
+- MOB glossary entry cross-reference updated Module 7 -> Module 8 (new order).
+- Stray `<p>#</p>` in m0 removed (in addition to the brief's old-M5/old-M7 list).
+- TOC nav updated in all module pages to the new 10-module chain + glossary.
+
+## Phase 2 (part 2) - M2 rebuilt to the real timeline; old M6 trimmed
+
+New M2 lesson order (brief 4.3): 2.1 Weather / 2.2 Tides / 2.3 Trip plan (five lines) / 2.4 Go-no-go decision (NEW) / 2.5 Check-in & pre-departure / 2.6 Lifejackets (merged) / 2.7 Skipper's briefing / 2.8 Trip report & close the loop.
+
+- Weather (2.1): go/no-go habit para, operating-bands table, management para and the 28 kn check MOVED to new 2.4. 12 kn check stays with weather.
+- Go/no-go (2.4): new lesson built from the moved pieces + a five-factor checklist (weather, tide, fuel link to M1.3, crew, skipper fatigue).
+- Trip plan (2.3): the five-line plan from old 2.6; checks and report content moved to 2.8.
+- Lifejackets (2.6): old 2.1 merged with old 6.1 - the serviceability bullet, the findable-by-search-pattern sentence and the 28 kg child-jacket check came from old 6.1; the duplicate inventory/child/own-jacket bullets were NOT duplicated (old 2.1 already covered them). Old 6.1's "M2-01 refresher" slot dropped (same video as the merged lesson's M2-01 slot).
+- Trip report (2.8): old 2.6 report paras + old 6.3's two-independent-means content merged into one para (plotter third-layer clause kept); three checks: close-within-30, VHF-fails fallbacks, phone-dead (from old 6.3).
+- Check-in (2.5): the "Appendix A" reference replaced with an inline app check-in club block (no appendix exists) - data-audience="club".
+- Cross-ref fix: briefing's "(Lesson 2.1)" lifejacket reference -> "(Lesson 2.6)".
+- Meta line: "Module 2 of 9 - about 62 minutes".
+- Old M6 (now m3.html): lessons 6.1 and 6.3 DELETED (merged into M2); stray "<p>#</p>" removed. Remaining old-M6 sections: 6.2 VHF, 6.4 EPIRB, 6.5 flares, 6.6 fire/extinguisher, 6.7 Coastguard.
+- Quiz displacement (logged, not edited - quizzes rebuilt after the course build): the old M6 bank (36 q) will contain trip-report/two-independent-ways questions whose content now lives in M2.8; M2's bank (29 q) may contain go/no-go questions whose gust-band table moved from 2.4 to 2.4 (same module, new lesson) - no displacement within M2.
+
+### Open [VERIFY] items (colin to check before go-live; remove the inline <code>[VERIFY: url]</code> markers after checking)
+1. m2.html 2.6 - "since 9 October 2026, New Zealand requires exactly this standard on recreational craft of 6 m or less" (needs the NZ rule source URL).
+2. m2.html 2.8 - "regional bylaws require" two independent means of communication (needs the Auckland navigation bylaw source).
+Full-course legal-claim sweep happens in the clean-up phase.
+
+### Wording provenance
+- M0's kill-cord entry (the one new term in the twelve) reuses M4's established sentence ("clipped to you whenever the engine runs; it stops the engine if you leave the helm - the cheapest life-saving device on the boat") per the no-invented-facts rule.
+- Glossary integrity verified: 34 terms, all unique, alphabetical, both plotter/chart-plotter entries kept verbatim, 2 self-checks.
+
+## Phase 2 (part 3) - M3 rebuilt (old M6 slimmed + old M3 gains), old 3.9 split
+
+- New M3 = old M6 content, retitled "Module 3 - Safety kit & communications", strap "HELP IS A CALL AWAY", meta "Module 3 of 9 - about 44 minutes", quiz header M6->M3.
+- Lesson numbering: 6.2->3.1 VHF, 6.4->3.2 EPIRB, 6.5->3.3 Flares, 6.6->3.4 Fire extinguisher & first aid kit, 6.7->3.5 Coastguard.
+- Phonetic alphabet (para + spelling SVG + the Spell-ZME check) moved from old 3.9 into 3.1; the VHF lesson's "home ground - Module 3" forward reference now reads "spelled letter by letter below".
+- Distress signals para ("Signals you might see - or use") moved from old 3.9 into 3.3 Flares.
+- Fire lesson 3.4 keeps locations/types only (extinguisher + first aid kit); the full 5-step engine-fire sequence, the "if the fire won't die" para and the smoke-from-cowling check are PARKED for the M8 Fire & fuel rebuild (/tmp/sbc/m8-fire-sequence.html) - logged so nothing is lost. Mins 8->5.
+- 3.5 Coastguard keeps the full contact list (emergency/non-urgent/medical/trip reports); the being-towed PROCEDURE merges into M8 from old 7.10 in phase 3, with a refresher link back here.
+- Old 3.9 (m5.html) renamed "Flags & sound signals" (8->6 min); phonetic + distress content moved out; divers-flag and red-flag paras, their SVGs, horn signals and the red-flag check remain.
+- Quiz displacement logged (not edited): old M6 bank's phonetic/spelling questions now test content in M3.1 (same module file, so the bank rode along - no cross-module displacement). Old M3 bank may contain phonetic/distress questions - those now test M3.1/3.3 content from m5.html: LISTED for the quiz rebuild.
+
+## Phase 2 (part 4) - M4 reordered; old 4.10 parked for M7
+
+- New order per brief 4.5: 4.1 Controls & helm / 4.2 Low-speed control / 4.3 Hold station & pivot (old 4.5) / 4.4 Marina discipline (unchanged) / 4.5 Departing the berth (old 4.3) / 4.6 Open-water handling & trim (old 4.8) / 4.7 Rough-water discipline (old 4.9) / 4.8 Pontoons & wharves (old 4.7) / 4.9 Berthing: arriving (old 4.6).
+- Old 4.1 was already the short refresher the brief asks for (three habits + club underway rules) - kept as-is.
+- Old 4.10 (Fishing & onboard activities) REMOVED from M4 and parked (/tmp/sbc/m7-old-4-10.html) for the M7 split (fishing lesson + towing-people lesson). Logged as removed-from-here, merged-into-M7 in phase 3.
+- Rough-water 4.7 gained the refresher link back to Module 2.1 (wind against tide).
+- Meta: "Module 4 of 9 - about 65 minutes" (4.1 kept its 8-min length; final recalc sweep in clean-up).
+- The one in-content cross-reference ("Arrive nearly stopped (Lesson 4.2)") is unchanged by the renumbering.
+- Quiz displacement for the rebuild: old 4.10's questions (if any) reference content that moves to M7.
+
+## Phase 2 (part 5) - M6 rebuilt, M1 additions
+
+- M6 (old M5) new order per brief 4.7: 6.1 Knots (minus cleat hitch) / 6.2 Ground tackle / 6.3 Choosing an anchorage (+ caulerpa block under legality) / 6.4 Deploying / 6.5 Retrieving (+ check-and-clean step) / 6.6 Anchoring law, etiquette & moorings (old 5.5+5.6 MERGED) / 6.7 Beaching / 6.8 Overnight. Retitled "Module 6 - Anchoring, beaching & overnight", meta "Module 6 of 9 - about 58 minutes", quiz header M5->M6.
+- Cleat hitch moved to M1.7 ("Lines, fenders & cleats", 6->8 min): the moved text reuses the original wording with its cross-reference adapted ("your everyday dock connection here is the bowline, above"). M1.7's "three knots are taught in Module 5" note now points the clove hitch at Module 6.1. Stray "<p>#</p>" in M1.7 removed.
+- M6.1 keeps bowline + clove hitch with the M5-06 slot, plants the refresher link back to the cleat hitch in M1.7 (real anchor links, per the refresher-link rule); the moorings para's cleat-hitch reference now points at Module 1.7.
+- Caulerpa & biosecurity block added to 6.3 (brief 5.1 content): CAN rules, Hauturu ban to the 40 m contour, check-and-clean zones, bag-and-bin, 0800 80 88 66 report line - [VERIFY: MPI url] marker in place; hard-coded zone lists avoided (links go to MPI at the formatting pass).
+- "Check and clean before you move" step added to 6.5 Retrieving with [VERIFY: url].
+- Quiz bank answer (brief 4.7): the actual M5/M6 bank holds 32 questions - the quiz SECTION line ("served from 32") was correct; the module header's "30" was wrong. The clean-up phase fixes the header. Logged here so the answer is on record.
+- M1.3: visible [VERIFY] note removed from the page (per brief 4.2) - the fuel-dock electrics question is now OPEN ITEM #3 in the VERIFY list.
+- M1 quiz line fixed: "10 questions drawn from a bank of 31 - 80% to pass - unlimited re-sits - instant feedback".
+
+### Open [VERIFY] items (running list)
+1. m2 2.6 - NZ lifejacket rule (6 m, 9 Oct 2026) source URL.
+2. m2 2.8 - regional bylaws, two independent comms source.
+3. m1 1.3 - fuel-dock electrics procedure confirmation (club answer).
+4. m6 6.3 - MPI caulerpa rules/CAN map URL.
+5. m6 6.5 - caulerpa check-and-clean requirement source (same MPI page).
+
+## Phase 2 (part 6) - M5 slimmed and renumbered (completes brief 4.6)
+
+- Old 3.10 (Alcohol, kids & towing) and old 3.11 (Fishing rules & protected places) MOVED OUT of M5 and parked for the M7 build (/tmp/sbc/m7-old-3-10.html, /tmp/sbc/m7-old-3-11.html).
+- FACT FIX applied to the parked kids lesson per brief 4.6: the supervisor for drivers under 15 is now "15 or older and within arm's reach of the controls" (was "over 15 - so at least 16"). Both occurrences corrected with [VERIFY: AT harbourmaster guidance] markers. The separate SBC rule ("the person who booked must be 16 or older") is kept as its own club-strictness statement - Colin to confirm whether SBC keeps the stricter 16+ club stance (VERIFY list item 6).
+- Old 3.8 (Buoys & marks) SPLIT into: 5.8 "Channel & cardinal marks" (intro, IALA grid, channel-edge marks, cardinal marks + both channel/cardinal checks) and 5.9 "Other marks & transits" (isolated danger, safe water, special, transits, wreck buoy, ski lanes, and the "See them on our own water" video block with the M3-09/10/11 marina-run slots).
+- Old 3.7 renamed "The chart: reading the water's map" (marks content now lives in 5.8/5.9).
+- Old 3.9 (flags) is now lesson 5.10.
+- All remaining lessons renumbered 3.1-3.9 -> 5.1-5.9; module retitled "Module 5 - Rules of the water", meta "Module 5 of 9 - about 71 minutes", quiz header M3->M5.
+- M5 now holds: 5.1 Look out & slow down / 5.2 5-knot rule / 5.3 Lights / 5.4 Who goes first / 5.5 Sails, paddles & rivers / 5.6 Big ships / 5.7 The chart / 5.8 Channel & cardinal / 5.9 Other marks & transits / 5.10 Flags & sound signals. Ten lessons, sequential, all slots and checks intact.
+- Quiz displacement for the rebuild: old M3's bank may hold kids/alcohol/fishing questions (content now M7) and the bank's lesson references still say 3.x.
+
+## Phase 2 (part 7) - M8 reordered per brief 4.9 (closes the phase-2 move set)
+
+- New order: 8.1 Skipper mindset / 8.2 Calling for help (SPLIT from old 7.9: the Mayday-DSC-111 ladder with a new ladder intro) / 8.3 Engine failure / 8.4 Towing, being towed & reporting (old 7.10) / 8.5 MOB / 8.6 Grounding / 8.7 Medical / 8.8 Fire & fuel / 8.9 Swamping / 8.10 Collision / 8.11 Abandoning ship (old 7.9's remaining half with both abandon-ship checks). Lesson 8.12 "Caught out" (brief 5.6) is NEW CONTENT - built in phase 3 with the other new lessons.
+- Phantom "M6-06 refresher" slot in the fire lesson swapped for a text refresher link to M3.4 (extinguisher type & location). Logged as the brief required.
+- Refresher links planted: 8.2 -> M3.1 (Pan-Pan/phonetics) + M3.2 (EPIRB); 8.4 -> M3.5 (Coastguard contacts). The full fire sequence was already in old 7.4 - the old-6.6 copy parked in phase 2c was the duplicate and stays out of M3.4.
+- Duplicate H1 removed, stray "<p>#</p>" removed (the old-M7 one from the brief's clean-up list).
+- Retitled "Module 8 - Emergencies", meta "Module 8 of 9 - about 56 minutes", quiz header M7->M8.
+- Note: the old-6.6 fire-sequence park file is confirmed redundant (old 7.4 already held the sequence) - no restore needed.
