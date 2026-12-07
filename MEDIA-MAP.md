@@ -19,14 +19,14 @@ Status: LOADED = media exists (vid/ videos, img/ stills) and fills the slot; WAI
 - **M2-04** — m2.html lesson 2.1 — `VIDEO - M2-04 marine forecast reading` — LOADED (video)
 - **M2-05** — m2.html lesson 2.8 — `VIDEO - M2-05 trip report filed in app` — WAITING
 - **M2-08** — m2.html lesson 2.1 — `VIDEO - M2-08 app recording weather` — WAITING
-- **M2N-01** — m2.html lesson 2.1 — `VIDEO - M2N-01 a sea breeze building on the harbour` — WAITING (addendum slot)
+- **M2N-01** — m2.html lesson 2.1 — `VIDEO - M2N-01 a sea breeze building on the harbour` — WAITING (new slot)
 - **M3-05** — m5.html lesson 5.10 — `STILLS - M3-05 flag cards + phonetic list` — WAITING
 - **M3-06** — m7.html lesson 7.2 — `STILLS - M3-06 towing stills` — WAITING
 - **M3-07** — m7.html lesson 7.4 — `STILLS - M3-07 reserve boundary + measure stick + official app` — LOADED (stills)
 - **M3-09** — m5.html lesson 5.9 — `VIDEO - M3-09 Westhaven: heading out and coming home` — LOADED (video)
 - **M3-10** — m5.html lesson 5.9 — `VIDEO - M3-10 Half Moon Bay: heading out and coming home` — LOADED (video)
 - **M3-11** — m5.html lesson 5.9 — `VIDEO - M3-11 Gulf Harbour: heading out and coming home` — LOADED (video)
-- **M3N-01** — m3.html lesson 3.2 — `VIDEO - M3N-01 reading the plotter position aloud` — WAITING (addendum slot)
+- **M3N-01** — m3.html lesson 3.2 — `VIDEO - M3N-01 reading the plotter position aloud` — WAITING (new slot)
 - **M4-02** — m4.html lesson 4.2 — `VIDEO - M4-02 throttle bursts + pivot` — WAITING
 - **M4-03** — m4.html lesson 4.5 — `VIDEO - M4-03 departing berth` — WAITING
 - **M4-04** — m4.html lesson 4.4 — `VIDEO - M4-04 marina transit` — WAITING
@@ -35,7 +35,7 @@ Status: LOADED = media exists (vid/ videos, img/ stills) and fills the slot; WAI
 - **M4-06b** — m4.html lesson 4.10 — `VIDEO - M4-06b securing` — WAITING
 - **M4-07** — m4.html lesson 4.9 — `VIDEO - M4-07 pontoon alongside` — WAITING
 - **M4-08** — m4.html lesson 4.6 — `VIDEO - M4-08 choppy-day run with trim demo` — WAITING
-- **M4N-01** — m4.html lesson 4.7 — `VIDEO - M4N-01 steering home on a compass and a landmark` — WAITING (addendum slot)
+- **M4N-01** — m4.html lesson 4.7 — `VIDEO - M4N-01 steering home on a compass and a landmark` — WAITING (new slot)
 - **M5-01** — m6.html lesson 6.3 — `VIDEO - M5-01 anchorage selection overhead` — WAITING
 - **M5-02** — m6.html lesson 6.2 — `VIDEO - M5-02 windlass + chain counter` — WAITING
 - **M5-03** — m6.html lesson 6.4 — `VIDEO - M5-03 deploy + set` — WAITING
@@ -46,20 +46,20 @@ Status: LOADED = media exists (vid/ videos, img/ stills) and fills the slot; WAI
 - **M6-02** — m3.html lesson 3.1 — `VIDEO - M6-02 scripted Mayday` — WAITING
 - **M6-02** — m8.html lesson 8.2 — `VIDEO - M6-02 refresher` — WAITING
 - **M6-03** — m3.html lesson 3.4 — `VIDEO - M6-03 EPIRB locate/show` — WAITING
-- **M6-04** — m3.html lesson 3.5 — `VIDEO - M6-04 grab bag laid out` — WAITING
+- **M6-04** — m3.html lesson 3.5 — `STILLS - M6-04 equipment layout` — LOADED (stills)
 - **M6-05** — m3.html lesson 3.5 — `VIDEO - M6-05 flare demonstration` — WAITING
-- **M6N-01** — m6.html lesson 6.6 — `VIDEO - M6N-01 mooring pickup on camera` — WAITING (addendum slot)
+- **M6N-01** — m6.html lesson 6.6 — `VIDEO - M6N-01 mooring pickup on camera` — WAITING (new slot)
 - **M7-02** — m8.html lesson 8.6 — `VIDEO - M7-02 staged MOB drill` — WAITING
 - **M7-03** — m8.html lesson 8.3 — `VIDEO - M7-03 engine-fail response` — WAITING
 - **M7-04** — m8.html lesson 8.7 — `VIDEO - M7-04 grounding response` — WAITING
-- **M7N-01** — m7.html lesson 7.5 — `VIDEO - M7N-01 caulerpa: what it looks like and where it is` — WAITING (addendum slot)
-- **M7N-02** — m7.html lesson 7.6 — `VIDEO - M7N-02 dolphins off the bow — how to behave` — WAITING (addendum slot)
-- **M7N-03** — m7.html lesson 7.7 — `VIDEO - M7N-03 plotting a route on the SF545 plotter` — WAITING (addendum slot)
-- **M7N-04** — m7.html lesson 7.8 — `VIDEO - M7N-04 crew care on the water` — WAITING (addendum slot)
-- **M8N-01** — m8.html lesson 8.5 — `VIDEO - M8N-01 towing another boat, line and bridle` — WAITING (addendum slot)
-- **M9N-01** — m9.html lesson 9.2 — `VIDEO - M9N-01 fuel dock fill on camera` — WAITING (addendum slot)
-- **M9N-02** — m9.html lesson 9.4 — `VIDEO - M9N-02 wash-down walkthrough` — WAITING (addendum slot)
-- **M9N-03** — m9.html lesson 9.5 — `VIDEO - M9N-03 check-out in the app` — WAITING (addendum slot)
+- **M7N-01** — m7.html lesson 7.5 — `VIDEO - M7N-01 caulerpa: what it looks like and where it is` — WAITING (new slot)
+- **M7N-02** — m7.html lesson 7.6 — `VIDEO - M7N-02 dolphins off the bow — how to behave` — WAITING (new slot)
+- **M7N-03** — m7.html lesson 7.7 — `VIDEO - M7N-03 plotting a route on the SF545 plotter` — WAITING (new slot)
+- **M7N-04** — m7.html lesson 7.8 — `VIDEO - M7N-04 crew care on the water` — WAITING (new slot)
+- **M8N-01** — m8.html lesson 8.5 — `VIDEO - M8N-01 towing another boat, line and bridle` — WAITING (new slot)
+- **M9N-01** — m9.html lesson 9.2 — `VIDEO - M9N-01 fuel dock fill on camera` — WAITING (new slot)
+- **M9N-02** — m9.html lesson 9.4 — `VIDEO - M9N-02 wash-down walkthrough` — WAITING (new slot)
+- **M9N-03** — m9.html lesson 9.5 — `VIDEO - M9N-03 check-out in the app` — WAITING (new slot)
 
 ## Status summary
 
@@ -80,14 +80,14 @@ Status: LOADED = media exists (vid/ videos, img/ stills) and fills the slot; WAI
 - **M2-04** — LOADED (video)
 - **M2-05** — WAITING
 - **M2-08** — WAITING
-- **M2N-01** — WAITING (addendum slot)
+- **M2N-01** — WAITING (new slot)
 - **M3-05** — WAITING
 - **M3-06** — WAITING
 - **M3-07** — LOADED (stills)
 - **M3-09** — LOADED (video)
 - **M3-10** — LOADED (video)
 - **M3-11** — LOADED (video)
-- **M3N-01** — WAITING (addendum slot)
+- **M3N-01** — WAITING (new slot)
 - **M4-02** — WAITING
 - **M4-03** — WAITING
 - **M4-04** — WAITING
@@ -96,7 +96,7 @@ Status: LOADED = media exists (vid/ videos, img/ stills) and fills the slot; WAI
 - **M4-06b** — WAITING
 - **M4-07** — WAITING
 - **M4-08** — WAITING
-- **M4N-01** — WAITING (addendum slot)
+- **M4N-01** — WAITING (new slot)
 - **M5-01** — WAITING
 - **M5-02** — WAITING
 - **M5-03** — WAITING
@@ -107,18 +107,18 @@ Status: LOADED = media exists (vid/ videos, img/ stills) and fills the slot; WAI
 - **M6-01** — WAITING
 - **M6-02** — WAITING
 - **M6-03** — WAITING
-- **M6-04** — WAITING
+- **M6-04** — LOADED (stills)
 - **M6-05** — WAITING
-- **M6N-01** — WAITING (addendum slot)
+- **M6N-01** — WAITING (new slot)
 - **M7-01** — UNUSED ID
 - **M7-02** — WAITING
 - **M7-03** — WAITING
 - **M7-04** — WAITING
-- **M7N-01** — WAITING (addendum slot)
-- **M7N-02** — WAITING (addendum slot)
-- **M7N-03** — WAITING (addendum slot)
-- **M7N-04** — WAITING (addendum slot)
-- **M8N-01** — WAITING (addendum slot)
-- **M9N-01** — WAITING (addendum slot)
-- **M9N-02** — WAITING (addendum slot)
-- **M9N-03** — WAITING (addendum slot)
+- **M7N-01** — WAITING (new slot)
+- **M7N-02** — WAITING (new slot)
+- **M7N-03** — WAITING (new slot)
+- **M7N-04** — WAITING (new slot)
+- **M8N-01** — WAITING (new slot)
+- **M9N-01** — WAITING (new slot)
+- **M9N-02** — WAITING (new slot)
+- **M9N-03** — WAITING (new slot)
