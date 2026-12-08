@@ -96,6 +96,165 @@ def runs_to_html(runs):
     return "".join(out)
 
 
+MAP_CSS = """
+:root{--blue:#003153;--gold:#EAB965;--white:#FFFFFF;--ink2:rgba(0,49,83,.68);--rule:rgba(0,49,83,.14);--track:rgba(0,49,83,.28)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',-apple-system,'Segoe UI',Roboto,sans-serif;color:var(--blue);background:var(--white);line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:0 24px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:2px}
+
+.mh{background:var(--blue);color:var(--white);padding:40px 0 48px}
+.mh .logo{display:block;height:34px;width:auto;margin-bottom:44px}
+.mh h1{font-family:'Hanken Grotesk','DM Sans',sans-serif;font-weight:800;font-size:clamp(40px,7vw,64px);line-height:1;letter-spacing:-.02em}
+.mh .lede{margin-top:16px;max-width:34em;font-size:17px;color:rgba(255,255,255,.82)}
+.mh .go{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:30px}
+.resume{display:inline-flex;flex-direction:column;background:var(--gold);color:var(--blue);text-decoration:none;
+  padding:13px 24px 14px;border-radius:2px 14px 2px 14px;font-weight:700;font-size:16px;line-height:1.25}
+.resume small{font-weight:500;font-size:13px;opacity:.8}
+.resume:hover{background:var(--white)}
+.overall{font-size:15px;color:rgba(255,255,255,.82)}
+.overall .bar{display:block;width:180px;height:4px;margin-top:8px;background:rgba(255,255,255,.18);border-radius:2px;overflow:hidden}
+.overall .bar i{display:block;height:100%;width:0;background:var(--gold)}
+
+.route{list-style:none;padding:40px 0 24px}
+.leg{position:relative;padding-left:76px;--p:0}
+.leg::before{content:"";position:absolute;left:26px;top:0;bottom:0;width:4px;
+  background:linear-gradient(var(--gold) calc(var(--p)*100%),transparent 0),
+  repeating-linear-gradient(to bottom,var(--track) 0 7px,transparent 7px 14px)}
+.leg:first-child::before{top:28px}
+.leg:last-child::before{bottom:auto;height:28px}
+.leg summary{list-style:none;cursor:pointer;display:block;padding:14px 0 18px}
+.leg summary::-webkit-details-marker{display:none}
+.wp{position:absolute;left:4px;top:8px;width:48px;height:48px;border-radius:50%;background:var(--white);
+  border:3px solid var(--blue);display:grid;place-items:center;
+  font-family:'Hanken Grotesk',sans-serif;font-weight:800;font-size:20px}
+.leg.started .wp{border-color:var(--gold)}
+.leg.done .wp{background:var(--gold);border-color:var(--gold)}
+.mt{display:block;font-family:'Hanken Grotesk',sans-serif;font-weight:700;font-size:22px;line-height:1.2;letter-spacing:-.01em;padding-right:36px;position:relative}
+.mt::after{content:"";position:absolute;right:6px;top:.35em;width:9px;height:9px;border-right:2.5px solid var(--blue);border-bottom:2.5px solid var(--blue);transform:rotate(45deg);transition:transform .2s}
+details[open] .mt::after{transform:rotate(-135deg);top:.55em}
+.ms{display:block;margin-top:3px;font-size:14px;color:var(--ink2)}
+.leg summary:hover .mt{text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:3px;text-underline-offset:5px}
+
+.lessons{list-style:none;margin:-4px 0 22px;border-top:1px solid var(--rule)}
+.lessons li{border-bottom:1px solid var(--rule)}
+.lessons a{display:grid;grid-template-columns:3.2em 1fr auto;align-items:baseline;gap:12px;padding:11px 4px;text-decoration:none}
+.lessons a:hover{background:rgba(234,185,101,.16)}
+.ln{font-family:'Hanken Grotesk',sans-serif;font-weight:700;font-size:14px;color:var(--ink2)}
+.ltt{font-size:16px}
+.dots{display:flex;gap:4px;align-self:center}
+.dots i{width:8px;height:8px;border-radius:50%;border:1.5px solid var(--track)}
+.dots i.on{background:var(--gold);border-color:var(--gold)}
+
+.foot{padding:8px 0 56px;font-size:14px;color:var(--ink2)}
+@media (max-width:560px){
+  .wrap{padding:0 18px}
+  .leg{padding-left:60px}
+  .leg::before{left:20px}
+  .wp{width:40px;height:40px;font-size:17px;left:2px;top:10px}
+  .mt{font-size:19px}
+  .lessons a{grid-template-columns:2.8em 1fr;row-gap:4px}
+  .dots{grid-column:2}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+"""
+
+MAP_JS = """
+(function(){
+  var C = JSON.parse(document.getElementById('course').textContent);
+  function done(id){ try { return localStorage.getItem('sbc.done.' + id) === '1'; } catch (e) { return false; } }
+  var total = 0, finished = 0, next = null;
+  C.forEach(function(m){
+    var mt = 0, md = 0;
+    m.l.forEach(function(l){
+      l.p.forEach(function(id, i){
+        total++; mt++;
+        var d = done(id);
+        if (d) { finished++; md++; }
+        else if (!next) next = { id: id, m: m, l: l };
+        var dot = document.querySelector('[data-dot="' + id + '"]');
+        if (dot && d) dot.classList.add('on');
+      });
+    });
+    var leg = document.querySelector('[data-mod="' + m.n + '"]');
+    leg.style.setProperty('--p', mt ? md / mt : 0);
+    if (md === mt) leg.classList.add('done');
+    else if (md > 0) leg.classList.add('started');
+    if (md) leg.querySelector('.ms').textContent = m.les + ', ' + (md === mt ? 'all done' : md + ' of ' + mt + ' pages done');
+  });
+  var r = document.getElementById('resume');
+  if (finished === total) {
+    r.innerHTML = 'Course complete<small>Pick any module to review it</small>';
+    r.href = '#route';
+  } else if (finished > 0 && next) {
+    r.innerHTML = 'Continue<small>Lesson ' + next.l.n + ': ' + next.l.t + '</small>';
+    r.href = next.id + '.html';
+    var leg = document.querySelector('[data-mod="' + next.m.n + '"] details');
+    if (leg) leg.open = true;
+  }
+  document.getElementById('overall-n').textContent = finished + ' of ' + total + ' pages done';
+  document.getElementById('overall-bar').style.width = (100 * finished / total) + '%';
+})();
+"""
+
+
+def build_map(manifest, fonts_links, page_total):
+    """Module map: the course drawn as a plotted track, one waypoint per module."""
+    esc = htmlmod.escape
+    data = []
+    legs = []
+    for m in manifest["modules"]:
+        lessons = m["lessons"]
+        npages = sum(len(l["pages"]) for l in lessons)
+        summary = (f'{len(lessons)} lesson{"s" if len(lessons) != 1 else ""}, '
+                   f'{npages} page{"s" if npages != 1 else ""}')
+        data.append({"n": m["module"], "les": f'{len(lessons)} lesson{"s" if len(lessons) != 1 else ""}',
+                     "l": [{"n": l["lesson"], "t": l["title"], "p": [p["id"] for p in l["pages"]]}
+                           for l in lessons]})
+        rows = []
+        for l in lessons:
+            dots = "".join(f'<i data-dot="{p["id"]}"></i>' for p in l["pages"])
+            rows.append(f'<li><a href="{l["pages"][0]["id"]}.html"><span class="ln">{esc(l["lesson"])}</span>'
+                        f'<span class="ltt">{esc(l["title"])}</span><span class="dots" aria-hidden="true">{dots}</span></a></li>')
+        legs.append(
+            f'<li class="leg" data-mod="{esc(m["module"])}"><details>'
+            f'<summary><span class="wp" aria-hidden="true">{esc(m["module"])}</span>'
+            f'<span class="mt">{esc(m["title"])}</span><span class="ms">{summary}</span></summary>'
+            f'<ol class="lessons">{"".join(rows)}</ol></details></li>')
+    first = manifest["modules"][0]["lessons"][0]["pages"][0]["id"]
+    nmods = len(manifest["modules"])
+    course_json = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
+    return f"""<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Skipper course · SBC</title>
+<link rel="icon" href="img/brand/favicon-32.png">
+{fonts_links}
+<style>{MAP_CSS}</style>
+</head><body>
+<header class="mh"><div class="wrap">
+<img class="logo" src="img/brand/SBC-Rev-descriptor-horiz.svg" alt="SBC">
+<h1>Skipper course</h1>
+<p class="lede">{nmods} modules, from your first look at the SF545 to handing the boat back.
+Each video has to be watched before the next page opens.</p>
+<div class="go">
+<a class="resume" id="resume" href="{first}.html">Start the course<small>Module 0: {esc(manifest["modules"][0]["title"])}</small></a>
+<p class="overall"><span id="overall-n">0 of {page_total} pages done</span><span class="bar"><i id="overall-bar"></i></span></p>
+</div>
+</div></header>
+<main class="wrap">
+<ol class="route" id="route">
+{"".join(legs)}
+</ol>
+<p class="foot">For SBC staff only. Your progress is saved in this browser.</p>
+</main>
+<script type="application/json" id="course">{course_json}</script>
+<script>{MAP_JS}</script>
+</body></html>"""
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--site", required=True, help="course repo root")
@@ -265,7 +424,7 @@ border-radius:2px 12px 2px 12px;font-size:14px;font-weight:700;opacity:.45;curso
 {gate}
 {nextbtn}
 </section></div></main>
-<script>window.__next = function(){{ location.href = '{pid if False else ""}NEXT'; }};</script>
+<script>window.__next = function(){{ try {{ localStorage.setItem('sbc.done.{pid}', '1'); }} catch (e) {{}} location.href = 'NEXT'; }};</script>
 <script>{GATE_JS}</script>
 </body></html>"""
                 with open(os.path.join(dist, pid + ".html"), "w", encoding="utf-8") as fh:
@@ -289,25 +448,8 @@ border-radius:2px 12px 2px 12px;font-size:14px;font-weight:700;opacity:.45;curso
         open(pfile, "w", encoding="utf-8").write(t)
 
     # ---- module map index ----
-    index = ['<!doctype html><html lang="en"><head><meta charset="utf-8">'
-             '<meta name="robots" content="noindex,nofollow">'
-             '<title>SBC Skipper · gated build</title>', fonts_links,
-             '<style>main a{color:var(--navy);text-decoration:none;border-bottom:1px solid var(--gold)}'
-             'main a:hover{color:var(--orange)}main{max-width:720px}h2{margin-bottom:2px}h3{margin:14px 0 4px}</style>',
-             f'<link rel="stylesheet" href="gated.css"></head><body>',
-             '<header><div class="wrap"><div class="eyebrow">STAFF GATED BUILD · DO NOT SHARE</div>'
-             '<h1>SBC Skipper — <em>the course map</em></h1></div></header><main><div class="wrap">']
-    for mmod in manifest["modules"]:
-        index.append(f'<h2>Module {mmod["module"]} — {mmod["title"]}</h2>')
-        for les in mmod["lessons"]:
-            index.append(f'<h3>Lesson {les["lesson"]} — {les["title"]}</h3><ul>')
-            for pg in les["pages"]:
-                index.append(f'<li><a href="{pg["id"]}.html">{pg["title"]}</a>'
-                             f'{" · 🎬" if pg["video"] else ""}</li>')
-            index.append("</ul>")
-    index.append("</div></main></body></html>")
     with open(os.path.join(dist, "index.html"), "w", encoding="utf-8") as fh:
-        fh.write("".join(index))
+        fh.write(build_map(manifest, fonts_links, page_no))
 
     with open(os.path.join(dist, "gated.css"), "w", encoding="utf-8") as fh:
         fh.write(src_css)
