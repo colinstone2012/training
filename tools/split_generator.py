@@ -37,27 +37,48 @@ GATE_JS = """
   var bar = document.getElementById('gatebar');
   var label = document.getElementById('gatelabel');
   if (!v || !btn) { return; }
-  var KEY = 'sbc.progress.' + document.body.dataset.page;
-  var state = JSON.parse(localStorage.getItem(KEY) || '{"max":0,"done":false}');
+  var KEY = 'sbc.cover.' + document.body.dataset.page;
+  var state = JSON.parse(localStorage.getItem(KEY) || '{"iv":[]}');
+  var lastPos = null;
+  function merge(a, b) {
+    // merge interval [b[0], b[1]] into sorted disjoint array a
+    var iv = a.concat([b]).sort(function (x, y) { return x[0] - y[0]; });
+    var out = [];
+    for (var i = 0; i < iv.length; i++) {
+      var last = out[out.length - 1];
+      if (last && iv[i][0] <= last[1] + 0.25) { last[1] = Math.max(last[1], iv[i][1]); }
+      else { out.push([iv[i][0], iv[i][1]]); }
+    }
+    return out;
+  }
+  function watched() {
+    var s = 0;
+    for (var i = 0; i < state.iv.length; i++) { s += state.iv[i][1] - state.iv[i][0]; }
+    return Math.min(s, v.duration || 1e9);
+  }
   function pct() {
     if (!v.duration) return 0;
-    return Math.min(100, Math.round(100 * state.max / v.duration));
+    return Math.min(100, Math.round(100 * watched() / v.duration));
   }
   function render() {
     var p = pct();
     if (bar) bar.style.width = p + '%';
-    var unlocked = state.done || p >= 90 || (v.duration && v.ended);
+    var unlocked = p >= 90;
     if (label) label.textContent = p >= 95 ? 'Watched' : p + '% watched' + (unlocked ? '' : ' — watch the rest to continue');
     btn.disabled = !unlocked;
     btn.classList.toggle('unlocked', unlocked);
-    if (unlocked && bar) bar.style.width = '100%';
   }
   v.addEventListener('timeupdate', function () {
-    if (v.currentTime > (state.max || 0)) { state.max = v.currentTime; }
+    var t = v.currentTime;
+    if (lastPos !== null && t > lastPos && t - lastPos <= 2.0) {
+      // contiguous forward playback (2s gap threshold filters seek jumps)
+      state.iv = merge(state.iv, [lastPos, t]);
+    }
+    lastPos = t;
     try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {}
     render();
   });
-  v.addEventListener('ended', function () { state.done = true; render(); });
+  v.addEventListener('seeked', function () { lastPos = v.currentTime; });
   render();
 })();
 """
@@ -208,9 +229,6 @@ def main():
                     elif k in ("diagram", "figure", "tilegrid", "svgdiagram"):
                         content.append(b)
 
-                vid_block = ""
-                if vid_tag:
-                    vid_block = vid_tag
                 gate = ""
                 if vid_tag:
                     gate = (f'<div class="gate"><div class="gatebar"><div id="gatebar"></div></div>'
@@ -244,7 +262,6 @@ border-radius:2px 12px 2px 12px;font-size:14px;font-weight:700;opacity:.45;curso
 <nav class="toc2"><a href="index.html">← Module map</a></nav>
 <main><div class="wrap"><section class="lesson">
 {"".join(content)}
-{vid_block if vid_block else ""}
 {gate}
 {nextbtn}
 </section></div></main>

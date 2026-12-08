@@ -16,6 +16,11 @@ it is always regenerated from the course, never hand-edited.
 
 ## Deploy: nzsbc.com/training (STAFF ONLY until green light)
 
+**Access status: NOT YET ENFORCED.** The steps below are the implementation —
+`/training/` on nzsbc.com is **unverified** until you install the Nginx rule and
+test it (a member-grade visitor must get 401). Until then, do not consider the
+route staff-only.
+
 1. Copy `gated/dist/` to the Oracle VM, e.g. `/var/www/training/`
 2. Nginx: serve it behind basic auth (add inside the nzsbc.com server block):
 
@@ -51,7 +56,13 @@ and there are no links to it from any public page — search engines never see i
 
 ## Gate rules (current defaults)
 
-- Watch ≥90% of the page's video (or it plays to the end) → Continue unlocks.
+- **Watched-time coverage**: the page's video must be genuinely watched to ≥90%
+  (tracked as played intervals, `sbc.cover.*` in localStorage) before Continue
+  unlocks. **Seeking ahead does not count** — skipped ranges are not watched
+  time, so jumping to the end does not unlock.
 - Pages without a video unlock immediately.
 - Progress lives in `localStorage` per page until the spine lands — clearing
   browser data resets it (acceptable for the staff test).
+- Known loophole left open (documented, not hidden): tabs stay on the page
+  counting coverage while unattended — attention-proofing (heartbeat checks)
+  arrives with the progress spine.
