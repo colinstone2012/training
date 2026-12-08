@@ -25,7 +25,13 @@ route staff-only.
 2. Nginx: serve it behind basic auth (add inside the nzsbc.com server block):
 
 ```nginx
-location /training/ {
+# exact /training (no slash) -> send it to the gated path
+location = /training {
+    return 301 /training/;
+}
+# ^~ makes this prefix WIN over any regex locations (.html/.css/.mp4 rules)
+# elsewhere in the config - without it, those could bypass the auth gate
+location ^~ /training/ {
     auth_basic           "SBC staff only";
     auth_basic_user_file /etc/nginx/.htpasswd_sbc;
     alias /var/www/training/;
