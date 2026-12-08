@@ -36,15 +36,26 @@ keeps 98 MB of video out of the marketing repo and decouples deploys.
      `windscreamerboatclub.com` + `tillered.com` AND every individually
      allow-listed staff personal email (per-email rules do not copy — diff
      after creating or those staff are silently locked out).
-   - The pages.dev hostnames (`sbc-training.pages.dev` production + preview
-     `<hash>` URLs): protect them with the **Pages project's built-in
-     Cloudflare Access integration** (project → Settings → Access policy;
-     enable for production AND preview deployments) — Cloudflare generates
-     and manages those apps itself, so no hand-made wildcard apps and no
-     overlapping policies. Then inspect what it generated and set/verify the
-     policy to the same staff include list as the custom-domain app (the
-     generated policy may be empty or default — it must match, or staff get
-     locked out or strangers walk in).
+   - The pages.dev hostnames — follow Cloudflare's documented sequence
+     (developers.cloudflare.com/pages/platform/known-issues, "Enable Access
+     on your *.pages.dev domain"):
+     (1) Workers & Pages → project → Settings → **Enable access policy**
+     (creates the app for preview deployments);
+     (2) Zero Trust → Applications → open that generated app → Configure →
+     under Public hostname **delete the wildcard `*` from the Subdomain
+     field** → Save (rename the app if it errors) — this secures
+     `sbc-training.pages.dev` itself;
+     (3) back in Pages → Settings → **re-enable the access policy** — this
+     recreates the preview app;
+     (4) verify TWO Access apps now exist: one for the `sbc-training.pages.dev`
+     hostname and one for `*.sbc-training.pages.dev` previews — and set/verify
+     BOTH policies' includes to the same staff list as the custom-domain app
+     (a generated policy may be empty or default).
+   - **Ordering constraint:** bind the custom domain BEFORE creating its
+     Access app — a domain with an Access policy already on it cannot be
+     added as a Pages custom domain. And the custom-domain app must exist
+     before staff visit: without it, "an Access authentication will render
+     but not work" for custom-domain visitors.
    - The `admin_users` auto-sync covers only the existing prod WakaOps app —
      these apps' policies are static until added to the sync.
 3. **Pages project** `sbc-training` (direct upload) + custom domain
