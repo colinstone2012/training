@@ -206,6 +206,7 @@ Not built. The WakaOps data notes were NOT written either (they belong to sectio
 
 - The three marina-run videos replaced with Colin's new takes (Drive: M3-09 (2).mp4, M3-10 (2).mp4, M3-11_1 (2).mp4): Westhaven 111 s, Half Moon Bay 150 s, Gulf Harbour 99 s — 1280x720, now WITH audio (the old takes were silent). CRF 28 web encodes: 4.17 / 5.22 / 3.34 MB. Old takes archived in /tmp/sbc/m3old/.
 - M5-06 knot tutorial: the loaded file had NO audio track (the previous session's silent batch dropped it); re-encoded from the Drive master (SBC Knots - Cleat Hitch, Bowline, Fender Hitch.mp4) with the AAC track restored - 3.40 MB, 1280x720. Old silent file archived in /tmp/sbc/M5-06-old-silent.mp4.
+- M1-11 safety gear locker: the site now serves the MP4 take ("M1-11 safety gear locker.mp4" in the Drive, 39.8 s) instead of the .mov-derived take (42.3 s). The .mov master stays in the Drive until Colin deletes it. Both encodes archived in /tmp/sbc/.
 
 ## SBC Brand Guidelines compliance pass (8 Dec)
 

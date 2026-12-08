@@ -12,7 +12,7 @@ Status: LOADED = media exists (vid/ videos, img/ stills) and fills the slot; WAI
 - **M1-07** — m1.html lesson 1.5 — `VIDEO - M1-07 plotter boot + waypoint set` — LOADED (video)
 - **M1-09** — m7.html lesson 7.3 — `STILLS - M1-09 bait board` — WAITING
 - **M1-10** — m1.html lesson 1.7 — `VIDEO - M1-10 cleats, lines, fenders detail` — LOADED (video)
-- **M1-11** — m1.html lesson 1.6 — `VIDEO - M1-11 safety gear locker` — LOADED (video; "M1-11" take, 8 Dec)
+- **M1-11** — m1.html lesson 1.6 — `VIDEO - M1-11 safety gear locker` — LOADED (video; mp4 take, 8 Dec — the .mov master was replaced by the mp4 in the Drive)
 - **M2-01** — m2.html lesson 2.6 — `VIDEO - M2-01 lifejacket donning + child fit` — WAITING
 - **M2-02** — m2.html lesson 2.7 — `VIDEO - M2-02 the skipper's briefing` — WAITING
 - **M2-03** — m2.html lesson 2.5 — `VIDEO - M2-03 checklist on camera` — LOADED (video)
