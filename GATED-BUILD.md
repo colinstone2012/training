@@ -15,50 +15,53 @@ Reads the course HTML, emits `gated/dist/` (pages + `manifest.json` + map
 `index.html` + `vid/` `img/`). The build contains **no content of its own** —
 it is always regenerated from the course, never hand-edited.
 
-## Deploy: nzsbc.com/training via Cloudflare Pages + Access (STAFF ONLY until green light)
+## Deploy: training.nzsbc.com via a dedicated Pages project + hostname Access (STAFF ONLY until green light)
 
 **Access status: NOT YET ENFORCED.** Files sit ready at `/var/www/training/` on
 the dev box (160 files, identical to `gated/dist`). On this stack there is no
 nginx — the gate is **Cloudflare Access at the edge**, and it must exist BEFORE
-the files are committed (Pages serves `public/` to anonymous visitors, and
-static assets bypass middleware entirely).
+the files are deployed.
 
-1. **Access app FIRST** (Cloudflare Zero Trust → Access → Applications, account
-   `3b92d5ee…`): self-hosted app, domain `nzsbc.com`, path `/training`
-   (covers `/training` and `/training/...`; path-segment matched). Session 730h.
-   Copy the include rules from the **dev colindev app** (`1b6521e3-…`):
-   domains `windscreamerboatclub.com` + `tillered.com` AND the individually
-   allow-listed staff personal emails (per-email rules do not copy — diff after
-   creating, or staff on Gmail/Hotmail are silently locked out). The
-   `admin_users` auto-sync covers only the existing prod WakaOps app, not this
-   one — its policy is static until added to the sync.
-2. **Gate the previews in the same change** — anything under `public/` is
-   reachable on `<branch>.nzsbc-web.pages.dev` and per-deploy `<hash>` URLs
-   (not redirected). Switch on the Pages project's **preview-deployment access
-   policy** (or add an Access app on `*.nzsbc-web.pages.dev`). The production
-   `nzsbc-web.pages.dev` host is safe: it 301s every path to nzsbc.com.
-3. **Add the files:** copy `/var/www/training/*` into `nzsbc-web` at
-   `public/training/`, commit to `master` — the push auto-deploys. (98 MB of
-   video enters the marketing repo permanently — accepted tradeoff for this
-   URL. Largest file is under the 25 MiB Pages limit.)
-4. **Verify (real URLs only) — all four surfaces, logged out:**
-   `https://nzsbc.com/training/` → Access login (302 to cloudflareaccess.com),
-   never 404/200; a video file logged out (`/training/vid/M1-01.mp4`) → also
-   Access; `https://nzsbc-web.pages.dev/training/` → 301 to nzsbc.com (then
-   behind Access); a branch-preview and a per-deploy `<hash>` URL under
-   `/training/` → Access login via the preview policy. The preview toggle
-   covers **preview URLs only** — it is not a substitute for the redirect on
-   the production pages.dev host or for the app on nzsbc.com. Allowlisted
-   staff email → course map; a personal email not on the list → rejected.
-5. **CSP:** the current build (inline scripts, Google Fonts, self-hosted mp4)
-   fits the site-wide `_headers` CSP. No `/training/*` `_headers` block needed
-   unless iframe-based players (YouTube / Cloudflare Stream) are ever added —
-   then copy the `/admin/*` pattern (`! Content-Security-Policy` first).
-6. **Green light (members later):** replace Access for members with a
-   Worker/SSR route validating the WakaOps member JWT (`sbc_portal` cookie, the
-   `/portal/*` pattern) — static files cannot be gated by middleware, so this
-   is a Worker in front or SSR-served files. Access can remain for staff.
-   Progress posts to new WakaOps endpoints (explicit GRANTs for new tables).
+Why a separate project (not `nzsbc-web/public/training/`): an Access app on
+the **whole hostname** has no path component to disguise (encoding, case,
+double-slash tricks), closing the path-gating bypass class outright; it also
+keeps 98 MB of video out of the marketing repo and decouples deploys.
+
+1. **Inventory existing Access apps first** — whether any app covers
+   nzsbc.com or pages.dev hostnames is unverified; inspect before creating,
+   reuse/extend rather than duplicating.
+2. **Access apps (whole-hostname only, no path rules):**
+   - `training.nzsbc.com` — the learner URL. Session 730h. Policy includes
+     copied from the **dev colindev app** (`1b6521e3-…`): domains
+     `windscreamerboatclub.com` + `tillered.com` AND every individually
+     allow-listed staff personal email (per-email rules do not copy — diff
+     after creating or those staff are silently locked out).
+   - `sbc-training.pages.dev` — the project's production pages.dev hostname.
+     The preview-access toggle covers **preview URLs only**, not this host.
+   - `*.sbc-training.pages.dev` — preview deployments (or enable the project's
+     preview-deployment access policy; belt and braces is both).
+   - The `admin_users` auto-sync covers only the existing prod WakaOps app —
+     these apps' policies are static until added to the sync.
+3. **Pages project** `sbc-training` (direct upload) + custom domain
+   `training.nzsbc.com` (same Cloudflare account/zone). Deploy with
+   `--branch main` so production-only deploys; previews stay gated regardless.
+4. **Deploy from the dev box:** `wrangler pages deploy /var/www/training --project-name=sbc-training`
+5. **Verify every hostname logged out** (real URLs, expect 302 to
+   cloudflareaccess.com, never 200/206): `https://training.nzsbc.com/`,
+   `.../vid/M1-01.mp4`, `https://sbc-training.pages.dev/`,
+   one `<hash>.sbc-training.pages.dev` preview URL. Allowlisted staff email →
+   course map + working watch-gate; a personal email not on the list →
+   rejected. Only after all of these pass is the route "staff-only".
+6. **Redirect:** `nzsbc.com/training` → `https://training.nzsbc.com/` (a
+   `_redirects` entry in nzsbc-web or an account-level Bulk Redirect — the
+   target is gated, so the redirect is harmless). The course never touches
+   `nzsbc-web`'s repo or deploys.
+7. **CSP:** no coupling to the marketing site's `_headers`; the project stands
+   alone (inline scripts, Google Fonts, self-hosted mp4 all fine).
+8. **Green light (members later):** swap the gate — a Worker in front of the
+   project (or SSR) validating the WakaOps member JWT (`sbc_portal` cookie /
+   Bearer, the `/portal/*` pattern). Access remains for staff. Progress posts
+   to new WakaOps endpoints (explicit GRANTs for new tables).
 
 **Never** assume nginx/htpasswd on the path to nzsbc.com, and never verify with
 `curl https://127.0.0.1 -H "Host: ..."` — only real URLs prove anything here.
