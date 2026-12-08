@@ -201,3 +201,7 @@ Not built. The WakaOps data notes were NOT written either (they belong to sectio
 - M5.10: the six-flags table replaced by the six flag-card tiles (same meanings plus what-to-do actions). The divers-flag paragraph, its two SVG diagrams and the red-flag paragraph removed — covered by the A and B cards (the 200 m / 5 kn diver-flag rule stays in Lesson 5.2). The M3-05 slot ("flag cards + phonetic list") is removed as filled — the flag cards are the tiles and the phonetic list is taught in M3.1. MEDIA-MAP updated to LOADED (stills).
 - New .tilegrid CSS class in m5.html (auto-fit columns, single column on mobile).
 - Horn signals split out of 5.10 into their own Lesson 5.11 (≈ 3 min) after the flags lesson; 5.10 retitled "Flags" (≈ 3 min). The red-flag knowledge check stays with the flags.
+
+## M3-09/10/11 retakes (Colin, 8 Dec)
+
+- The three marina-run videos replaced with Colin's new takes (Drive: M3-09 (2).mp4, M3-10 (2).mp4, M3-11_1 (2).mp4): Westhaven 111 s, Half Moon Bay 150 s, Gulf Harbour 99 s — 1280x720, now WITH audio (the old takes were silent). CRF 28 web encodes: 4.17 / 5.22 / 3.34 MB. Old takes archived in /tmp/sbc/m3old/.

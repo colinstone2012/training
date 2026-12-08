@@ -23,9 +23,9 @@ Status: LOADED = media exists (vid/ videos, img/ stills) and fills the slot; WAI
 - **M3-05** — m5.html lesson 5.10 — `STILLS - M3-05 flag cards + phonetic list` — LOADED (stills: six flag cards embedded as tiles 8 Dec; phonetic list taught in M3.1)
 - **M3-06** — m7.html lesson 7.2 — `STILLS - M3-06 towing stills` — WAITING
 - **M3-07** — m7.html lesson 7.4 — `STILLS - M3-07 reserve boundary + measure stick + official app` — LOADED (stills)
-- **M3-09** — m5.html lesson 5.9 — `VIDEO - M3-09 Westhaven: heading out and coming home` — LOADED (video)
-- **M3-10** — m5.html lesson 5.9 — `VIDEO - M3-10 Half Moon Bay: heading out and coming home` — LOADED (video)
-- **M3-11** — m5.html lesson 5.9 — `VIDEO - M3-11 Gulf Harbour: heading out and coming home` — LOADED (video)
+- **M3-09** — m5.html lesson 5.9 — `VIDEO - M3-09 Westhaven: heading out and coming home` — LOADED (video; replaced take 8 Dec)
+- **M3-10** — m5.html lesson 5.9 — `VIDEO - M3-10 Half Moon Bay: heading out and coming home` — LOADED (video; replaced take 8 Dec)
+- **M3-11** — m5.html lesson 5.9 — `VIDEO - M3-11 Gulf Harbour: heading out and coming home` — LOADED (video; replaced take 8 Dec)
 - **M3N-01** — m3.html lesson 3.2 — `VIDEO - M3N-01 reading the plotter position aloud` — WAITING (new slot)
 - **M4-02** — m4.html lesson 4.2 — `VIDEO - M4-02 throttle bursts + pivot` — WAITING
 - **M4-03** — m4.html lesson 4.5 — `VIDEO - M4-03 departing berth` — WAITING
