@@ -194,9 +194,9 @@ Not built. The WakaOps data notes were NOT written either (they belong to sectio
 ## Chart & flag tiles embedded (Colin's tiles, 8 Dec)
 
 - Colin's 30 tile images added to the repo: img/flags/ (6 flag cards: A, B, O, V, W, N-over-C), img/chart-symbols/ (16 chart-symbol cards: soundings → seabed type), img/plotter/ (8 raw Garmin plotter crops). Drive masters live in the TRAINING VIDEOS folder (currently in LISTED and USED VIDEOS, to be moved into Listed and Used images).
-- M5.7: six depth-and-seabed cards embedded in a new responsive .tilegrid after the two reference sheets ("The chart symbols, card by card"): soundings, drying heights, depth contour, rock, underwater rock, seabed type — the cards carry WHAT IT IS / WHAT TO DO text and add underwater rock and seabed type, which the sheets did not cover.
-- M5.8: the shipping-channel, cardinal-mark and light-sectors cards added before the "On the plotter" strip (channel, cardinal, light crops) after the cardinal-clock figure.
-- M5.9: the submarine-cable, restricted-area, mooring-area, wreck, fishing-prohibited, isolated-danger and anchorage cards added before the "Spot them on the plotter" strip (anchorage, fishing, isolated, rock, seabed crops).
-- All 16 chart-symbol cards are embedded across M5.7/5.8/5.9; the two reference sheets remain as the at-a-glance overview.
+- M5.7: BOTH dense reference sheets (chart-symbols.png, chart-symbols-2.png) REPLACED by the full 16-card grid ("The chart symbols, card by card") — the cards carry WHAT IT IS / WHAT TO DO text and cover everything the sheets did, plus underwater rock, shipping channel and seabed type. The sheet files remain in img/diagrams/ and on the Drive as archive.
+- M5.8: "On the plotter" strip after the cardinal-clock figure (channel, cardinal, light crops) — the matching cards live in the M5.7 grid.
+- M5.9: "Spot them on the plotter" strip before the marina-run videos (anchorage, fishing, isolated, rock, seabed crops) — same, cards in M5.7.
+- All 16 chart-symbol cards are embedded once, in M5.7; the plotter crops stay distributed in M5.8/5.9; no card is duplicated across lessons.
 - M5.10: the six-flags table replaced by the six flag-card tiles (same meanings plus what-to-do actions). The M3-05 slot ("flag cards + phonetic list") is removed as filled — the flag cards are the tiles and the phonetic list is taught in M3.1. MEDIA-MAP updated to LOADED (stills).
 - New .tilegrid CSS class in m5.html (auto-fit columns, single column on mobile).
