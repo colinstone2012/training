@@ -57,24 +57,18 @@ CSS_RULE_FIXES = [
     (".callout.danger{border-color:#B03A2E;background:rgba(176,58,46,.06)}",
      ".callout.danger{border-color:var(--navy);background:rgba(0,49,83,.04)}"),
     (".callout.danger .ct{color:#B03A2E}", ".callout.danger .ct{color:var(--navy)}"),
+    # hairline borders: every 1px cream border becomes Blue at 10%
+    (":1px solid var(--surfacesec)", ":1px solid var(--hairline)"),
+    # mark-card art surface: official fill
+    (".mark-art{background:#EAE3D2;", ".mark-art{background:#F2EFE0;"),
     # quiz eyebrow: no leading dash
     ('.quiz .eyebrow{color:var(--gold)}', '.quiz .eyebrow{color:var(--gold)}'),
 ]
 
-SVG_MAP = [
-    ("#EFEAE0", "#F2EFE0"),
-    ("#14120E", "#003153"),
-    ("#1A2A3A", "#003153"),
-    ("#0F1D2B", "#003153"),
-    ("#3E4A54", "rgba(0,49,83,.78)"),
-    ("#C9CFD4", "rgba(0,49,83,.10)"),
-    ("#9FB4C4", "rgba(0,49,83,.10)"),
-    ("#DDE3E8", "#FFFEF2"),
-    ("#EAE3D2", "#F2EFE0"),
-    ("#F7F4E9", "#F2EFE0"),
-    ("#F2EFE0", "#F2EFE0"),
-    ("#FFFEF2", "#FFFEF2"),
-]
+# LAW COLOURS — never rebranded (IALA marks, flags, lights, night scenes):
+# #14120E, #000000, #3A3A3A, #F5C542, #C9973B, #B03A2E, #1F6FB2, #1E5FA8,
+# #1F7A44, #7FD8A8, #8A3A2E, #EFEAE0 canvases. apply_brand therefore does NOT
+# touch <svg> content.
 
 ALLOWED = {"#003153", "#EAB965", "#FFFFFF", "#FFF", "#FFFEF2", "#F7F4E9",
            "#F2EFE0", "#FFFFFA", "#1F6FB2", "#1E5FA8", "#1F7A44", "#B03A2E",
@@ -134,24 +128,21 @@ def transform(path):
     # eyebrow leading dashes (entity and literal forms)
     html = re.sub(r'(<div class="eyebrow">)\s*(?:&#8212;|—)\s*', r"\1", html)
 
-    # whole-file neutral fixes (CSS, quiz JS, inline styles, SVG attributes)
+    # whole-file neutral fixes (CSS, quiz JS, inline styles) — never inside <svg>
     for old, new in GLOBAL_FIXES:
         html = html.replace(old, new)
 
-    # inline SVG neutral remap (only inside <svg>..</svg> spans)
-    def remap_svg(m):
-        seg = m.group(0)
-        for old, new in SVG_MAP:
-            seg = seg.replace(old, new)
-        return seg
 
-    html = re.sub(r"<svg[^>]*>.*?</svg>", remap_svg, html, flags=re.S)
-
-    # report leftover non-palette hexes (CSS + inline styles + svg)
+    # report leftover non-palette colours: 3-6 digit hex (skipping &# entities)
+    # and named black; content words like "black bands" in law copy are exempt
     leftover = Counter()
-    for h in re.findall(r"#[0-9A-Fa-f]{6}\b", html):
+    for h in re.findall(r"#[0-9A-Fa-f]{3,6}\b", html):
+        if html and re.search(r"&#" + h[1:] + r";", html):
+            continue  # HTML entity, not a colour
         if h.upper() not in ALLOWED:
             leftover[h.upper()] += 1
+    for m in re.finditer(r'(fill|stroke|color)="black"', html):
+        leftover["black(named)"] += 1
     if leftover:
         notes.append("leftover hex: " + ", ".join(f"{h}×{c}" for h, c in leftover.most_common(12)))
 
