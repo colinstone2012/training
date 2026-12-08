@@ -14,51 +14,32 @@ Reads the course HTML, emits `gated/dist/` (pages + `manifest.json` + map
 `index.html` + `vid/` `img/`). The build contains **no content of its own** —
 it is always regenerated from the course, never hand-edited.
 
-## Deploy: nzsbc.com/training (STAFF ONLY until green light)
+## Deploy: training.nzsbc.com via Cloudflare Pages + Access (STAFF ONLY until green light)
 
 **Access status: NOT YET ENFORCED.** The steps below are the implementation —
-`/training/` on nzsbc.com is **unverified** until you install the Nginx rule and
-test it (a member-grade visitor must get 401). Until then, do not consider the
-route staff-only.
+until the Access app exists and the logged-out checks pass, treat the route as
+unverified. Files sit ready at `/var/www/training/` on the dev box.
 
-1. Copy `gated/dist/` to the Oracle VM, e.g. `/var/www/training/`
-2. Nginx: serve it behind basic auth (add inside the nzsbc.com server block):
+1. **Access app FIRST** (Cloudflare Zero Trust → Access → Applications, account
+   `3b92d5ee…`): self-hosted app on `training.nzsbc.com`, session 730h.
+   Copy the include rules from the **dev colindev app** (per-email rules do not
+   copy automatically — diff them after creating). Note: the `admin_users`
+   auto-sync covers only the existing prod WakaOps app; this new app's policy
+   is static until it is added to the sync.
+2. **Pages project** (direct upload) + custom domain `training.nzsbc.com`.
+   Enable the project's preview-deployment access policy.
+3. **Deploy from the dev box:** `wrangler pages deploy /var/www/training --project-name=sbc-training`
+4. **Verify:** logged-out → Access login page; allowlisted staff email → course
+   map; a personal email not on the list → rejected; a preview
+   `<hash>.sbc-training.pages.dev` URL → also gated.
+5. **Redirect:** `nzsbc.com/training` → `https://training.nzsbc.com/` (via a
+   `_redirects` entry in nzsbc-web or an account-level Bulk Redirect).
+6. **Green light (members later):** swap the gate — a Worker/SSR route
+   validating the WakaOps member JWT (`sbc_portal` cookie, the portal pattern);
+   Access stays for staff or is removed per policy.
 
-```nginx
-# exact /training (no slash) -> send it to the gated path
-location = /training {
-    return 301 /training/;
-}
-# ^~ makes this prefix WIN over any regex locations (.html/.css/.mp4 rules)
-# elsewhere in the config - without it, those could bypass the auth gate
-location ^~ /training/ {
-    auth_basic           "SBC staff only";
-    auth_basic_user_file /etc/nginx/.htpasswd_sbc;
-    alias /var/www/training/;
-    index index.html;
-}
-```
-
-Create the staff password file on the VM:
-
-```bash
-sudo htpasswd -c /etc/nginx/.htpasswd_sbc colin   # repeat without -c for each staff member
-sudo nginx -t && sudo systemctl reload nginx
-```
-
-3. Verify: `https://nzsbc.com/training/` asks for staff credentials; the map
-   lists all modules.
-
-**Invisibility**: every page ships `<meta name="robots" content="noindex,nofollow">`
-and there are no links to it from any public page — search engines never see it.
-
-## Green light (when you open it to members)
-
-1. Remove the `auth_basic` block (staff-only layer) — members then hit the real
-   gate: the SBC-login check (pending the WakaOps auth endpoint design).
-2. Progress moves from localStorage to the WakaOps Postgres schema
-   (heartbeat + quiz-submit endpoints) — the spine work.
-3. Re-index only if you ever WANT it in search (it should stay out).
+**Never** assume nginx/htpasswd on the path to nzsbc.com — Cloudflare Pages has
+no server blocks; the gate is Access (edge) or SSR/Worker (originless).
 
 ## Gate rules (current defaults)
 
