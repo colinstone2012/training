@@ -54,9 +54,14 @@ keeps 98 MB of video out of the marketing repo and decouples deploys.
 5. **Verify every hostname logged out** (real URLs, expect 302 to
    cloudflareaccess.com, never 200/206): `https://training.nzsbc.com/`,
    `.../vid/M1-01.mp4`, `https://sbc-training.pages.dev/`,
-   one `<hash>.sbc-training.pages.dev` preview URL. Allowlisted staff email →
-   course map + working watch-gate; a personal email not on the list →
-   rejected. Only after all of these pass is the route "staff-only".
+   one `<hash>.sbc-training.pages.dev` preview URL. **Plus the encoded-path
+   probes on the gated host** — because Access evaluates before origin, even
+   invalid paths must 302 to Access; a 404/200 on any of these means the edge
+   let a request through to origin: `/%2F`, `/vid%2FM1-01.mp4`, `//vid/M1-01.mp4`,
+   `/./vid/M1-01.mp4`, `/%2e%2e/%2e%2e`, and an uppercase-hostname variant.
+   Allowlisted staff email → course map + working watch-gate; a personal email
+   not on the list → rejected. Only after all of these pass is the route
+   "staff-only".
 6. **Redirect:** `nzsbc.com/training` → `https://training.nzsbc.com/` (a
    `_redirects` entry in nzsbc-web or an account-level Bulk Redirect — the
    target is gated, so the redirect is harmless). The course never touches
