@@ -36,10 +36,15 @@ keeps 98 MB of video out of the marketing repo and decouples deploys.
      `windscreamerboatclub.com` + `tillered.com` AND every individually
      allow-listed staff personal email (per-email rules do not copy — diff
      after creating or those staff are silently locked out).
-   - `sbc-training.pages.dev` — the project's production pages.dev hostname.
-     The preview-access toggle covers **preview URLs only**, not this host.
-   - `*.sbc-training.pages.dev` — preview deployments (or enable the project's
-     preview-deployment access policy; belt and braces is both).
+   - The pages.dev hostnames (`sbc-training.pages.dev` production + preview
+     `<hash>` URLs): protect them with the **Pages project's built-in
+     Cloudflare Access integration** (project → Settings → Access policy;
+     enable for production AND preview deployments) — Cloudflare generates
+     and manages those apps itself, so no hand-made wildcard apps and no
+     overlapping policies. Then inspect what it generated and set/verify the
+     policy to the same staff include list as the custom-domain app (the
+     generated policy may be empty or default — it must match, or staff get
+     locked out or strangers walk in).
    - The `admin_users` auto-sync covers only the existing prod WakaOps app —
      these apps' policies are static until added to the sync.
 3. **Pages project** `sbc-training` (direct upload) + custom domain
