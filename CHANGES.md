@@ -205,3 +205,14 @@ Not built. The WakaOps data notes were NOT written either (they belong to sectio
 ## M3-09/10/11 retakes (Colin, 8 Dec)
 
 - The three marina-run videos replaced with Colin's new takes (Drive: M3-09 (2).mp4, M3-10 (2).mp4, M3-11_1 (2).mp4): Westhaven 111 s, Half Moon Bay 150 s, Gulf Harbour 99 s — 1280x720, now WITH audio (the old takes were silent). CRF 28 web encodes: 4.17 / 5.22 / 3.34 MB. Old takes archived in /tmp/sbc/m3old/.
+
+## SBC Brand Guidelines compliance pass (8 Dec)
+
+- Authority: /root/SBC-Brand-Guidelines-Web-and-App.md (taken from live nzsbc.com + the app). Applied to all 13 pages.
+- #000435 (deep navy) retired everywhere — header, quiz and footer bands are Blue #003153. Page background is now White #FFFFFF; lesson cards use the official card surface #FFFEF2; hairline borders are Blue at 10% (new --hairline token).
+- Muted text on white is Blue at 78% (was 62%); muted on Blue is White at 78%. Orange stays off white text: the module h1 keeps its gold turn only because it sits on the Blue header band.
+- Quiz "Not quite" and the danger callout moved off unsanctioned red onto compliant Blue/White tints (the DANGER label carries the alarm).
+- Eyebrows: leading dashes removed on every page and in the objectives label.
+- Logo shipped: header carries SBC-Rev-descriptor-horiz.svg on the Blue band, footer carries the SBC-Rev mark; the "LOGO LOCKUP PENDING ASSET PACK" note is retired. Assets from the brand kit (img/brand/). Favicon (chevrons alone) still needs a supplied chevrons-only file.
+- LAW COLOURS UNTOUCHED: all IALA/flag/light/night diagram colours (#14120E, #000000, #3A3A3A, #F5C542, #C9973B, #B03A2E, #1F6FB2, #1E5FA8, #1F7A44, #7FD8A8, #8A3A2E and the cream canvases) are content, not brand - verified restored from the pre-rebrand tree.
+- Known remaining: glossary.html and finish.html use their own older CSS variants - the same token pass was applied, but they have no lesson cards/quiz to restyle.

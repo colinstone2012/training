@@ -2,7 +2,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;700;800&family=DM+Sans:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <title>SBC Skipper - Module 0 - Welcome & key terms</title><style>
-:root{--navy:#003153;--navydeep:#000435;--gold:#EAB965;--surface:#FFFEF2;--surfacemuted:#F7F4E9;--surfacesec:#F2EFE0;--muted:rgba(0,49,83,.62)}
+:root{--navy:#003153;--navydeep:#003153;--gold:#EAB965;--surface:#FFFFFF;--surfacemuted:#F7F4E9;--surfacesec:#F2EFE0;--hairline:rgba(0,49,83,.10);--muted:rgba(0,49,83,.78)}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:'DM Sans',-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;background:var(--surface);color:var(--navy);line-height:1.6}
 header{background:var(--navydeep);color:#fff;padding:44px 20px 34px}
@@ -12,13 +12,13 @@ header .eyebrow,.quiz .eyebrow{color:var(--gold)}
 .module>.eyebrow{color:var(--muted)}
 h1{font-family:'Hanken Grotesk','DM Sans',-apple-system,'Segoe UI',Roboto,sans-serif;font-size:40px;line-height:1.1;letter-spacing:-.01em}
 h1 em{font-style:normal;color:var(--gold)}
-header .chip{font-family:'Space Mono',ui-monospace,monospace;font-size:12px;color:rgba(255,255,255,.75);margin-top:12px}
+header .chip{font-family:'Space Mono',ui-monospace,monospace;font-size:12px;color:rgba(255,255,255,.78);margin-top:12px}
 .banner{width:100%;max-width:560px;display:block;margin:22px auto 0}
 .oct{clip-path:polygon(6% 0,94% 0,100% 12%,100% 88%,94% 100%,6% 100%,0 88%,0 12%)}
 nav.toc{background:var(--navy);display:flex;flex-wrap:wrap;gap:6px;padding:12px 16px;position:sticky;top:0;z-index:5}
 nav.toc a{font-family:'Space Mono',ui-monospace,monospace;color:#fff;text-decoration:none;font-size:12px;padding:5px 10px;border:1px solid rgba(255,255,255,.25);border-radius:2px}
 nav.toc a:hover{border-color:var(--gold);color:var(--gold)}
-nav.toc2{position:static;background:var(--surfacemuted);border-bottom:1px solid var(--surfacesec)}
+nav.toc2{position:static;background:var(--surfacemuted);border-bottom:1px solid var(--hairline)}
 nav.toc2 a{color:var(--navy);border-color:rgba(0,49,83,.18)}
 nav.toc2 a:hover{border-color:var(--navy)}
 .modchips button{font-family:'DM Sans',sans-serif;background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35);padding:8px 16px;border-radius:2px 12px 2px 12px;font-size:13px;cursor:pointer;margin:3px}
@@ -27,7 +27,7 @@ main{padding:26px 0 40px}
 .module{max-width:860px;margin:0 auto 34px;padding:0 18px}
 .module h1{font-size:34px;margin:4px 0 14px;color:var(--navy)}
 .modintro{max-width:720px;margin:0 auto 18px}
-.lesson{background:#fff;border:1px solid var(--surfacesec);border-radius:2px 10px 2px 10px;padding:22px 24px;margin:16px auto;max-width:760px}
+.lesson{background:#FFFEF2;border:1px solid var(--hairline);border-radius:2px 10px 2px 10px;padding:22px 24px;margin:16px auto;max-width:760px}
 .lesson h2{font-family:'Hanken Grotesk','DM Sans',sans-serif;font-size:20px;color:var(--navy);margin-bottom:10px}
 .mins{font-family:'Space Mono',ui-monospace,monospace;font-size:11px;color:var(--muted)}
 .lesson p{margin:8px 0}
@@ -57,16 +57,16 @@ main{padding:26px 0 40px}
 .opt{display:block;width:100%;text-align:left;background:rgba(255,255,255,.07);color:#fff;border:1px solid rgba(255,255,255,.25);padding:10px 12px;margin:6px 0;border-radius:2px;font-size:14px;cursor:pointer;font-family:'DM Sans',sans-serif}
 .opt:hover:not(:disabled){border-color:var(--gold)}
 .opt.correct{background:rgba(234,185,101,.25);border-color:var(--gold)}
-.opt.wrong{background:rgba(176,58,46,.3);border-color:#B03A2E}
+.opt.wrong{background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.62)}
 .why{display:none;margin-top:10px;font-size:13.5px;line-height:1.5}
 .why.show{display:block}
 .score{font-family:'Hanken Grotesk',sans-serif;font-size:22px;padding:10px;border-radius:3px}
 .score.pass{color:var(--gold)}
-.score.fail{color:#F3C1B0}
+.score.fail{color:rgba(255,255,255,.78)}
 footer{background:var(--navydeep);color:rgba(255,255,255,.85);text-align:center;padding:30px 16px;font-size:13px}
 footer .tag{font-family:'Hanken Grotesk',sans-serif;font-size:18px;color:#fff;margin-bottom:6px}
 footer .tag em{font-style:normal;color:var(--gold)}
-footer .fine{font-family:'Space Mono',ui-monospace,monospace;font-size:10.5px;color:rgba(255,255,255,.55);margin-top:8px}
+footer .fine{font-family:'Space Mono',ui-monospace,monospace;font-size:10.5px;color:rgba(255,255,255,.78);margin-top:8px}
 hr{border:none;border-top:1px solid var(--surfacesec);margin:14px 0}
 @media(max-width:640px){
 nav.toc{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;padding:8px 12px;scrollbar-width:none}
@@ -88,12 +88,12 @@ h1{font-size:30px}
 .takeaways li{margin:4px 0}
 .callout{border-left:4px solid var(--navy);padding:10px 14px;margin:12px 0;border-radius:0 6px 6px 0;font-size:14px;background:var(--surfacemuted)}
 .callout .ct{display:block;font-family:'Space Mono',ui-monospace,monospace;font-size:10px;letter-spacing:.12em;margin-bottom:3px;color:var(--muted)}
-.callout.danger{border-color:#B03A2E;background:rgba(176,58,46,.06)}
-.callout.danger .ct{color:#B03A2E}
+.callout.danger{border-color:var(--navy);background:rgba(0,49,83,.04)}
+.callout.danger .ct{color:var(--navy)}
 .callout.tip{border-color:var(--gold)}
 .refresher{font-size:13px;margin:10px 0}
 .refresher a{color:var(--navy);text-decoration:none;border-bottom:1px solid var(--gold)}
-.refresher a:hover{color:var(--gold)}
+.refresher a:hover{color:var(--navy)}
 
 /* audience build switch (off) - add class "no-club" to <body> for a public build */
 body.no-club [data-audience="club"]{display:none}
@@ -101,20 +101,20 @@ body.no-club [data-audience="club"]{display:none}
 .phone{background:var(--navy);border-radius:38px;padding:10px;display:inline-block;max-width:100%;line-height:0}
 .phone img,.phone video{display:block;width:100%;height:auto;border-radius:28px}
 .slot-body::before{content:"\00B7\00A0"}
-</style></head><body>
-<header><div class="wrap"><div class="eyebrow">&#8212; MODULE 0 &#183; SBC &#183; SUBSCRIPTION BOAT CLUB &#183; AUCKLAND</div><div class="eyebrow">— WELCOME ABOARD</div><h1>Module 0 - <em>Welcome &amp; key terms</em></h1></div></header>
+.brandlogo{height:30px;display:block;margin-bottom:16px}.brandfoot{margin:10px 0 2px}.brandfoot img{height:24px;display:block;margin:0 auto 8px}</style></head><body>
+<header><div class="wrap"><img src="img/brand/SBC-Rev-descriptor-horiz.svg" alt="SBC — Subscription Boat Club" class="brandlogo"><div class="eyebrow">MODULE 0 &#183; SBC &#183; SUBSCRIPTION BOAT CLUB &#183; AUCKLAND</div><div class="eyebrow">WELCOME ABOARD</div><h1>Module 0 - <em>Welcome &amp; key terms</em></h1></div></header>
 <nav class="toc"><a href="index.html">Home</a><a href="m0.html">M0 Welcome</a><a href="m1.html">M1 Your boat</a><a href="m2.html">M2 Before you go</a><a href="m3.html">M3 Safety kit</a><a href="m4.html">M4 Boat handling</a><a href="m5.html">M5 Rules of the water</a><a href="m6.html">M6 Anchoring</a><a href="m7.html">M7 Out on the Gulf</a><a href="m8.html">M8 Emergencies</a><a href="m9.html">M9 Coming home</a><a href="glossary.html">Glossary</a></nav>
 <main><div class="wrap"><section class="module" id="module"><div class="modintro"><p><strong>SBC Skipper · Module 0 of 9 · ≈ 15 minutes · Acknowledgement (no quiz)</strong></p>
 <div class="slot"><span class="slot-tag">&#187; CLUB MEDIA SLOT</span><span class="slot-body">VIDEO - M0-01 welcome from the club</span></div>
 <div data-audience="club">Welcome aboard. Your SBC membership is a fleet of twenty-four identical Haines Hunter SF545s across three Auckland marinas — Westhaven (Z Pier), Gulf Harbour (Fairway Bay) and Half Moon Bay — ready when you are, no maintenance, no towing, no storage. Book it in the app, check in, cast off.</div>
 <div data-audience="club"><strong>How a booking works:</strong> reserve in the SBC app (weeks ahead or last-minute) → arrive → check in with the hull-condition photos → get your lockbox code → keys → go. Return by the end of your slot, refuelled, hosed down and clean. Full walk-through in your practical induction and in Appendix A of the course library.</div>
 <p>This module also grounds the words. Boating has its own language, and the rest of the course uses it without stopping to translate — so we do that translating here, once, properly. Learn these and every module that follows reads easier — and the full 34-term glossary lives at <a href="glossary.html">glossary.html</a> for the words we only brush past.</p>
-<div data-audience="club"><p><strong>How this course works:</strong> nine modules, a quiz at the end of each (80% to pass, unlimited re-sits), then a practical session on the water with an SBC instructor. <strong>This course is a practical club induction, not a qualification</strong> — it doesn't replace a boat licence or Coastguard certification; it teaches you <em>our</em> boats and <em>our</em> water.</p></div><hr></div><div class="objectives"><div class="ot">— BY THE END OF THIS MODULE</div><p style="color:#fff;margin-bottom:6px"><strong>By the end of this module you'll be able to…</strong></p><ul><li>Use the twelve core terms — port, starboard, cleat, kill cord and the rest — without hesitating</li><li>Explain how booking, check-in and key collection work</li><li>Say what the club checks and what you check before every trip</li></ul></div><section class="lesson" id="m0-0-1"><h2>Lesson 0.1 — Welcome & how the club works <span class="mins">≈ 6 min</span></h2>
+<div data-audience="club"><p><strong>How this course works:</strong> nine modules, a quiz at the end of each (80% to pass, unlimited re-sits), then a practical session on the water with an SBC instructor. <strong>This course is a practical club induction, not a qualification</strong> — it doesn't replace a boat licence or Coastguard certification; it teaches you <em>our</em> boats and <em>our</em> water.</p></div><hr></div><div class="objectives"><div class="ot">BY THE END OF THIS MODULE</div><p style="color:#fff;margin-bottom:6px"><strong>By the end of this module you'll be able to…</strong></p><ul><li>Use the twelve core terms — port, starboard, cleat, kill cord and the rest — without hesitating</li><li>Explain how booking, check-in and key collection work</li><li>Say what the club checks and what you check before every trip</li></ul></div><section class="lesson" id="m0-0-1"><h2>Lesson 0.1 — Welcome & how the club works <span class="mins">≈ 6 min</span></h2>
 <p><strong>Membership, not ownership.</strong> No mooring fees, no winter haul-out, no resale headache. Show up, push off, go fishing — the keys are in the lockbox, the boat's checked over and full of fuel.</p>
 <ul class="chevlist"><li><span class="chev">&#187;</span><strong>24 vessels.</strong> Every boat is the same boat: Haines Hunter SF545, one spec, learn one and you know all twenty-four.</li><li><span class="chev">&#187;</span><strong>3 marinas.</strong> Westhaven (Z Pier), Gulf Harbour (Fairway Bay), Half Moon Bay — pick whichever suits the day.</li><li><span class="chev">&#187;</span><strong>20+ islands, 4,000 km² of marine park.</strong> Waiheke, Rotoroa, Kawau — the Gulf is your playground.</li><li><span class="chev">&#187;</span><strong>The crew answers the phone, runs the training, and checks the boats.</strong> You're not a customer here — you're a member.</li></ul>
 <div class="check"><span class="check-tag">&#187; KNOWLEDGE CHECK</span>You want to take a boat out Saturday morning. What do you do first? (Book it in the SBC app — then arrive, check in with the hull photos, collect the keys.)</div>
 <div class="check"><span class="check-tag">&#187; KNOWLEDGE CHECK</span>Whose job is it to check the boat over before your slot? (The crew's — the boat arrives checked over and full of fuel. You confirm with the check-in photos.)</div>
 <hr></section><section class="lesson" id="m0-0-2"><h2>Lesson 0.2 — Twelve terms that matter <span class="mins">≈ 8 min</span></h2><p>The twelve words this course leans on hardest. The rest of the boating vocabulary — all 34 terms — lives in the <a href="glossary.html">glossary</a>; dip in whenever a word stops you.</p><ul class="chevlist"><li><span class="chev">&#187;</span><strong>Port / starboard</strong> — left and right, looking <strong>forward</strong>. Port = left, starboard = right. (The red sidelight is the port side — red-left coming in.)</li><li><span class="chev">&#187;</span><strong>Bow / stern</strong> — the front and the back of the boat.</li><li><span class="chev">&#187;</span><strong>Transom</strong> — the flat back of the boat, where the outboard mounts.</li><li><span class="chev">&#187;</span><strong>Cleat</strong> — the metal fitting you tie lines to.</li><li><span class="chev">&#187;</span><strong>Fender</strong> — the soft bumper hung between the boat and the dock.</li><li><span class="chev">&#187;</span><strong>Kill cord</strong> — clipped to you whenever the engine runs; it stops the engine if you leave the helm — the cheapest life-saving device on the boat.</li><li><span class="chev">&#187;</span><strong>Plotter</strong> — the chart screen at the helm; the boat's digital map and navigator.</li><li><span class="chev">&#187;</span><strong>VHF / Ch 16</strong> — the always-on radio. Ch 16 is the international distress, safety and calling channel.</li><li><span class="chev">&#187;</span><strong>Give way</strong> — let the other boat go first: slow down and pass behind.</li><li><span class="chev">&#187;</span><strong>Stand on</strong> — hold your course and speed; the boat that keeps going while the other gives way.</li><li><span class="chev">&#187;</span><strong>Knots (kn)</strong> — speed at sea. <strong>10 kn ≈ 18.5 km/h.</strong> The Gulf speeds are all in knots.</li><li><span class="chev">&#187;</span><strong>No-wake zone</strong> — keep it slow, no wash.</li></ul><div class="check"><span class="check-tag">&#187; KNOWLEDGE CHECK</span>A crew member says "throw the line to the cleat on the starboard side." Which side, and what are they tying to? (The right side, looking forward — and the metal fitting made for tying lines to.)</div><div class="check"><span class="check-tag">&#187; KNOWLEDGE CHECK</span>Forecast says 15 kn. How fast is that in car terms? (About 28 km/h — knots are the sea's speed unit.)</div><hr></section></section><div class="takeaways"><div class="tt">— KEY TAKEAWAYS</div><ul><li>The fleet, not a boat — one spec across twenty-four hulls</li><li>the twelve core terms carry every lesson</li><li>the glossary holds the full 34</li><li>the app drives check-in and check-out</li><li>membership = arrive, cast off, go.</li></ul></div><p class="nextline"><a href="index.html">&#171;&#171; Previous</a> &#183; <a href="m1.html">Next module &#187;</a></p></div></main>
 <footer><div class="fine">SBC Skipper is a practical induction course. It is not a qualification or licence.</div><div class="tag">The fleet is waiting. <em>Sea you out there.</em></div>
-<div class="fine">SBC &#187; &#183; SUBSCRIPTION BOAT CLUB &#183; AUCKLAND &#183; BRAND MANUAL 2.0 PALETTE &#8212; LOGO LOCKUP PENDING ASSET PACK</div></footer><script src="media.js" defer></script>
+<div class="brandfoot"><img src="img/brand/SBC-Rev.svg" alt="SBC »»"></div><div class="fine">SBC &#183; SUBSCRIPTION BOAT CLUB &#183; AUCKLAND</div></footer><script src="media.js" defer></script>
 </body></html>

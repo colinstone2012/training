@@ -2,7 +2,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;700;800&family=DM+Sans:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <title>SBC Skipper - Module 9 - Coming home & handover</title><style>
-:root{--navy:#003153;--navydeep:#000435;--gold:#EAB965;--surface:#FFFEF2;--surfacemuted:#F7F4E9;--surfacesec:#F2EFE0;--muted:rgba(0,49,83,.62)}
+:root{--navy:#003153;--navydeep:#003153;--gold:#EAB965;--surface:#FFFFFF;--surfacemuted:#F7F4E9;--surfacesec:#F2EFE0;--hairline:rgba(0,49,83,.10);--muted:rgba(0,49,83,.78)}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:'DM Sans',-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;background:var(--surface);color:var(--navy);line-height:1.6}
 header{background:var(--navydeep);color:#fff;padding:44px 20px 34px}
@@ -12,13 +12,13 @@ header .eyebrow,.quiz .eyebrow{color:var(--gold)}
 .module>.eyebrow{color:var(--muted)}
 h1{font-family:'Hanken Grotesk','DM Sans',-apple-system,'Segoe UI',Roboto,sans-serif;font-size:40px;line-height:1.1;letter-spacing:-.01em}
 h1 em{font-style:normal;color:var(--gold)}
-header .chip{font-family:'Space Mono',ui-monospace,monospace;font-size:12px;color:rgba(255,255,255,.75);margin-top:12px}
+header .chip{font-family:'Space Mono',ui-monospace,monospace;font-size:12px;color:rgba(255,255,255,.78);margin-top:12px}
 .banner{width:100%;max-width:560px;display:block;margin:22px auto 0}
 .oct{clip-path:polygon(6% 0,94% 0,100% 12%,100% 88%,94% 100%,6% 100%,0 88%,0 12%)}
 nav.toc{background:var(--navy);display:flex;flex-wrap:wrap;gap:6px;padding:12px 16px;position:sticky;top:0;z-index:5}
 nav.toc a{font-family:'Space Mono',ui-monospace,monospace;color:#fff;text-decoration:none;font-size:12px;padding:5px 10px;border:1px solid rgba(255,255,255,.25);border-radius:2px}
 nav.toc a:hover{border-color:var(--gold);color:var(--gold)}
-nav.toc2{position:static;background:var(--surfacemuted);border-bottom:1px solid var(--surfacesec)}
+nav.toc2{position:static;background:var(--surfacemuted);border-bottom:1px solid var(--hairline)}
 nav.toc2 a{color:var(--navy);border-color:rgba(0,49,83,.18)}
 nav.toc2 a:hover{border-color:var(--navy)}
 .modchips button{font-family:'DM Sans',sans-serif;background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35);padding:8px 16px;border-radius:2px 12px 2px 12px;font-size:13px;cursor:pointer;margin:3px}
@@ -27,7 +27,7 @@ main{padding:26px 0 40px}
 .module{max-width:860px;margin:0 auto 34px;padding:0 18px}
 .module h1{font-size:34px;margin:4px 0 14px;color:var(--navy)}
 .modintro{max-width:720px;margin:0 auto 18px}
-.lesson{background:#fff;border:1px solid var(--surfacesec);border-radius:2px 10px 2px 10px;padding:22px 24px;margin:16px auto;max-width:760px}
+.lesson{background:#FFFEF2;border:1px solid var(--hairline);border-radius:2px 10px 2px 10px;padding:22px 24px;margin:16px auto;max-width:760px}
 .lesson h2{font-family:'Hanken Grotesk','DM Sans',sans-serif;font-size:20px;color:var(--navy);margin-bottom:10px}
 .mins{font-family:'Space Mono',ui-monospace,monospace;font-size:11px;color:var(--muted)}
 .lesson p{margin:8px 0}
@@ -57,16 +57,16 @@ main{padding:26px 0 40px}
 .opt{display:block;width:100%;text-align:left;background:rgba(255,255,255,.07);color:#fff;border:1px solid rgba(255,255,255,.25);padding:10px 12px;margin:6px 0;border-radius:2px;font-size:14px;cursor:pointer;font-family:'DM Sans',sans-serif}
 .opt:hover:not(:disabled){border-color:var(--gold)}
 .opt.correct{background:rgba(234,185,101,.25);border-color:var(--gold)}
-.opt.wrong{background:rgba(176,58,46,.3);border-color:#B03A2E}
+.opt.wrong{background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.62)}
 .why{display:none;margin-top:10px;font-size:13.5px;line-height:1.5}
 .why.show{display:block}
 .score{font-family:'Hanken Grotesk',sans-serif;font-size:22px;padding:10px;border-radius:3px}
 .score.pass{color:var(--gold)}
-.score.fail{color:#F3C1B0}
+.score.fail{color:rgba(255,255,255,.78)}
 footer{background:var(--navydeep);color:rgba(255,255,255,.85);text-align:center;padding:30px 16px;font-size:13px}
 footer .tag{font-family:'Hanken Grotesk',sans-serif;font-size:18px;color:#fff;margin-bottom:6px}
 footer .tag em{font-style:normal;color:var(--gold)}
-footer .fine{font-family:'Space Mono',ui-monospace,monospace;font-size:10.5px;color:rgba(255,255,255,.55);margin-top:8px}
+footer .fine{font-family:'Space Mono',ui-monospace,monospace;font-size:10.5px;color:rgba(255,255,255,.78);margin-top:8px}
 hr{border:none;border-top:1px solid var(--surfacesec);margin:14px 0}
 .svgwrap img{display:block;max-width:100%;height:auto}
 .tideshots{display:flex;gap:10px;margin:10px 0 4px}
@@ -91,12 +91,12 @@ h1{font-size:30px}
 .takeaways li{margin:4px 0}
 .callout{border-left:4px solid var(--navy);padding:10px 14px;margin:12px 0;border-radius:0 6px 6px 0;font-size:14px;background:var(--surfacemuted)}
 .callout .ct{display:block;font-family:'Space Mono',ui-monospace,monospace;font-size:10px;letter-spacing:.12em;margin-bottom:3px;color:var(--muted)}
-.callout.danger{border-color:#B03A2E;background:rgba(176,58,46,.06)}
-.callout.danger .ct{color:#B03A2E}
+.callout.danger{border-color:var(--navy);background:rgba(0,49,83,.04)}
+.callout.danger .ct{color:var(--navy)}
 .callout.tip{border-color:var(--gold)}
 .refresher{font-size:13px;margin:10px 0}
 .refresher a{color:var(--navy);text-decoration:none;border-bottom:1px solid var(--gold)}
-.refresher a:hover{color:var(--gold)}
+.refresher a:hover{color:var(--navy)}
 
 /* audience build switch (off) - add class "no-club" to <body> for a public build */
 body.no-club [data-audience="club"]{display:none}
@@ -104,12 +104,12 @@ body.no-club [data-audience="club"]{display:none}
 .phone{background:var(--navy);border-radius:38px;padding:10px;display:inline-block;max-width:100%;line-height:0}
 .phone img,.phone video{display:block;width:100%;height:auto;border-radius:28px}
 .slot-body::before{content:"\00B7\00A0"}
-</style>
-<header><div class="wrap"><div class="eyebrow">&#8212; MODULE 9 &#183; SBC &#183; SUBSCRIPTION BOAT CLUB &#183; AUCKLAND</div><div class="eyebrow">— HOME AND HOSED</div><h1>Module 9 - <em>Coming home &amp; handover</em></h1></div></header>
+.brandlogo{height:30px;display:block;margin-bottom:16px}.brandfoot{margin:10px 0 2px}.brandfoot img{height:24px;display:block;margin:0 auto 8px}</style>
+<header><div class="wrap"><img src="img/brand/SBC-Rev-descriptor-horiz.svg" alt="SBC — Subscription Boat Club" class="brandlogo"><div class="eyebrow">MODULE 9 &#183; SBC &#183; SUBSCRIPTION BOAT CLUB &#183; AUCKLAND</div><div class="eyebrow">HOME AND HOSED</div><h1>Module 9 - <em>Coming home &amp; handover</em></h1></div></header>
 <nav class="toc"><a href="index.html">Home</a><a href="m0.html">M0 Welcome</a><a href="m1.html">M1 Your boat</a><a href="m2.html">M2 Before you go</a><a href="m3.html">M3 Safety kit</a><a href="m4.html">M4 Boat handling</a><a href="m5.html">M5 Rules of the water</a><a href="m6.html">M6 Anchoring</a><a href="m7.html">M7 Out on the Gulf</a><a href="m8.html">M8 Emergencies</a><a href="m9.html">M9 Coming home</a><a href="glossary.html">Glossary</a></nav>
 <main><div class="wrap"><section class="module" id="module"><div class="modintro" data-audience="club"><p><strong>SBC Skipper · Module 9 of 9 · ≈ 22 minutes · Quiz coming</strong></p>
 <p>Every good trip ends the same way: fuel in the tank, boat hosed and clean, handover done, report closed. This module is that — the half hour that makes the next member's day start perfectly, and keeps the fleet ready when you come back.</p>
-<hr></div><div class="objectives"><div class="ot">— BY THE END OF THIS MODULE</div><p style="color:#fff;margin-bottom:6px"><strong>By the end of this module you'll be able to…</strong></p><ul><li>Budget the refuel stop and the wash-down inside your slot</li><li>Run the fuel dock safely</li><li>Return the boat to the next-member standard</li><li>Hand over: photos, check-out, defect report, closed report</li></ul></div>
+<hr></div><div class="objectives"><div class="ot">BY THE END OF THIS MODULE</div><p style="color:#fff;margin-bottom:6px"><strong>By the end of this module you'll be able to…</strong></p><ul><li>Budget the refuel stop and the wash-down inside your slot</li><li>Run the fuel dock safely</li><li>Return the boat to the next-member standard</li><li>Hand over: photos, check-out, defect report, closed report</li></ul></div>
 
 <section class="lesson" id="m9-9-1" data-audience="club"><h2>Lesson 9.1 — Plan the return: fuel and time <span class="mins">≈ 3 min</span></h2>
 <p>The return is part of the plan, not an afterthought. Two things to budget before you head home:</p>
@@ -147,10 +147,10 @@ body.no-club [data-audience="club"]{display:none}
 <p>The last act of the day: <strong>close the Trip Report within 30 minutes</strong> of getting back — the overdue procedure starts if you don't. <a href="m2.html#m2-2-8">Module 2.8</a> has the full drill.</p>
 <hr></section>
 
-<div class="takeaways"><div class="tt">— KEY TAKEAWAYS</div><ul><li>Budget the refuel stop inside the slot</li><li>the fill: engine off, electrics off, extinguisher out</li><li>clean means the next member would lunch in the cockpit</li><li>photos, check-out, keys — then the report closes</li><li>defects reported are defects nobody wears.</li></ul></div><section class="quiz" id="quiz"><div class="eyebrow">&#8212; M9 QUIZ</div><h2>Test the module</h2>
+<div class="takeaways"><div class="tt">— KEY TAKEAWAYS</div><ul><li>Budget the refuel stop inside the slot</li><li>the fill: engine off, electrics off, extinguisher out</li><li>clean means the next member would lunch in the cockpit</li><li>photos, check-out, keys — then the report closes</li><li>defects reported are defects nobody wears.</li></ul></div><section class="quiz" id="quiz"><div class="eyebrow">M9 QUIZ</div><h2>Test the module</h2>
 <p style="color:#fff;opacity:.85">Quiz coming — questions are being rebuilt for the new module structure.</p>
 </section></section>
 <p class="nextline"><a href="m8.html">&#171;&#171; Previous</a> &#183; <a href="finish.html">Course complete &#187;</a></p></div></main>
 <footer><div class="fine">SBC Skipper is a practical induction course. It is not a qualification or licence.</div><div class="tag">The fleet is waiting. <em>Sea you out there.</em></div>
-<div class="fine">SBC &#187; &#183; SUBSCRIPTION BOAT CLUB &#183; AUCKLAND &#183; BRAND MANUAL 2.0 PALETTE &#8212; LOGO LOCKUP PENDING ASSET PACK</div></footer><script src="media.js" defer></script>
+<div class="brandfoot"><img src="img/brand/SBC-Rev.svg" alt="SBC »»"></div><div class="fine">SBC &#183; SUBSCRIPTION BOAT CLUB &#183; AUCKLAND</div></footer><script src="media.js" defer></script>
 </body></html>
