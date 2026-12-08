@@ -1,8 +1,9 @@
 # GATED BUILD — staff-only micro-page course
 
 The gated build turns the course into one topic per page (96 micro-pages) with a
-watch-gate: **Continue stays locked until the page's video reaches ≥90% watched
-or ends.** This is the testable copy of the whole learning experience.
+watch-gate: **Continue stays locked until the page's video has been genuinely
+watched to ≥90% coverage** (played intervals; seeking ahead does not count).
+This is the testable copy of the whole learning experience.
 
 ## Regenerate (after any content change)
 
