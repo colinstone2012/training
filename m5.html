@@ -71,6 +71,8 @@ footer .fine{font-family:'Space Mono',ui-monospace,monospace;font-size:10.5px;co
 .markbar small{display:block;font-family:'Space Mono',ui-monospace,monospace;font-weight:400;font-size:10px;letter-spacing:.06em;color:var(--gold);margin-top:2px}
 .markgrid{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin:11px 0}
 @media(max-width:560px){.markgrid{grid-template-columns:1fr}}
+.tilegrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:12px 0}
+.tilegrid img{width:100%;height:auto;display:block;border:1px solid var(--surfacesec);border-radius:3px}
 .mark-card{border:1px solid var(--surfacesec);border-radius:2px 9px 2px 9px;overflow:hidden;background:#FFFEF2}
 .mark-art{background:#EAE3D2;padding:4px 10px 0}
 .mark-art svg{display:block;width:100%;height:auto}
@@ -232,6 +234,15 @@ body.no-club [data-audience="club"]{display:none}
 <h3 style="margin-top:16px">Chart symbols 2 — marks, zones and the seabed</h3>
 <div class="svgwrap"><img src="img/diagrams/chart-symbols-2.png" alt="CHART SYMBOLS 2 — marks, zones and the seabed — what the numbers and lines mean, with real plotter examples around Auckland. Soundings: blue numbers are depths in metres at chart datum — actual depth = charted depth + today's tide. Drying heights: an underlined number is how high the bottom dries above low tide — don't cut across. Depth contour: a thin grey line joining equal depths — lines close together = steep drop-off. Submarine cable: pink wavy lines — NO anchoring, NO fishing, go around. Restricted area: magenta dashed boundary — read the chart note and obey it. Mooring area: green dashed boundary with mooring symbols — slow down and keep clear. Wreck: keep clear, never anchor or fish over one. Rock (covers and uncovers): an asterisk in a dotted ring — never pass between it and the shore. Training only — not for navigation.">
 </div>
+<h3 style="margin-top:16px">The chart symbols, card by card</h3>
+<div class="tilegrid">
+<img src="img/chart-symbols/01-soundings.png" alt="SOUNDINGS — blue numbers are the depth in metres at the lowest tide. Real depth = the number + today's tide.">
+<img src="img/chart-symbols/02-drying-heights.png" alt="DRYING HEIGHTS — an underlined number shows how far the bottom dries out at low tide. Don't cross at low tide; check the tide first.">
+<img src="img/chart-symbols/03-depth-contour.png" alt="DEPTH CONTOUR — a thin line joining places of the same depth, with the depth on it. Lines bunched together = steep drop-off.">
+<img src="img/chart-symbols/08-rock.png" alt="ROCK — a rock that covers and uncovers with the tide. Give it a wide berth; never pass inside it.">
+<img src="img/chart-symbols/13-underwater-rock.png" alt="UNDERWATER ROCK — a rock is under water; dotted ring = dangerous, 0.9 m at low tide. You won't see it; stay well clear.">
+<img src="img/chart-symbols/16-seabed-type.png" alt="SEABED TYPE — letters show the bottom: S sand, M mud, Sh shell, R rock. Anchor in sand and mud; avoid rock.">
+</div>
 <p style="font-size:13px;color:var(--muted)">The <em>what to do</em> lines on the cards are the real rules — no anchoring over cables, no fishing in reserves and prohibited areas, don't cross drying banks at low tide, keep clear of dangers. They change — check today's rules in the app before you go. <code>[VERIFY: url — MPI fishing rules, DOC marine reserve rules, regional navigation bylaw]</code></p>
 <div class="check"><span class="check-tag">&#187; KNOWLEDGE CHECK</span>You're entering a harbour from the sea. Which side do you leave the red cans on? (Port — IALA-A. Green cones to starboard.)</div>
 <div class="check"><span class="check-tag">&#187; KNOWLEDGE CHECK</span>The chart shows a cable zone across your shortcut. What now? (No anchoring or fishing there — go around; the shortcut isn't worth a cut cable and a fine.)</div>
@@ -287,6 +298,12 @@ body.no-club [data-audience="club"]{display:none}
 <p><strong>2. Cardinal marks (black and yellow).</strong> These sit next to a danger: a rock, reef, wreck or shallow bank. The mark is named after the compass side the <strong>safe water</strong> is on, so <strong>pass on the side it's named after</strong>. A North mark: pass north of it. The danger is on the other side:</p>
 <table><thead><tr><th>Buoy</th><th>Cones</th><th>Light (white)</th></tr></thead><tbody><tr><td><strong>North</strong></td><td>both up</td><td>constant quick flashes</td></tr><tr><td><strong>East</strong></td><td>one up, one down</td><td>3 quick flashes</td></tr><tr><td><strong>South</strong></td><td>both down</td><td>6 quick + 1 long flash</td></tr><tr><td><strong>West</strong></td><td>both cones point <strong>in</strong> (points together — wine glass)</td><td>9 quick flashes</td></tr></tbody></table>
 <div class="svgwrap"><img src="img/diagrams/cardinal-clock.png" alt="CARDINAL MARKS — pass on the side the mark is named after. The danger sits in the middle. Each mark sits on the safe side of it. The white light flashes match a clock face. NORTH, 12 o'clock: both cones UP, black over yellow, VQ very quick non-stop — pass NORTH of it. WEST, 9 o'clock: cones point IN, yellow-black-yellow, VQ(9) 9 flashes — pass WEST of it. EAST, 3 o'clock: cones point OUT, black-yellow-black, VQ(3) 3 flashes — pass EAST of it. SOUTH, 6 o'clock: both cones DOWN, yellow over black, VQ(6) + long flash — pass SOUTH of it."></div><div class="clocktrick"><span class="ct-tag">&#187; THE CLOCK-FACE TRICK</span>Count the quick white flashes and picture a clock: <strong>3</strong> flashes = East (3 o'clock), <strong>6</strong> + one long flash = South (6 o'clock), <strong>9</strong> = West (9 o'clock). North flashes non-stop (12 o'clock). For the top marks: North's cones both point <strong>up</strong>, South's both point <strong>down</strong>. East's point <strong>out</strong> (like an egg), West's point <strong>in</strong> (like a wine glass).</div>
+<p><strong>On the plotter:</strong> the same marks as you'll see them on the Garmin:</p>
+<div class="tilegrid">
+<img src="img/plotter/channel.png" alt="On the plotter: the marked channel past Duder Spot — red and green buoys on the edges.">
+<img src="img/plotter/cardinal.png" alt="On the plotter: a cardinal mark beside Rough Rock — pass on the side the cones name.">
+<img src="img/plotter/light.png" alt="On the plotter: light sectors off East Rocks — steer back into the white arc.">
+</div>
 <p><div class="check"><span class="check-tag">&#187; KNOWLEDGE CHECK</span>Heading home at dusk, you pass a green flashing cone. Which side of the channel are you on? (Green marks the right side <strong>coming in from sea</strong> — so heading home you're passing it on your left.)</div>
 <div class="check"><span class="check-tag">&#187; KNOWLEDGE CHECK</span>A yellow-black buoy with two cones pointing UP, flashing constantly. Where's the danger? (It's the North mark — the danger sits south of it. Pass on its northern side.)</div>
 <hr>
@@ -294,13 +311,20 @@ body.no-club [data-audience="club"]{display:none}
 <p><strong>Two marks in a line?</strong> That's a <strong>transit</strong> — keep the two marks lined up and you're on the safe path. If they drift apart, you're sliding off. (Same trick tells you whether your anchor is holding — Module 5.)</p>
 <p><strong>The wreck buoy</strong> — <strong>blue and yellow</strong>, flashing alternately — marks a <strong>new wreck</strong> until it's cleared or permanent marks are set. Keep well clear; a fresh wreck is an uncharted hazard.</p>
 <p><strong>Orange-and-black posts and buoys</strong> mark ski lanes — go straight through on the right side of the lane. <strong>Black-and-white</strong> ones mark reserved areas. And never tie your boat to any marker — they're there to keep people alive, not hold your boat.</p>
+<p><strong>Spot them on the plotter:</strong></p>
+<div class="tilegrid">
+<img src="img/plotter/anchorage.png" alt="On the plotter: an anchorage symbol among the moorings — numbered spots are ship berths.">
+<img src="img/plotter/fishing.png" alt="On the plotter: a Fishing Prohibited line at Pauatahanui Inlet.">
+<img src="img/plotter/isolated.png" alt="On the plotter: an isolated danger mark off West Bastion Reef.">
+<img src="img/plotter/rock.png" alt="On the plotter: rocks off West Bastion Reef.">
+<img src="img/plotter/seabed.png" alt="On the plotter: seabed letters (S sand, M mud) off Mission Bay.">
+</div>
 <p><strong>See them on our own water</strong></p>
 <p>Each video takes you out of an SBC marina and back, showing the marks exactly as you'll see them over the bow, with your position on the plotter.</p>
 <div class="slot"><span class="slot-tag">&#187; CLUB MEDIA SLOT</span><span class="slot-body">VIDEO - M3-09 Westhaven: heading out and coming home</span></div>
 <div class="slot"><span class="slot-tag">&#187; CLUB MEDIA SLOT</span><span class="slot-body">VIDEO - M3-10 Half Moon Bay: heading out and coming home</span></div>
 <div class="slot"><span class="slot-tag">&#187; CLUB MEDIA SLOT</span><span class="slot-body">VIDEO - M3-11 Gulf Harbour: heading out and coming home</span></div>
-<hr></section></section><section class="lesson" id="m5-5-10"><h2>Lesson 5.10 — Flags & sound signals <span class="mins">≈ 6 min</span></h2><div class="slot"><span class="slot-tag">&#187; CLUB MEDIA SLOT</span><span class="slot-body">STILLS - M3-05 flag cards + phonetic list</span></div>
-<p><strong>The divers flag.</strong> White over blue, at least <strong>600 mm big</strong>, visible from over <strong>200 metres</strong>. Boats with divers in the water must fly it — and everyone stays at 5 knots or slower within 200 m. Diving or snorkelling off your boat? Fly it.</p><div class="svgwrap"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 340" class="diagram">
+<hr></section></section><section class="lesson" id="m5-5-10"><h2>Lesson 5.10 — Flags & sound signals <span class="mins">≈ 6 min</span></h2><p><strong>The divers flag.</strong> White over blue, at least <strong>600 mm big</strong>, visible from over <strong>200 metres</strong>. Boats with divers in the water must fly it — and everyone stays at 5 knots or slower within 200 m. Diving or snorkelling off your boat? Fly it.</p><div class="svgwrap"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 340" class="diagram">
   <defs>
   <marker id="dvD" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" refX="11" refY="6.5" orient="auto"><path d="M0,0 L13,6.5 L0,13 Z" fill="#14120E"/></marker>
   <g id="dvboatY">
@@ -332,7 +356,14 @@ body.no-club [data-audience="club"]{display:none}
 </svg></div><div class="svgwrap"><svg viewBox="0 0 640 210" class="diagram"><rect width="640" height="210" fill="#EFEAE0"/><text x="10" y="22" font-size="14" font-weight="bold" fill="#14120E">Two flags that both mean: leave a 200 m space</text><g transform="translate(120,105)"><path d="M0,0 L64,0 L0,44 Z" fill="#fff" stroke="#1A2A3A" stroke-width="2"/><path d="M0,22 L64,22 L0,44 Z" fill="#1E5FA8"/><line x1="0" y1="0" x2="0" y2="110" stroke="#3E4A54" stroke-width="3"/><text x="34" y="140" font-size="11" text-anchor="middle" fill="#3E4A54">DIVERS FLAG 600x600 mm</text><text x="34" y="156" font-size="11" text-anchor="middle" fill="#3E4A54">seen from over 200 m - slow to 5 kn</text></g><g transform="translate(360,105)"><path d="M0,0 L64,0 L0,44 Z" fill="#C0392B"/><line x1="0" y1="0" x2="0" y2="110" stroke="#3E4A54" stroke-width="3"/><circle cx="0" cy="128" r="12" fill="#C0392B"/><text x="34" y="140" font-size="11" text-anchor="middle" fill="#3E4A54">RED FLAG by day</text><text x="34" y="156" font-size="11" text-anchor="middle" fill="#3E4A54">red light all round by night</text></g><text x="480" y="100" font-size="12" fill="#3E4A54">Tankers and ships with</text><text x="480" y="118" font-size="12" fill="#3E4A54">dangerous cargo aboard</text><text x="480" y="136" font-size="12" fill="#3E4A54">stay 200 m away</text></svg></div>
 <p><strong>The red flag.</strong> Red flag on a big ship = tanker or explosives cargo. Red light at night. Stay 200 m away.</p>
 <p><strong>Six flags worth knowing:</strong></p>
-<table><thead><tr><th>Flag</th><th>Meaning</th></tr></thead><tbody><tr><td><strong>A</strong></td><td>Diver down — stay away, go slow</td></tr><tr><td><strong>B</strong></td><td>Dangerous cargo aboard — keep clear</td></tr><tr><td><strong>O</strong></td><td>Man overboard</td></tr><tr><td><strong>V</strong></td><td>I need help</td></tr><tr><td><strong>W</strong></td><td>I need a doctor</td></tr><tr><td><strong>N over C</strong></td><td>Distress</td></tr></tbody></table>
+<div class="tilegrid">
+<img src="img/flags/17-flag-a-diver-down.png" alt="FLAG A — ALFA: diver down — there are divers in the water near this boat. Slow to 5 knots within 200 m. Keep clear.">
+<img src="img/flags/18-flag-b-dangerous-cargo.png" alt="FLAG B — BRAVO: dangerous cargo aboard — keep clear.">
+<img src="img/flags/19-flag-o-man-overboard.png" alt="FLAG O — OSCAR: man overboard — someone from this boat is in the water. Slow down, look for them, offer help.">
+<img src="img/flags/20-flag-v-need-help.png" alt="FLAG V — VICTOR: I need help — I require assistance.">
+<img src="img/flags/21-flag-w-need-doctor.png" alt="FLAG W — WHISKEY: I need a doctor.">
+<img src="img/flags/22-flags-n-over-c-distress.png" alt="FLAG N over C — DISTRESS: lives are in danger and they need help now. Call VHF 16 or 111 now.">
+</div>
 <p><strong>Horn signals — two separate sets.</strong> When boats are <strong>in sight of each other</strong>: <strong>one short blast</strong> = "I'm turning right"; <strong>two short blasts</strong> = "I'm turning left"; <strong>three short blasts</strong> = "I'm going backwards"; <strong>five short blasts</strong> = "I don't understand what you're doing — danger". In <strong>fog or poor visibility</strong>: a boat <strong>making way</strong> — moving through the water — sounds <strong>one long blast every two minutes</strong>; a boat <strong>under way but stopped</strong> — not moving through the water, and not anchored — sounds <strong>two long blasts, a couple of seconds apart</strong>. An <strong>anchored</strong> boat doesn't sound these horn signals. You'll hear these from other boats — and five quick blasts is the simplest way to tell another skipper their move makes no sense.</p>
 <div class="svgwrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 430" class="diagram">
   <rect width="680" height="430" fill="#EFEAE0"/>

@@ -20,7 +20,7 @@ Status: LOADED = media exists (vid/ videos, img/ stills) and fills the slot; WAI
 - **M2-05** — m2.html lesson 2.8 — `VIDEO - M2-05 trip report filed in app` — WAITING
 - **M2-08** — m2.html lesson 2.1 — `VIDEO - M2-08 app recording weather` — WAITING
 - **M2N-01** — m2.html lesson 2.1 — `VIDEO - M2N-01 a sea breeze building on the harbour` — WAITING (new slot)
-- **M3-05** — m5.html lesson 5.10 — `STILLS - M3-05 flag cards + phonetic list` — WAITING
+- **M3-05** — m5.html lesson 5.10 — `STILLS - M3-05 flag cards + phonetic list` — LOADED (stills: six flag cards embedded as tiles 8 Dec; phonetic list taught in M3.1)
 - **M3-06** — m7.html lesson 7.2 — `STILLS - M3-06 towing stills` — WAITING
 - **M3-07** — m7.html lesson 7.4 — `STILLS - M3-07 reserve boundary + measure stick + official app` — LOADED (stills)
 - **M3-09** — m5.html lesson 5.9 — `VIDEO - M3-09 Westhaven: heading out and coming home` — LOADED (video)
@@ -81,7 +81,7 @@ Status: LOADED = media exists (vid/ videos, img/ stills) and fills the slot; WAI
 - **M2-05** — WAITING
 - **M2-08** — WAITING
 - **M2N-01** — WAITING (new slot)
-- **M3-05** — WAITING
+- **M3-05** — LOADED (stills)
 - **M3-06** — WAITING
 - **M3-07** — LOADED (stills)
 - **M3-09** — LOADED (video)
