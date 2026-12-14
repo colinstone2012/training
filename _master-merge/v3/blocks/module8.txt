@@ -1,0 +1,147 @@
+=== INTRO
+**SBC Skipper · Module 8 of 9 · ≈ 68 minutes · Quiz: 12 questions served from a 36-question bank, 80% to pass**
+We hope you'll never need to use these procedures, but knowing what to do beforehand can make all the difference. The priority is always the safety of people, rather than the boat. Stay calm, ask for help early and use the equipment you've learnt about in Module 3.
+
+=== Lesson 8.1
+As the authorised skipper, you're responsible for everyone aboard, including in an emergency. A useful reminder is to stop the danger, secure people and communicate:
+»» Stop or reduce the immediate danger if safe.
+»» Secure people, check lifejackets and assess the situation.
+»» Communicate early. Ask someone else to call for help while you handle the immediate hazard if practical; do not delay a distress call.
+Prepare before each trip. Complete the checks and briefing, stow everything, and brief more than one person on the plotter and VHF so they can operate them and give the boat's position; never assume you'll be the one able to. Remind your crew of the onboard hazards as you go: the windlass, cleats, lines and the propeller. Report incidents, damage and used safety equipment (including first aid items) to SBC in the app.
+KNOWLEDGE CHECK » What are the three priorities? (Stop the danger, secure people, communicate early.)
+
+=== Lesson 8.2
+[[K1]]   #! <div > » CLUB MEDIA SLOT VIDEO - M6-02 refresher
+Think of calling for help as a ladder, with the rungs in order: Pan-Pan → Mayday → DSC → EPIRB → 111. Go as high up the ladder as the situation demands.
+»» **Routine assistance (no urgency):** Coastguard *500 or 0800 BOATIE.
+»» **PAN-PAN:** urgent help where there's no danger to life.
+»» **MAYDAY:** grave and imminent danger. Make the voice call on Channel 16.
+»» **DSC:** the digital alert behind the red button. If the set has it, it sends the same distress alert digitally.
+»» **EPIRB:** it speaks when you can't. If there's no response to your Mayday, repeat it and activate the EPIRB.
+»» **111:** if you have phone coverage, ask for Police, who coordinate maritime search and rescue. Don't hang up unless search and rescue tell you to.
+For a Mayday, say MAYDAY three times, THIS IS and your boat name three times, then the callsign once. Repeat MAYDAY with boat name and callsign, then give your position, the nature of the emergency, the assistance needed, the number of people aboard and the conditions. Say OVER. Listen; if there's no response, repeat the call and activate the EPIRB. Follow rescuers' instructions, and don't delay a distress alert to call SBC.
+*[↩ Refresher: the Pan-Pan script and the phonetic alphabet — Module 3.1.](m3.html#m3-3-1)*
+*[↩ EPIRB: what it is and where it lives — Module 3.4.](m3.html#m3-3-4)*
+
+=== Lesson 8.3
+[[K1]]   #! <div > » CLUB MEDIA SLOT VIDEO - M7-03 engine-fail response
+Modern outboards need voltage, fuel and cooling. If the engine stops and you're drifting towards danger (rocks, a channel or moored boats), anchor immediately: stopping the drift comes before diagnosis, and an anchored boat is a safe boat. Check lifejackets and call early for help if you're in danger.
+**Once you're anchored or safely positioned, check:**
+1. Engine alarms and the temperature dial, and inspect the fuel lines for breaks or leaks. Do not restart an overheating engine or one with a suspected fuel leak.
+2. Battery power. If the start battery is low, switch on the parallel switch (next to the battery switches) to link the house battery for the start attempt, then switch it off once the engine is running and the alternator is charging.
+3. Fuel. Prime it with the bulb next to the fuel filter, and check there's fuel in the filter.
+4. Fouled propeller? Stop the engine and take the key out of the ignition before anyone clears the prop. Don't attempt a clearance that isn't safe.
+5. Restart.
+If she won't run, assess the danger level, then call Coastguard on *500 to arrange a tow and inform SBC shore base (after hours: 09 475 6444). Use Mayday on Channel 16 only if you're drifting into grave and imminent danger, or Pan-Pan if it's urgent.
+KNOWLEDGE CHECK » The engine dies and you're drifting towards rocks 100 m away. What's your first action? (Anchor immediately. Stopping the drift comes before diagnosis.)
+KNOWLEDGE CHECK » The start battery reads 11.2 V. How do you attempt the restart? (Switch the parallel switch on to link the house battery, attempt the start, then switch it off once the alternator is charging.)
+
+=== Lesson 8.4
+Accept tows only from Coastguard or through SBC-approved channels. Private tows have caused more damage than they've fixed: the wrong gear, the wrong attachment point and no insurance cover. For non-urgent help, call *500 or 0800 BOATIE; if it's urgent, use Channel 16.
+While being towed, everyone keeps their lifejackets on. Follow the towing skipper's instructions, stay well clear of the towline (a parted line whips back like a blade) and use your steering to follow the tow.
+Report collisions, accidents and damage to SBC in the app with photos, position and what happened, and notify the Harbourmaster and Maritime NZ where required by law.
+[[K1]]   #! <p > ↩ Refresher: the full Coastguard contact list — Module 3.7.
+KNOWLEDGE CHECK » A passing boat offers to tow you home before Coastguard arrives. What should you do? (Politely decline unless SBC or Coastguard arranges it. Gear, technique and insurance all matter.)
+
+=== Lesson 8.5
+[[K1]]   #! <div > » CLUB MEDIA SLOT VIDEO - M8N-01 towing another boat, line and bridle
+If you see someone in trouble, offer help where you can do so safely and raise the alarm. Don't put your own passengers or boat at risk. If you tow, you're the tug: the other boat has the problem, but you have the speed, the power and the responsibility.
+Help when it's safe, close to shore and the other skipper agrees. Call Coastguard instead when the other boat is drifting onto danger, anyone is hurt, or the tow needs gear or insurance you don't have. SBC's towing insurance only covers tows arranged by the club or Coastguard.
+**If you do tow:**
+»» Agree a plan and how you'll communicate with the other skipper. Keep everyone clear of the lines and their recoil zones.
+»» Passing the line: heave-to alongside, pass a light heaving line, then the towline. Never motor a heavy line across at speed, and keep ropes away from propellers. Tow from the stern cleat through a bridle (both rear cleats) on your side. On the other boat, attach to its strongest fitting (a proper tow point, samson post or cleated bridle), never a rail or lifeline.
+»» Tow length and speed: start long, with 3–4 boat lengths of line for a sea tow, so the towed boat rides in step behind you; shorten it only in flat, confined water. Keep the speed slow and increase it gently. The line snatches, and every snatch is a shock load.
+»» Towing alongside in confined water: in a marina channel, raft the boats together with fenders and tow hard alongside, with one line bow-to-stern plus spring lines, so you steer as one boat.
+[CALLOUT danger|» DANGER] **Never stand in line with a towline under load.** A parted snatching line sweeps the deck. Crew stay clear of the line's length on both boats — the moment it parts, there is nowhere to hide.
+
+=== Lesson 8.6
+[[K1]]   #! <div > » CLUB MEDIA SLOT VIDEO - M7-02 staged MOB drill
+If someone falls overboard, anyone who sees them should shout "Overboard! Overboard!" and point at them, and keep pointing. A pointing finger is the fastest direction-finder on a small boat. Everyone aboard should know this crew drill.
+**The skipper drill, in order:**
+1. Throw flotation immediately: fenders, then the throw rope from the port cubby. At night, throw a light or reflective item too.
+2. Mark their position: tap the plotter and save the MOB point. That's what you steer back to if you lose sight of them.
+3. Call Mayday or Pan-Pan on Channel 16 if there's any doubt about the person's location or condition. Sea state and time both argue for calling early.
+4. Slow the boat, turn and return using the manoeuvre practised at induction, with a lookout, keeping the propeller clear of the person. Meanwhile, the crew prepares the medical kit and dry clothing.
+5. A passenger swims to assist only on your instruction as skipper, and only wearing a lifejacket.
+6. If you can't find them, run a search pattern based on wind and tide drift: downwind and downstream of the MOB mark. Give rescuers the last known position and follow their instructions.
+7. Engine OFF alongside: stop the engine and remove the key before the final recovery, because the swim ladder sits next to the propeller. Recover the person over the stern or up the ladder.
+8. Treat for cold and shock: check breathing and injuries, and arrange medical advice or emergency care.
+Why minutes matter: falling into NZ water, even in summer at 16–18 °C, starts a rough survival clock. The 1-10-1 rule is a guide, not a stopwatch, because cold shock and hypothermia vary a lot with the person, their clothing and the sea state: roughly 1 minute to get your breathing under control (don't gasp, don't thrash), about 10 minutes of meaningful movement before your hands and arms stop working, and maybe an hour before hypothermia can make you unconscious. Don't count on those numbers; count on flotation. If you fall in, stay with the boat (it floats higher than you) and get as much of your body out of the water as you can. If you can't, the HELP position (knees to chest, arms folded) slows heat loss. That's the whole case for the lifejacket rule: a person wearing one floats and is findable.
+The rescue isn't over when they're aboard. Handle the casualty gently and keep them still, talking and as horizontal as you can if they're cold, as lying down reduces the risk of collapse. Strip off wet gear, insulate from below (cushions, towels) and wrap the torso first. Monitor breathing and responsiveness. If they're unresponsive and not breathing normally, call emergency services and start CPR as trained. Seek medical advice after any submersion, or for shivering that won't stop, confusion, breathing difficulty or drowsiness: Channel 16 to Coastguard (they can connect a doctor and plan a meeting point) or 111 in an emergency. Deterioration can be delayed, so no one who's been in cold water drives or stands watch without someone keeping an eye on them.
+KNOWLEDGE CHECK » Build the first 60 seconds. (Shout and point, throw flotation, mark the position on the plotter, Mayday or Pan-Pan if there's any doubt, return, and engine off at the pickup.)
+KNOWLEDGE CHECK » Why must the engine be off during recovery at the ladder? (The swim ladder is right beside the propeller. A running engine at the pickup point makes a second casualty.)
+
+=== Lesson 8.7
+[[K1]]   #! <div > » CLUB MEDIA SLOT VIDEO - M7-04 grounding response
+If you hit the bottom, stop and assess before attempting to move.
+1. Check everyone for injury and ensure lifejackets are secured.
+2. Check the hull for damage and water ingress, as well as the tide and sea conditions. Don't reverse blindly; the propeller or hull may be damaged.
+3. If you're taking water, switch the bilge pumps on and re-evaluate. Only refloat if the pumps are keeping up; otherwise seek immediate help and assess stability.
+4. If there's no water ingress, you can refloat when it's safe: trim the outboard up slightly and go gently astern, building gradually until she comes clear. If there's no urgency, waiting for the tide is often the better choice.
+5. If you can't refloat safely, contact Coastguard on VHF or *500, and SBC shore base, and wait for assistance. If she still can't come free with help, the skipper may decide to abandon ship.
+6. After any grounding, check the propeller and skeg where safe, add photos in the app and report it.
+KNOWLEDGE CHECK » You're hard aground on sand at low tide and the hull is intact. Should you force the boat off? (No. If there's no urgency, wait for the tide and she'll float off. Forcing her off at the wrong moment risks the propeller and the hull.)
+
+=== Lesson 8.8
+1. Tell the skipper immediately and check for any immediate danger. Give full information: what happened, the symptoms and any existing conditions (family members often know).
+2. Contact emergency services or Coastguard via Channel 16 or 111 as appropriate. Coastguard can route medical advice and plan a meeting point with an ambulance. Give your position from the plotter, the nature of the problem and the number aboard.
+3. Follow medical advice. If unresponsive and not breathing normally, start CPR as directed/trained. Ask trained passengers to help.
+4. Keep monitoring the casualty and maintain contact until help arrives, updating them if the condition changes. Arrange a meeting point if required.
+5. Advise SBC shore base when safe (in the app or on the after-hours line). Record the incident and report any first aid items used so the kit is restocked.
+KNOWLEDGE CHECK » Someone has a serious arm injury near Half Moon Bay and you have phone coverage. What should you do? (Seek medical help via 111 as appropriate, give an accurate position and follow instructions; update SBC.)
+
+=== Lesson 8.9
+[[K1]]   #! <p > ↩ Refresher: extinguisher type & location — Module 3.6.
+Fires usually start at the switchboard or the engine, from fuel or electrics, and can spread very quickly. The dry powder extinguisher is beside the helm on the starboard wall.
+**Engine fire:**
+1. Shout "FIRE! FIRE! FIRE!" and move everyone away from the smoke, upwind, with lifejackets on.
+2. Stop the outboard, shut off the fuel supply (remote shut-off) and isolate the batteries.
+3. Discharge the dry powder into the cowling air intake. Never remove the cowling: that feeds the fire air.
+4. Discharge the extinguisher fully. Partial sprays don't put out fuel fires.
+5. Not out, or anyone's life threatened? Call Mayday on Channel 16, then *500 and SBC shore base, and prepare for the worst case while you still have choices. Keep an escape route, and abandon ship ([Lesson 8.12](#m8-8-12)) if staying aboard becomes more dangerous.
+Good fuel discipline prevents most fires: no smoking or naked flames, nozzle up when moving the pump, rags ready, watch the breather and put absorbent mats down. Smell fuel? Engine off, find it, fix it and ventilate before starting. Refer to [Lesson 9.2](m9.html#m9-9-2).
+KNOWLEDGE CHECK » Where does the powder go, and what must you never do? (Into the cowling air intake. Never remove the cowling, as it feeds the fire air.)
+
+=== Lesson 8.10
+Water inside the boat comes from a collision, a failed fitting or waves over the bow. Swamping is water coming in over the sides or bow with the boat still upright; capsize is when the boat overturns but trapped air and buoyancy keep it afloat; sinking is when it loses buoyancy. Water on board threatens stability first: a boat with water on one side heels, and heeling brings more water in.
+1. Stop the boat, coming off the plane first: water pressure against a moving hull drives water in faster. Check crew and lifejackets.
+2. Switch on the bilge pumps at the helm and check the discharge is actually running. Keep the freeing ports (scuppers) clear so water on deck can drain out.
+3. Send the message early on Channel 16 to Coastguard and nearby vessels, and tell SBC shore base. Situations deteriorate fast and you may not get another chance.
+4. If safe, stem the flow: block the hole with whatever holds (the grab bag, cushions) and shut any valves, without entering dangerous areas. Balance the weight against the heel and keep the load low.
+5. Head for shallower water or the shore. Beaching a flooding boat is a legitimate last resort (engine off at the sand; see [Lesson 6.7](m6.html#m6-6-7)).
+6. Prepare the grab bag, EPIRB and other distress equipment, and prepare to abandon, but stay aboard as long as she floats. The boat is your biggest life-raft.
+If capsized, stay with the floating boat if safe. Climb onto the overturned hull if possible: you're far easier to spot than a swimmer, and getting out of the water delays hypothermia.
+KNOWLEDGE CHECK » The pumps are keeping up with the incoming water. Should you call for help? (Yes. Send the message early: if the pumps lose, you want help already on its way.)
+
+=== Lesson 8.11
+1. Stop if safe, raise the alarm and take command: brief your passengers. Check for injuries first; a casualty outranks the boat.
+2. Secure lifejackets, get the medical kit out and assess the hull damage, above and below the waterline, and any water ingress. Have the bilge pumps ready.
+3. If the vessels are embedded in one another, don't pull them apart without professional direction. The impact can seal the hole, and pulling apart is what turns a dent into a sinking.
+4. Call Mayday or Pan-Pan as appropriate. Give position, people aboard, damage and assistance required.
+5. Monitor the casualties and boat; follow rescue instructions and prepare to abandon if necessary ([Lesson 8.12](#m8-8-12)).
+Report the collision when safe: to SBC in the app with photos and details, and to the Harbourmaster and Maritime NZ where required.
+KNOWLEDGE CHECK » Two boats are stuck together after impact. Should you immediately pull them apart? (No. Assess, stabilise and seek professional assistance.)
+
+=== Lesson 8.12
+Abandoning ship is the skipper's order only, and only when staying aboard is a bigger risk than the water. Stay aboard as long as she floats: the boat is your biggest life-raft and is easier to see than a person in the water. But don't wait until escape becomes impossible.
+1. Lifejackets on everyone, properly secured.
+2. Send a Mayday with your position on Channel 16 (and a DSC alert if fitted).
+3. Call SBC shore base by phone; shore assistance starts from the club too.
+4. Take the grab bag, emergency torch and EPIRB.
+5. Activate the EPIRB.
+6. Shut all fuel valves and isolate the electrics.
+7. Leave the boat in an orderly way, helping anyone who needs assistance. Huddle together for warmth and visibility.
+8. Mark the wreck: tie about 35 m of rope with a fender on the end to the boat. It warns other boats of the obstruction and marks the wreck for recovery. Give rescuers the wreck's position too.
+If a liferaft is deployed, the golden rule is never step down into a raft: step up. Transfer directly where possible to avoid entering cold water. Never tether people to a sinking boat.
+KNOWLEDGE CHECK » Abandoning is the skipper's call, but which instruction comes first in the sequence? (Lifejackets on everyone and secured, before the radio and before the EPIRB.)
+KNOWLEDGE CHECK » Should you stay on a boat that's still safely afloat? (Yes, unless staying aboard is more dangerous than leaving.)
+KNOWLEDGE CHECK » Why tie a rope and fender to the wreck? (It marks the obstruction for other boats and marks the wreck for recovery.)
+
+=== Lesson 8.13
+Fog and darkness can turn a good day scary, and both are best handled before they happen, with the plan you made in Module 2. Plan to avoid being out after dark or in fog.
+**If visibility deteriorates unexpectedly:**
+1. Slow down immediately, to a speed at which you could stop in half the distance you can see. Keep a vigilant lookout and listen for other vessels' sound signals.
+2. Switch on navigation lights. Under power, sound one long blast at least every two minutes ([Lesson 5.11](m5.html#m5-5-11)).
+3. Switch the plotter and depth alarm on. Your route home is already in the plotter: follow it and watch the sounder. Don't navigate blindly towards a hazard.
+4. Call it early: if you're unsure, say so. Contact Coastguard on *500 and SBC in the app, using distress or urgency calls if appropriate. There's no prize for white-knuckling fog.
+If you're still out at dusk, switch on navigation lights before you need them, slow down, use the plotter route home and tell SBC: a late trip that's announced is just a late trip. The club's return-time expectations are in your booking terms, and the overdue procedure starts when a Trip Report isn't closed ([Lesson 2.8](m2.html#m2-2-8)), so close yours once you're safely back.

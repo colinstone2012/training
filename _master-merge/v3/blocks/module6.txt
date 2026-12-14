@@ -1,0 +1,88 @@
+=== INTRO
+**SBC Skipper · Module 6 of 9 · ≈ 63 minutes · Quiz: 10 questions served from a 30-question bank, 80% to pass**
+Anchoring opens up some wonderful places to stop for lunch, swim or fish. With a little practice, you can make sure the boat is secure, protect the seabed and enjoy your time in the bay.
+
+=== Lesson 6.1
+[[K1]]   #! <div > » CLUB MEDIA SLOT VIDEO - M5-06 knot tutorial
+**Practise these knots before your first trip,** until your hands can tie them without looking. That's the standard at your practical induction.
+»» **Bowline:** makes a fixed loop that doesn't jam or tighten around an object. Use it for a loop to throw to someone in the water or a fixed docking loop. Remember the rabbit coming out of the hole, around the tree and back down the hole.
+»» **Clove hitch:** a quick tie to a rail or post: two loops that lock. It's our fender knot, because it slides along the rail so you can easily adjust the fender height. Check it is secure.
+»» **Cleat hitch:** secures a mooring line to a cleat, as in [Lesson 1.7](m1.html#m1-1-7).
+KNOWLEDGE CHECK » Which knot can you use to hang fenders from a suitable rail? (Clove hitch. Use a cleat hitch for a cleat.)
+KNOWLEDGE CHECK » Which knot gives you a fixed loop? (Bowline.)
+[[K2]]   #! <p > ↩ Refresher: the cleat hitch — Module 1.7.
+
+=== Lesson 6.2
+[[K1]]   #! <div > » CLUB MEDIA SLOT VIDEO - M5-02 windlass + chain counter
+**The SBC anchor system has:**
+»» An electric windlass at the bow and an all-chain rode (the chain connecting anchor and boat), which lies along the seabed and holds best. Check the chain's inboard end (the bitter end) is secured before you need the anchor.
+»» A chain counter at the helm so you can see the length deployed.
+»» A safety clip and strop to prevent accidental anchor deployment. The anchor stays clipped and stropped while stowed: clip off to deploy, and strop back on when it's stowed.
+»» A manual release handle in the grab bag. Fit it to the top of the winch and turn it anti-clockwise to lower the anchor by hand, controlling the speed. You'll practise this at induction.
+Keep fingers, toes, hair and loose clothing well clear of the windlass and chain, even when stopped: it's the most dangerous machine on the boat. Never rely on the windlass alone to secure the anchor while underway.
+KNOWLEDGE CHECK » Where is the manual windlass handle? (In the grab bag under the passenger seating.)
+
+=== Lesson 6.3
+[[K1]]   #! <div > » CLUB MEDIA SLOT VIDEO - M5-01 anchorage selection overhead
+**Check the weather, chart and tides before deciding where to anchor:**
+»» **Shelter:** choose a bay protected from the current and forecast wind and waves, such as the lee side of an island or headland. If you're staying overnight, allow for tomorrow morning's wind shift too.
+»» **Depth:** aim for 5–6 m; SBC maximum is 10 m. Ensure safe clearance through the tidal cycle and enough chain for high water.
+»» **Holding ground:** sand and mud generally hold well; avoid rock, weed, shell and sensitive seabed.
+»» **Swing room:** allow your boat and nearby boats to swing a full 360° with changing wind and tide.
+»» **Restrictions:** never obstruct channels or wharves or anchor where prohibited. Cable zones are charted: no anchoring or fishing in them, so check your route. In Auckland you need Harbourmaster approval to anchor overnight in the same area for more than 14 days in any 28. Check exotic caulerpa zones too.
+A charted anchor symbol may indicate a suitable area, but check current conditions and restrictions. Some caulerpa areas ban anchoring outright, such as around Hauturu/Little Barrier out to the 40 m contour; in check-and-clean zones you can anchor, but your gear must be clean of seaweed before you move on. Check the current map before every trip. [Module 7.5](m7.html#m7-7-5) explains caulerpa controls and what to do with weed on equipment.
+[[K2]]   #! <p > ↩ The full caulerpa lesson — Module 7.5.
+KNOWLEDGE CHECK » Your chosen bay has a cable protection zone. Where should you anchor? (Outside the zone, or in another bay. No anchoring or fishing in a cable zone.)
+
+=== Lesson 6.4
+[[K1]]   #! <div > » CLUB MEDIA SLOT VIDEO - M5-03 deploy + set
+1. Approach at no more than 5 knots, slowing to walking pace for the final 20 m, bow towards the stronger wind or current, and come to a complete stop in suitable depth. Boats already at anchor show you how you'll lie.
+2. Release the safety clip/strop as trained. Only anchor from the bow: anchored by the stern, the boat swings stern-to the wind and waves can come over the back.
+3. Lower the anchor using the helm switch (never throw it), giving gentle kicks astern as the chain pays out so it lies along the bottom instead of piling on the anchor.
+4. Use the chain counter. Our standard is 5:1 scope in all conditions: five metres of chain for every metre of depth. If in doubt, let out more chain, never less. If there's insufficient room or chain, choose another anchorage.
+5. Set the anchor with one more short kick astern, then take a transit: line up two fixed points ashore with part of your boat. If the points separate, you're still dragging, so let out more chain and set again. The plotter and depth sounder help you keep an eye on it; recheck regularly.
+6. In low light, turn your navigation lights off and your anchor light on.
+If the windlass fails, use the winch handle from the grab bag to lower the anchor by hand, as taught. Never place yourself near moving chain.
+KNOWLEDGE CHECK » Your depth sounder reads 4 m and the tide is dropping. How much chain for 5:1? (20 m. Err on the generous side: more chain, never less.)
+KNOWLEDGE CHECK » Your two transit points slowly spread apart over 10 minutes. What does that mean, and what do you do? (You're dragging. Act early: let out more chain and re-set, or move to a safe anchorage.)
+[CALLOUT danger|» DANGER] **Never winch alone:** winching without someone driving overloads the windlass and trips it out, so it loses power. If it trips, reset the trip switch: the yellow tag next to the battery switches.
+
+=== Lesson 6.5
+[[K1]]   #! <div > » CLUB MEDIA SLOT VIDEO - M5-05 retrieve + trip reset
+1. Start the engine before anything else and organise your crew. One person at the bow calls the chain angle and direction, one at the helm.
+2. Drive gently towards the anchor while taking in slack; the hull does the work and the windlass only lifts the chain.
+3. Stop the windlass if the chain bunches or jams. Isolate it before dealing with the problem; keep hands clear.
+4. Lift and inspect anchor and chain for seaweed before moving to another area ([Lesson 7.5](m7.html#m7-7-5)). In caulerpa check-and-clean zones this is required: bag any weed and bin it ashore.
+5. Bring the anchor up carefully near the surface so it doesn't swing into the hull, and fit the safety strop/clip before you drive off. Every time.
+If the anchor is fouled, don't overload the windlass or pull recklessly. Drive slowly over the anchor with the engine in gear to free it; only in shallow water can it be freed by hand. A trip line on the anchor's crown, with a small buoy on its end, makes fouling a non-event and marks where your anchor is. Grounded on a falling tide? Kedging (taking the anchor out to deeper water by dinghy and winching the boat towards it) is the classic way to refloat. If it still won't free, call SBC for advice. If the winch trips, drive forward to take the load off the chain, reset the yellow-tagged trip switch by the battery switches as shown at induction, and carry on with the hull doing the work.
+KNOWLEDGE CHECK » The winch stops under load. What should you do? (It has tripped. Drive forward to take the load off, reset the yellow-tagged trip switch by the battery switches and let the hull do the work; contact SBC if it won't operate.)
+
+=== Lesson 6.6
+Never anchor in a channel or fairway, in a charted cable zone, or anywhere you'd obstruct other vessels or the approach to a wharf. The boat that was there first owns its swing circle, so arrive outside it. If rafting alongside another boat, ask first, use your own fenders and lines, and agree who drops anchor first and who leaves first. Only use a mooring you have permission to use. To stay overnight in the same area for more than 14 days in any 28, Auckland requires Harbourmaster approval (Appendix B).
+KNOWLEDGE CHECK » A boat has 30 m of anchor chain deployed. Can you anchor close beside it? (No; anchor outside their full swing circle. Their chain counts as their radius, not just their hull.)
+### Picking up a mooring
+[[K1]]   #! <div > » CLUB MEDIA SLOT VIDEO - M6N-01 mooring pickup on camera
+1. Check permission and suitability of the mooring, and approach into whichever is stronger, wind or current, at no more than 5 knots and walking pace for the final 20 m. Let the mooring come to the bow, not the bow to the mooring.
+2. Have a crew member ready at the bow with a boat hook; keep them safely aboard.
+3. Stop with the pickup line reachable and pick it up on the bow side: never from the stern, and never over the propeller.
+4. Run the rope through the bow cleat (cleat hitch, [Lesson 1.7](m1.html#m1-1-7)), loop it back to the buoy or pickup line, and let the boat swing; don't fight it.
+5. Check it holds and there is safe swing room. Your swing circle is the rope plus the boat, so give other moorings their room too.
+6. To leave, release from the bow, push the bow away into the wind or current and reverse clear. The crew member who picked up keeps clear of the rope.
+Public or club-approved visitor moorings are there to use. Private moorings are laid and maintained with Harbourmaster approval for a specific vessel; using someone else's without approval is an offence and can cost you $300.
+KNOWLEDGE CHECK » Can you use an unattended private mooring? (No; only use a designated visitor or approved mooring. Private moorings need the Harbourmaster's approval to use.)
+
+=== Lesson 6.7
+[[K1]]   #! <div > » CLUB MEDIA SLOT VIDEO - M5-07 beach approach
+We recommend anchoring rather than beaching where possible. SBC permits beach landings only in flat calm conditions on sandy beaches, using the technique taught at induction. Hull and cooling-system damage are only one inattentive minute away.
+1. Check the chart, tide, seabed and swimmers. Approach at no more than 5 knots, slowing to walking pace for the final stretch, on a clear approach with no rocks and a lookout on the bow watching depth and swimmers.
+2. Trim the engine up as you get shallow, remembering that trimmed up means less steering. Keep the propeller in the water for steerage and cooling until the last moment. Remove the bait board before tilting.
+3. As the bow touches the sand, go to neutral and switch the engine off immediately: sand drawn into the cooling system wrecks the water pump. The engine must also be off before anyone enters the water or uses the ladder.
+4. A passenger can step off the side to hold the bow. Or, better, go stern-to: turn so the stern faces the beach and use the port boarding ladder, with the propeller pointing away from the ladder. Keep the boat clear of swimmers; passengers follow the skipper's instructions.
+5. Do not leave the boat sitting on the beach. Reverse off, move clear safely and anchor using the normal procedure.
+KNOWLEDGE CHECK » Why must you not run the engine in sand? (It draws sand into the cooling system and wrecks the water pump. Switch off the moment the bow touches, every time.)
+
+=== Lesson 6.8
+Overnight trips are allowed under SBC policy with the appropriate bookings. Plan for shelter, tide, safe access and changing weather. The SF545 has no cabin, so bring a full-length cover, dry bags and warm kit.
+Be safely anchored or moored before the night cut-off: no operations within 30 minutes after sunset or 60 minutes before sunrise. At anchor, use 5:1 chain, set and confirmed by a transit, and show your anchor light all night with navigation lights off. Recheck conditions and holding; have a plan to respond if weather changes.
+At an SBC berth, secure bow, stern and two spring lines, with navigation lights off. Our operations team checks the boats overnight at each base, so leave yours as the checklist expects: covers on, electrics off and keys in the lockbox. Wherever you stay, make sure there's safe boarding access for the tide.
+KNOWLEDGE CHECK » Sunset is at 20:40 and you want to spend the night in a sheltered bay instead of returning to the berth. By when must you be anchored and set up? (By 21:10, 30 minutes after sunset: anchored with the anchor light on, and safe access arranged for the tide.)

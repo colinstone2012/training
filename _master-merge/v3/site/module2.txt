@@ -1,0 +1,107 @@
+=== INTRO
+**SBC Skipper · Module 2 of 9 · ≈ 68 minutes · Quiz: 10 questions, 80% to pass**
+A little preparation goes a long way towards an enjoyable day on the water. Before leaving the marina, make sure the conditions suit your crew and your boat, that everyone is properly equipped and that someone ashore knows your plans.
+
+=== Lesson 2.1
+[[K1]]   #! <div > » CLUB MEDIA SLOT VIDEO - M2-04 marine forecast reading — app screen
+Always check the marine forecast rather than relying on the weather forecast for land. Pay attention to:
+»» **Wind:** direction tells you where the wind is coming from. Speed is measured in knots. Expect gusts up to 50% stronger than the forecast average, and around headlands and channels the wind can roughly double: a 25 kn forecast can mean 35 kn or more in the wrong spots.
+»» **Sea and swell:** sea is the shorter waves produced by local wind; swell travels from distant weather (in the Gulf it usually comes from the north) and steepens in shallow water.
+»» **Wave height:** smooth (below 0.5 m), slight (roughly 0.5–1 m), moderate (roughly 1–2 m) and rough (roughly 2–3 m). On our small boats, anything above slight is already a working day, and moderate or rough is not a day to go out. Do not rely on height alone; wave period, direction and your crew matter.
+»» **Visibility and warnings:** visibility is only mentioned when it's poor. Fog is a no-go: for safety, our boats don't go out or move in it. The warnings are strong wind (steady 25 kn or more, gusts 33 kn), gale (33–46 kn) and storm (47 kn or more). A strong-wind advisory generally means the service is closed for safety reasons.
+Check Signals in the SBC app for the forecast issued at 5 pm the previous evening, then, if wanting more detail, check the latest MetService marine forecast. Coastguard, Windy and PredictWind can help you understand developing conditions.
+[[K2]]   #! <div > » CLUB MEDIA SLOT VIDEO - M2-08 app recording weather
+On the water, listen for Maritime Radio's marine forecasts, broadcast at 0133, 0533, 0733, 1333, 1733 and 2133. They're announced on Channel 16 and then read on the regional working channel. Coastguard NowCasting gives continuous conditions; find your local channel in the Coastguard app before leaving.
+When wind blows against the tidal flow, especially an outgoing tide, waves can become steep and uncomfortable very quickly. Check wind and tide together and revisit the forecast throughout your trip.
+KNOWLEDGE CHECK » Forecast: 12 kn SW, slight seas, tide turning against the wind at 3 pm. When would you plan to travel? (Earlier, before the conditions are expected to deteriorate.)
+### Auckland's local weather
+[[K3]]   #! <div > » CLUB MEDIA SLOT VIDEO - M2N-01 a sea breeze building on the harbour
+Summer afternoons can be very different from calm mornings. On a sunny day a sea breeze can build from the east or northeast, often reaching 15–20 kn by 3 pm, so plan open-water time for the morning. Wind can funnel around North Head and through channels, including Motuihe and Colville, and blow twice as hard there. Watch for cloud stacking over the Hunuas or Coromandel ranges, darkening skies, wind lines on the water and a falling barometer (more than 1–2 hPa in three hours means the weather is deteriorating). If conditions are worsening, change your plans or head for shelter early. Don't feel you need to complete the original itinerary.
+
+=== Lesson 2.2
+Tides affect water depth, currents and sea conditions. In Charts in the SBC app, display the tide pins and select one to see local high and low water times and heights for where you are planning to go.
+»» Spring tides occur around new and full moons and have a greater tidal range. Neap tides around the quarter moons have a smaller range.
+»» Look on the SBC app for the tides before and during your trip — the difference between the “heights” is the tidal flow — larger numbers, e.g. 0.5 m going to 2.4 m, means the water will rise 1.9 m — learn how to read these.
+»» A falling tide can drop half a metre or more while you fish and can leave a shallow boat grounded; allow enough depth for your entire stay. Our maximum anchoring depth is 10 m, with 5–6 m preferred. If the tide is going out, anchor in slightly deeper water; if it's coming in, let out a little more chain.
+»» Tidal currents flow through harbours and channels. They affect your speed over the ground and can carry the boat sideways.
+»» Wind against tide can make the water rougher, even on a day with a modest wind forecast.
+KNOWLEDGE CHECK » High water 10:34, low water 16:47. You're planning a shallow bay visit at 16:00. What should you check? (The remaining depth and tidal fall; go earlier or anchor safely farther offshore if necessary.)
+
+=== Lesson 2.3
+**Even for a short fishing trip, have a simple plan before you go:**
+1. Where are you going, including a suitable alternative? Sheltered bays are marked in the SBC Charts page.
+2. When will you leave and return?
+3. Who is on board?
+4. How far will you travel and how much fuel will you need, including a reserve?
+5. What is the weather and tide window?
+Use this information in your Coastguard Trip Report ([Lesson 2.8](#m2-2-8)).
+
+=== Lesson 2.4
+The safest decision might be to stay ashore or choose a more sheltered trip. Consider the forecast, sea state, tides, fuel, daylight, your experience, the least experienced person on board and whether you're tired.
+SBC's operating limits are displayed in the app. The club uses the following operating bands; check the app for today's applicable limit:
+»» **Forecast gusts up to 20 kn:** Auckland Inshore Limits.
+»» **Gusts 20–30 kn:** Enclosed Water Limits, with a 25 kn cap for easterly/northerly winds or wind against tide.
+»» **Gusts above 30 kn:** service closed.
+[[K1]]   #! <table > Forecast gust levels Operating limit 0–20 kn Auckland Inshore Limits — full limits open 20–30 kn Enclosed Water Limits (25 kn cap with easte
+SBC management may restrict or cancel bookings at any point for safety. The app's current limit is the one you must follow, and you may need to choose an even more sheltered route. Cancellations before your booking starts are free. If you are unsure, contact the team.
+KNOWLEDGE CHECK » The forecast gusts are 40 knots. Should you head out? (No. Check the app; that exceeds the club closure threshold.)
+
+=== Lesson 2.5
+[[K1]]   #! <div > » CLUB MEDIA SLOT VIDEO - M2-03 checklist on camera
+We prepare the boat, but it's your responsibility as skipper to check it is ready before you leave. Work through the same checklist each time:
+1. Batteries: start and house switches on, voltage above 12 V.
+2. Bilges: check for water and test the switch at the helm; check you can see it discharging overboard.
+3. Fuel: full, with a trip reserve planned (see the fuel maths in [Lesson 1.3](m1.html#m1-1-3)).
+4. Trim and steering: test the trim and steering through its full range side to side.
+5. Engine: start as trained, check tell-tale water flow and instruments.
+6. VHF: on, volume and squelch set, Channel 16 monitored.
+7. Plotter: correct position, sounder on.
+8. Safety gear: all correctly sized lifejackets fitted; EPIRB, extinguisher, torch, throw rope and grab bag present and serviceable.
+9. Wet locker: buckets, bailer, sponge and cleaning kit.
+10. Anchor: secured with the safety clip and strop.
+11. Lights: test navigation and anchor lights.
+12. Inventory: bait board, ski pole, boat hook, spare lines and secured front hatch.
+13. Stow loose gear safely and brief the crew.
+Report faults straight away, and don't operate the boat until the fault is fixed or our team confirms it's safe. Don't assume a problem has already been reported.
+**Check-in on the SBC app:**
+1. Open your booking and select Check in.
+2. Take the bow, stern and selfie photos as prompted.
+3. Enter the total people on board so we can account for everyone in an emergency.
+4. Open the lockbox as the app shows you: enter your code, press the key button and turn the knob, then collect the keys. If you have bluetooth on, a bluetooth open option will show.
+KNOWLEDGE CHECK » The pump does not discharge despite water in the bilge. What do you do? (Report it and do not depart until resolved.)
+
+=== Lesson 2.6
+[[K1]]   #! <div > » CLUB MEDIA SLOT VIDEO - M2-01 lifejacket donning + child fit
+Everyone on an SBC boat wears a correctly fitted and secured lifejacket whenever underway, and at all times of heightened risk, including rough seas, poor visibility, adverse weather or an emergency. The only time to take it off is to swim from a stopped boat. On recreational craft measuring 6 m or less this is also a national requirement as of 9 October 2026, and on SBC boats it is a condition of membership, written into your terms and the handbook. Please use them even on short, familiar trips.
+Our boats carry six manual inflatable adult lifejackets rated 175 N and one foam child jacket for 22–40 kg, stowed under the port passenger seat. This is equipment inventory, not passenger capacity. Bring extra appropriately sized jackets for children or anyone who cannot wear those supplied; your own jackets are welcome as long as each one fits correctly. Capacity remains six people including you, and 440 kg including gear.
+**Fitting and checking:**
+1. Choose the correct size, fasten all buckles and adjust straps so the jacket is snug and won't ride up. Test it: when someone pulls up on the shoulders, it should not lift past the wearer's ears.
+2. Check the inflatable's cylinder is seated and screwed home, the indicator (if fitted) is green, and the straps, material and whistle are in good condition. Show everyone the manual inflation handle but don't activate it for practice: pulling it uses the CO2 cylinder and takes that jacket out of service until it is rearmed.
+3. Children need a suitable jacket for their weight, not just their age. Use foam jackets for small children and fasten every strap. SBC recommend NOT using inflatable jackets for Children.
+Never leave a child without a correctly fitted lifejacket. A lifejacket helps a person keep afloat and makes them much easier to find if they fall in.
+KNOWLEDGE CHECK » A passenger's inflatable is loose. What should you do? (Adjust it securely before leaving.)
+KNOWLEDGE CHECK » You have four adults and two children who fit the onboard child's jacket. What extra equipment is needed? (A second correctly sized child lifejacket, subject also to capacity and weight.)
+KNOWLEDGE CHECK » A child weighing 28 kg joins your trip and the onboard child jacket is already in use. What must you bring? (An additional correctly sized child lifejacket.)
+
+=== Lesson 2.7
+[[K1]]   #! <div > » CLUB MEDIA SLOT VIDEO - M2-02 the skipper's briefing
+Take a couple of minutes before departing to talk everyone through the boat. This is particularly important for passengers who haven't been boating before.
+1. Show them where to sit and where to hold on.
+2. Show the safety equipment and demonstrate lifejacket fitting.
+3. Show them the VHF, explain that it's always powered and on Channel 16, and that anyone may use it in an emergency.
+4. Explain that everyone stays seated underway, with hands and feet inside the boat. No bow riding or stepping aboard/off without your instruction.
+5. Explain hazards: the windlass (anchor winch), cleats, lines, hatches and the propeller. Keep fingers, hair and loose clothing away from moving parts.
+6. Ask privately about medical conditions, allergies or seasickness; make sure people have sun protection and warm clothes.
+7. Explain what to do if someone falls overboard: shout, point continuously and follow your instructions.
+Only the authorised skipper operates the controls except as permitted by club policy. Make sure at least one other person knows how to call for help if you cannot.
+KNOWLEDGE CHECK » A passenger starts climbing forward while on the plane. What should you do? (Slow safely and ask them to sit down; reinforce the briefing.)
+KNOWLEDGE CHECK » What should you show your crew before you leave? (Safe seating, equipment, lifejacket fitting, hazards and emergency procedures.)
+
+=== Lesson 2.8
+[[K1]]   #! <div > » CLUB MEDIA SLOT VIDEO - M2-05 trip report filed in app
+File your Trip Report with Coastguard before departure through the Coastguard app, or by VHF if you hold the required operator certificate. Include your vessel details, people aboard, destination, estimated return and listening channel.
+Close the report within 30 minutes of returning; if you don't, the overdue procedure starts. If your plans or ETA change, update Coastguard. If you're late back for your SBC booking, our team will see it on the plotter and call you first. If we can't reach you, Coastguard is asked to raise you and, if that fails, to begin a search from your last known position. That system only works because you filed the report.
+Always have at least two independent, working ways of calling for help that are suitable for marine conditions; regional bylaws require it. The VHF and a charged, waterproofed phone (*500 for Coastguard assistance, 111 for emergencies) are the usual combination. The plotter's link to SBC is your third layer: if you go quiet, our team already knows where to look. The EPIRB provides a distress alert in an emergency. The plotter link helps SBC locate the boat but isn’t a substitute for a working communications device.
+KNOWLEDGE CHECK » You're back at 15:20. By when must you close your Trip Report? (15:50 at the latest, while keeping within your booking.)
+KNOWLEDGE CHECK » Your VHF fails. What can you use? (Waterproofed phone, *500 for assistance or 111 for emergencies; the plotter link keeps SBC tracking you, so update us. EPIRB if in grave danger.)
+KNOWLEDGE CHECK » Your phone is dead but the VHF works. Do you still have two independent means of communication? (Yes. The VHF and the plotter link to SBC count as two, but a waterproofed phone in the grab bag is the usual third layer. Check what you actually have before casting off.)

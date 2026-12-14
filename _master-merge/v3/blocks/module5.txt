@@ -1,0 +1,141 @@
+=== INTRO
+**SBC Skipper · Module 5 of 9 · ≈ 71 minutes · Quiz: 12 questions from a 50-question bank, 80% to pass**
+Just like on the road, there are rules that help everyone share the water safely. As skipper, you are responsible for recognising other vessels, knowing when to keep clear and choosing a safe speed. This module will help you make those decisions confidently.
+
+=== Lesson 5.1
+Keep a proper lookout at all times, by sight, hearing and any other available means. Watch for boats, swimmers, kayaks, dive flags, floating objects and changes in conditions. Ask your crew to help, but remember that responsibility (falls on the skipper) remains with you.
+At speed, watch ahead and ask a crew member to watch the sides. Never assume the other skipper has seen you; most probably haven't.
+Choose a speed that lets you take effective action and stop safely in the available distance. Slow down in glare, poor visibility, chop, busy areas or when approaching unfamiliar water. (drive to the conditions)
+Your boat's wake can damage nearby vessels or affect people on the water. Reduce speed well before you reach them.
+KNOWLEDGE CHECK » You need to study the chart while travelling at speed. What do you do? (Slow or stop safely before using the screen. Screens and speed don't mix, just like your phone in the car.)
+
+=== Lesson 5.2
+Five knots is approximately a brisk walking pace. Under New Zealand navigation safety rules, do not exceed 5 knots:
+»» Within 50 m of another vessel or anyone in the water.
+»» Within 200 m of the shore or a structure such as a wharf, ramp, mooring or marine farm.
+»» Within 200 m of a vessel showing a diver's flag.
+»» When someone aboard has part of their body extending outside the vessel.
+»» In other designated 5-knot zones, as shown by local signs and charts.
+These limits apply when towing as well. A marina is all wharves and moorings, so think walking pace for the whole marina, reduce your wake and go slower than 5 knots if necessary. Getting this wrong can cost you a $200 fine, and the harbour patrol does check.
+KNOWLEDGE CHECK » An anchored vessel is displaying a diver's flag. What speed rule applies within 200 m? (5 knots; keep a good distance and watch for divers.)
+[[K1]]   #! <div > 
+[[K2]]   #! <hr > 
+In the marked Waitematā 12-knot zone between Westhaven and Bayswater, the local 12-knot limit applies where permitted. The 5-knot rules above still apply inside it: within 200 m of the shore and within 50 m of any other boat or person. Check signs and current Harbourmaster guidance.
+[[K3]]   #! <div > » The special one: the Waitematā 12-knot zone. Between Westhaven and Bayswater Marina you can go up to 12 knots where the marked zone permit
+
+=== Lesson 5.3
+[[K1]]   #! <div > READING LIGHTS AT DUSK — your lights, seen from above YOU — dusk run home WHITE — masthead light, dead ahead, shines 225° across the front R
+Navigation lights tell you about another vessel's direction and activity when visibility is limited. Switch on your own navigation lights at sunset and in restricted visibility; learn the layout fitted on our boats at induction.
+»» Red sidelight is port, green is starboard. Seeing both can indicate a vessel approaching head-on. For two power-driven vessels head-on, both turn to starboard.
+»» A red sidelight on a crossing boat to your starboard generally means you must give way as a power-driven boat.
+»» A white light seen from behind may be a stern light or the all-round white light of a small powerboat. Keep clear if overtaking.
+»» An all-round white light without sidelights on a stationary boat may indicate it is anchored. Slow down and allow room.
+»» A small power-driven vessel may display an all-round white light with red and green sidelights. Larger vessels may show separate masthead and stern lights.
+Never assume a single white light means a boat is anchored; assess movement and other lights. Observe the club's approved daylight operating times.
+KNOWLEDGE CHECK » A powerboat crosses from your right and you see its red sidelight. Who gives way? (You. Its port side faces you, which puts it on your starboard side: slow down and pass behind.)
+KNOWLEDGE CHECK » A white light ahead appears stationary with no sidelights. What should you do? (Slow and keep clear; it may be anchored, but don't assume.)
+
+=== Lesson 5.4
+When two power-driven vessels are at risk of collision, the give-way vessel takes early, clear action to keep well clear; the stand-on vessel maintains course and speed unless action is needed to avoid collision.
+[[K1]]   #! <div > 
+Crossing from your right: you give way. Avoid crossing ahead; slow down or alter course clearly to pass safely behind.
+[[K2]]   #! <div > 
+Crossing from your left: the other vessel normally gives way. Be predictable, watch closely and act if they do not.
+[[K3]]   #! <div > 
+Head-on: both power-driven vessels alter course to starboard and pass port-to-port.
+[[K4]]   #! <div > 
+Overtaking: the overtaking vessel keeps clear until safely past, regardless of vessel type.
+[[K5]]   #! <div > 
+A steady bearing with decreasing distance indicates possible collision risk. Make an early and obvious alteration when required. Never insist on priority at the expense of safety.
+[[K6]]   #! <table > Situation Who gives way Another power boat on your right You You're on another boat's right They do Head-on with a power boat Both turn righ
+Other vessels and day shapes: black shapes tell you about special situations. Learn these common examples:
+»» **Cone pointing down:** sailing vessel also using its engine; treat as power-driven.
+»» **Two cones points together:** vessel engaged in fishing. Its nets can trail well behind, so give it plenty of room and never cross close astern.
+»» **Two balls:** vessel not under command.
+»» **Ball, diamond, ball:** vessel restricted in ability to manoeuvre.
+»» **One ball:** anchored.
+»» **Three balls:** aground.
+»» **Cylinder:** vessel constrained by its draught.
+[[K7]]   #! <div > DAY SHAPES — black shapes, hung high, tell you what a boat is doing Spot the shape, know the boat's limits before you get close. Same worldw
+[[K8]]   #! <div > engine on MOTOR-SAILING WHO A yacht with its engine on SHAPE One cone, point DOWN It's a powerboat now: normal give-way rules apply. net out
+Keep well clear of restricted vessels and vessels engaged in fishing. If you don't understand a signal, slow down and give plenty of room.
+KNOWLEDGE CHECK » Another powerboat is crossing from your right. Who gives way? (You; make an early, clear manoeuvre.)
+KNOWLEDGE CHECK » You're catching up with a slow fishing boat. Who keeps clear? (You, the overtaking vessel.)
+KNOWLEDGE CHECK » A yacht has sails up and displays a black cone pointing down. What does that mean? (It is also using its engine; treat it as a power-driven vessel.)
+
+=== Lesson 5.5
+Power-driven vessels generally give way to sailing vessels under sail alone, paddle and rowing craft. Give kayaks, waka, rowers and paddleboarders generous clearance and minimise wash. An overtaking vessel always keeps clear, even when under sail. Special vessel status and narrow-channel rules can change the normal order.
+For two sailing vessels: when the wind is on different sides, the one with the wind on port gives way. If the wind is on the same side, the windward boat gives way to the leeward boat.
+In rivers and narrow channels keep towards the starboard (right-hand) side when safe. Boats going upstream let boats coming downstream through, as they have less control coming down with the flow. Observe any local rules.
+KNOWLEDGE CHECK » A yacht is crossing under sail alone in open water. What should you do in an SBC powerboat? (Keep clear, unless a special rule applies.)
+
+=== Lesson 5.6
+Commercial ships are large, slow to turn and can take a long distance to stop. The crew may not be able to see your small boat close to the ship. Never assume a ship will move for you.
+Keep out of marked shipping channels where practical. Small vessels must not impede larger vessels that can only navigate safely within the channel: boats under 15 m, yachts and kayaks always move first. If you are in a channel, keep to the right-hand side. If crossing is safe, cross promptly at right angles.
+Stay at least 500 m ahead of a big ship on the move and 200 m clear of the sides and stern of tankers. Around the largest ships in Auckland there is an exclusion zone: 100 m to the sides, 100 m behind and 500 m ahead, and the fines are heavy. Check the current Harbourmaster requirements before departure and give ships generous clearance beyond the minimum.
+Never anchor in a channel, or anywhere you'd block other boats or a wharf. Never tie to, hit or move a navigation mark.
+KNOWLEDGE CHECK » A container ship is approaching in the channel. Who needs to keep clear? (You. Stay at least 500 m ahead, get out of the channel and don't impede the ship.)
+
+=== Lesson 5.7
+A nautical chart shows what is below the surface as well as what you can see.
+»» Soundings show depths relative to chart datum (roughly the lowest astronomical tide), not today's water level. Add today's tide height from your app to estimate water depth; allow for your boat's draught, waves, errors and safety clearance. Read the soundings along your route, not just at your destination.
+»» Depth contours join points of equal depth. Closely spaced contours show a steep drop-off; widely spaced contours can mean flats that dry out.
+»» Drying heights show ground that can be exposed at low tide.
+»» Marked hazards include rocks, reefs, wrecks and underwater obstructions.
+»» Cable zones (no anchoring or fishing), marine reserves (5 knots), marine farms and mooring and restricted areas may have special rules. Check the actual restrictions before entering, anchoring or fishing.
+»» Navigation marks indicate channels, hazards and safe water. Remember "red-right-returning" is the American system, not ours (see [Lesson 5.8](#m5-5-8)).
+Plot a route using safe waypoints rather than a single straight line to your destination. Keep the depth alarm and other relevant alarms on and use the paper Chart 532 in the grab bag as a backup, checking that it is current.
+### The chart symbols, card by card
+[[K1]]   #! <div > 
+The "what to do" lines on the cards are the real rules: no anchoring over cables, no fishing in reserves and prohibited areas, don't cross drying banks at low tide and keep clear of dangers. Rules change, so check today's rules in the app before you go.
+KNOWLEDGE CHECK » On entering a harbour from seaward, which side do you leave red lateral marks? (Port.)
+KNOWLEDGE CHECK » A cable protection zone crosses your route. Can you stop and anchor to fish there? (No. There's no anchoring or fishing in a cable zone; go around and choose a safe permitted location.)
+
+=== Lesson 5.8
+In New Zealand we use IALA Region A. Learn to recognise the colour, shape and light of each type of mark.
+[[K1]]   #! <div > Port mark COLOUR red TOP MARK can (flat top) LIGHT red flashes MEANS the left edge of the channel coming in from sea. Keep it on your LEFT c
+1. Lateral marks mark channel edges. Coming in from sea, red cylindrical or can-shaped marks stay on your port (left); green conical marks stay on starboard (right). Heading out, reverse the sides. If lit, they show red and green respectively.
+[[K2]]   #! <div > COMING IN FROM THE SEA — RED on your LEFT, GREEN on your RIGHT HARBOUR / MARINA OPEN SEA heading IN RED cans — PORT side keep them on your L
+[[K3]]   #! <table > Edge Coming in from sea Light Port side red can (flat top) red flashes Starboard side green cone (pointed top) green flashes
+1. Cardinal marks are black and yellow. Pass on the named compass side, away from the danger:
+»» **North:** two cones pointing up, black above yellow; continuous quick white flashes.
+»» **East:** cones pointing apart, black-yellow-black; groups of three quick white flashes.
+»» **South:** both cones down, yellow above black; six quick white flashes followed by a long flash.
+»» **West:** cones pointing together, yellow-black-yellow; groups of nine quick white flashes.
+[[K4]]   #! <table > Buoy Cones Light (white) North both up constant quick flashes East one up, one down 3 quick flashes South both down 6 quick + 1 long flash W
+Think of the clock face: east is three, south is six (plus a long flash), west is nine.
+[[K5]]   #! <div > 
+[[K6]]   #! <div > » THE CLOCK-FACE TRICK Count the quick white flashes and picture a clock: 3 flashes = East (3 o'clock), 6 + one long flash = South (6 o'cloc
+1. Other marks: an isolated danger mark is black with red horizontal bands and two black balls, with two white flashes when lit. It sits on a small danger with safe water all round, so give it a wide berth. Safe-water marks have vertical red and white stripes, often a red ball, and a white light when lit; you can pass either side. Special marks are yellow with an X topmark where fitted and mark areas such as cables, pipelines, swimming or racing zones; consult the chart for their meaning.
+[[K7]]   #! <div > 
+KNOWLEDGE CHECK » Coming into harbour from seaward, which side should a green lateral mark be on? (Starboard.)
+KNOWLEDGE CHECK » Two cones point upwards. Which side is the safe water? (North of the North cardinal mark.)
+
+=== Lesson 5.9
+A transit is when two fixed marks line up, for example two navigation beacons. A charted leading transit can help keep you on a safe route; if the marks separate you are off the line. Transits also help you check whether an anchor is dragging.
+A blue-and-yellow emergency wreck mark with alternating blue/yellow flashes indicates a newly discovered wreck that may not be charted yet; give it a wide berth. Orange-and-black marks identify access lanes for water skiing in NZ; go straight through on the right-hand side of the lane. Black-and-white marks may identify reserved areas. Read local signs and the chart. Never tie to a navigation mark.
+[[K1]]   #! <div > 
+Our marina videos will show the navigation marks you're likely to meet when departing and returning, with the corresponding chart position.
+[[K2]]   #! <div > » CLUB MEDIA SLOT VIDEO - M3-09 Westhaven: heading out and coming home
+[[K3]]   #! <div > » CLUB MEDIA SLOT VIDEO - M3-10 Half Moon Bay: heading out and coming home
+[[K4]]   #! <div > » CLUB MEDIA SLOT VIDEO - M3-11 Gulf Harbour: heading out and coming home
+
+=== Lesson 5.10
+**Recognise these six international signals:**
+»» **A (Alpha):** diver down; keep well clear and at slow speed.
+»» **B (Bravo):** dangerous goods being taken on, discharged or carried, such as fuel or explosives; stay at least 200 m away and observe local restrictions.
+»» **O (Oscar):** person overboard.
+»» **V (Victor):** assistance required.
+»» **W (Whiskey):** medical assistance required.
+»» **N over C (November over Charlie):** distress; assistance required.
+[[K1]]   #! <div > 
+KNOWLEDGE CHECK » What does a red Bravo flag on a ship mean? (Dangerous goods, such as fuel or explosives. Stay at least 200 m away and follow the relevant restrictions.)
+
+=== Lesson 5.11
+When power-driven vessels are in sight of one another, the standard manoeuvring signals are:
+»» **One short blast:** I am altering course to starboard.
+»» **Two short blasts:** I am altering course to port.
+»» **Three short blasts:** I am operating astern propulsion.
+»» **At least five short, rapid blasts:** doubt about another vessel's intentions or danger.
+In restricted visibility, a power-driven vessel making way through the water sounds one prolonged blast at intervals of no more than two minutes. A power-driven vessel underway but stopped and not making way sounds two prolonged blasts separated by about two seconds. Other vessels, including those anchored, have different applicable signals; know the equipment and rules for your vessel.
+[[K1]]   #! <div > SOUND SIGNALS — the horn language, in one picture IN SIGHT OF EACH OTHER (Rule 34) 1 SHORT — I'm altering to STARBOARD (right) 2 SHORT — I'm

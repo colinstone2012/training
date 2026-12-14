@@ -1,0 +1,32 @@
+=== INTRO
+**SBC Skipper · Module 0 of 9 · ≈ 15 minutes · Acknowledgement (no quiz)**
+[[K1]]   #! <div > » CLUB MEDIA SLOT VIDEO - M0-01 welcome from the club
+Welcome to SBC! Whether you've spent years on the water or are completely new to boating, this course is designed to help you become a safe, confident and considerate skipper. We'll introduce you to our boats, help you prepare for your first trip and explain the important rules of boating in New Zealand. You'll put these skills into practice during your induction.
+**How a booking works:** reserve in the SBC app (weeks ahead or last-minute) → arrive → check in with the hull-condition photos → get your lockbox code → keys → go. Return by the end of your slot, refuelled, hosed down and clean. Full walk-through in your practical induction and in Appendix A of the course library.
+**How this course works:** nine modules, a quiz at the end of each (80% to pass, unlimited re-sits), then a practical session on the water with an SBC instructor. **This course is a practical club induction, not a qualification** — it doesn't replace a boat licence or Coastguard certification; it teaches you *our* boats and *our* water.
+
+=== Lesson 0.1
+As an SBC member, you can enjoy getting out on the Hauraki Gulf, with more than 20 islands and 4,000 km² of marine park, without the responsibilities of owning a boat. Our team looks after the maintenance and prepares the fleet, so when you arrive the keys are in the lockbox and the boat has a full tank. You can concentrate on enjoying your time on the water.
+»» We have 24 Haines Hunter SF545 boats, all fitted out to the same specification. Once you're familiar with one, you'll feel at home on the others.
+»» Choose from Westhaven (Z Pier), Half Moon Bay or Gulf Harbour (Fairway Bay), depending on where you'd like to explore.
+»» Book through the SBC app, complete your check-in and pre-departure checks, and collect your keys.
+Our team is here to help with training, bookings and any questions you have along the way. As skipper, you are responsible for checking your boat, your crew and the weather conditions before you leave.
+KNOWLEDGE CHECK » What is the first step when you want to head out on Saturday morning? (Book your boat through the SBC app, then arrive and complete your check-in and checks.)
+KNOWLEDGE CHECK » Who checks the boat before departure? (The SBC team prepares the boat; you are responsible for your own pre-departure checks.)
+
+=== Lesson 0.2
+You don't need to learn every boating term at once. These are the ones you'll hear most often. You can refer to the [glossary](glossary.html) as you work through the course.
+»» **Port and starboard:** left and right when facing the front of the boat. Port has a red navigation light; starboard has green. (Red is on the left, port side, as you face forward.)
+»» **Bow and stern:** the front and back of the boat.
+»» **Transom:** the back of the hull where the outboard is mounted.
+»» **Cleat:** the fitting used to secure a rope or mooring line.
+»» **Fender:** a soft bumper that protects the hull alongside a dock.
+»» **Kill cord:** the safety lanyard clipped to the kill switch and the boat key. If it pulls free, the engine stops. Keep it connected whenever the engine is running.
+»» **Plotter:** the electronic chart and GPS display at the helm.
+»» **VHF / Channel 16:** the marine radio and its distress, safety and calling channel.
+»» **Give way:** take early action to keep clear of another vessel, usually by slowing down and passing behind it.
+»» **Stand on:** maintain a predictable course and speed, but take action if needed to avoid a collision.
+»» **Knots (kn):** speed on the water. 10 knots is about 18.5 km/h.
+»» **No-wake zone:** travel slowly enough not to create a damaging wash.
+KNOWLEDGE CHECK » Which side is starboard, and what is a cleat used for? (The right, facing forward; securing a line.)
+KNOWLEDGE CHECK » Roughly how fast is 15 knots in kilometres per hour? (28 km/h.)

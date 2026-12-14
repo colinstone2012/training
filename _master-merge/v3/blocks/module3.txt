@@ -1,0 +1,71 @@
+=== INTRO
+**SBC Skipper · Module 3 of 9 · ≈ 52 minutes · Quiz: 12 questions served from a 36-question bank, 80% to pass**
+When you know how to use the safety equipment, you're much better prepared to deal calmly with the unexpected. We'll show you how to contact Coastguard, give your position and use the onboard kit.
+
+=== Lesson 3.1
+[[K1]]   #! <div > » CLUB MEDIA SLOT VIDEO - M6-01 VHF controls + squelch
+[[K2]]   #! <div > » CLUB MEDIA SLOT VIDEO - M6-02 scripted Mayday
+Unlike a phone call, a VHF marine radio can alert nearby boats as well as shore stations. It doesn't depend on mobile coverage. On SBC boats it is wired directly to the batteries; turn up the volume and adjust the squelch until the background hiss disappears.
+Monitor Channel 16, the international distress, safety and calling channel, throughout the trip. The boat's callsign, a MAYDAY sticker and the SBC emergency numbers are beside the radio. Use the appropriate working channel for authorised routine calls, not Channel 16 for a radio check.
+MAYDAY — use when a vessel or person is in grave and imminent danger and needs immediate help.
+1. Set the radio to Channel 16 and full power.
+2. Say MAYDAY three times.
+3. Say THIS IS followed by the vessel's name three times and its callsign once.
+4. Say MAYDAY, followed by the vessel name and callsign.
+5. Give your position, what has happened, the help required, number of people on board and other useful information.
+6. Say OVER, release the transmit button and listen. Repeat if nobody replies; activate the EPIRB if needed. Follow rescuers' instructions.
+PAN-PAN — an urgent situation without immediate danger to life. Say PAN-PAN three times, ALL STATIONS three times, then identify your boat, give position, explain the problem, assistance required and people on board. Say OVER and listen.
+SÉCURITÉ — a navigational or safety announcement, for example a serious floating hazard.
+DSC (Digital Selective Calling): whether your boat's set has DSC active is confirmed at induction. If it does, the covered red distress button sends a digital alert on Channel 70, including the MMSI and position if GPS is connected. Press and hold it for 5 seconds to send a general distress alert, or press and release, choose the nature of distress from the list (fire, flooding, grounding, person overboard and more), then hold for 5 seconds so rescuers know what help you need. Follow either with a voice Mayday on Channel 16. If you press it by accident, cancel the alert using the procedure on the sticker beside the radio; don't just switch the set off.
+[CALLOUT |» CHECK] The phonetic alphabet helps you communicate clearly: Alfa, Bravo, Charlie, Delta, Echo, Foxtrot, Golf, Hotel, India, Juliett, Kilo, Lima, Mike, November, Oscar, Papa, Quebec, Romeo, Sierra, Tango, Uniform, Victor, Whiskey, X-ray, Yankee, Zulu.
+KNOWLEDGE CHECK » How do you say ZME over the radio? (Zulu Mike Echo.)
+KNOWLEDGE CHECK » Your engine fails two nautical miles from the moorings and there is no immediate danger. Which urgency category is appropriate if urgent help is needed? (Pan-Pan; for routine assistance use Coastguard's assistance service.)
+
+=== Lesson 3.2
+[[K1]]   #! <div > » CLUB MEDIA SLOT VIDEO - M3N-01 reading the plotter position aloud
+A clear position helps rescuers get to you quickly. Practise two ways of describing it:
+»» Read latitude and longitude from the plotter. Include south/east and read all the digits, using the displayed format. For example, 36° 24.215′ S, 174° 46.800′ E is thirty-six degrees, twenty-four point two one five minutes south; one hundred and seventy-four degrees, forty-six point eight zero zero minutes east.
+»» If you can't use the plotter, give distance and direction from a landmark, e.g. two nautical miles east of Tiritiri Matangi lighthouse.
+Practice saying the boat's position aloud at the dock, without transmitting.
+
+=== Lesson 3.3
+Anyone may use the marine radio in a genuine emergency. Don't hesitate to call for help because you haven't completed radio training.
+Routine VHF use, including radio checks and trip reports, requires the applicable Maritime Radio Operator Certificate. If you don't have one, use the Coastguard app to file your report. The boat's callsign and MMSI, where applicable, are on the radio sticker. We recommend members complete the marine VHF course.
+
+=== Lesson 3.4
+[[K1]]   #! <div > » CLUB MEDIA SLOT VIDEO - M6-03 EPIRB locate/show
+An EPIRB (Emergency Position Indicating Radio Beacon) is a 406 MHz distress beacon registered to the club, so any response is built around the fleet's details. It is mounted on the port wall in front of the passenger seat.
+Activate it in grave and imminent danger, especially if you cannot establish communications or must abandon the boat. It alerts the Rescue Coordination Centre New Zealand via satellite and provides identifying information and, on GPS-equipped units, a position. It keeps transmitting for days.
+A VHF call lets you speak directly to rescuers. An EPIRB continues sending an alert without needing you to speak. Follow the instructions on the unit: keep the antenna upright and exposed, and secure the beacon as directed so it cannot drift away.
+Tell rescuers if you activate it, and keep it transmitting until directed otherwise. If you have to abandon the boat, the EPIRB comes after the Mayday call: lifejackets on, Mayday with your position, call SBC, take the grab bag, torch and EPIRB, activate the EPIRB, turn the fuel off, isolate the electrics, then leave the boat in order and huddle together in the water. [Lesson 8.12](m8.html#m8-8-12) covers abandoning ship in full.
+KNOWLEDGE CHECK » The boat is sinking, VHF has failed and everyone has lifejackets on. Should you activate the EPIRB? (Yes, immediately.)
+KNOWLEDGE CHECK » You have lost steering but are safely anchored awaiting routine assistance. Is an EPIRB needed? (No; contact Coastguard through the appropriate channel.)
+
+=== Lesson 3.5
+[[K1]]   #! <div > » CLUB MEDIA SLOT VIDEO - M6-05 flare demonstration
+[[K2]]   #! <div > » CLUB MEDIA SLOT STILLS - M6-04 equipment layout
+**The grab bag is under the passenger seating. Familiarise yourself with its contents:**
+»» First aid kit, manual, notebook and pen.
+»» Two orange smoke floats and two red handheld flares.
+»» Emergency knife, binoculars, Chart 532 and charting equipment.
+»» Manual anchor winch handle (the emergency manual release), toolkit, horn and spanner.
+»» Skipper's checklist, VHF Users Handbook and Collision Regulations handbook.
+Use distress signals only when appropriate. Never fire flares at people, boats or fuel, or as a joke: false distress signals are a crime. Read the instructions on each device before you need it. Red handheld flares are particularly effective in darkness; orange smoke is effective during daylight.
+Keep burning flares away from people, fuel and canopies. Hold as directed by the manufacturer, away from the body and over the downwind side where hot material can fall safely. Deploy smoke floats in the water downwind as directed.
+Check expiry dates and report anything used or expired in the app so it's replaced before the next trip. Other distress signals include repeated slow raising/lowering of outstretched arms, continuous sounding of a horn, an orange cloth, a burning flame and an activated EPIRB. If you see a distress signal, raise the alarm and assist if safe.
+KNOWLEDGE CHECK » Which visual signal is particularly helpful to rescuers in daylight? (Orange smoke.)
+KNOWLEDGE CHECK » Where do you deploy a smoke float? (Downwind, following the manufacturer's instructions.)
+
+=== Lesson 3.6
+The dry powder extinguisher is on the starboard wall in front of the helm. Dry powder suits fuel and electrical fires, the two types of fire this boat is most likely to have. Check the gauge and seal and make sure it's accessible. See [Lesson 8.9](m8.html#m8-8-9) for fire response.
+The first aid kit is in the grab bag with a manual. Treat within your training and follow advice from emergency services. For serious illness or injury use Channel 16 or 111 and provide your position. Report supplies used so we can restock them.
+KNOWLEDGE CHECK » The extinguisher gauge shows red or the seal is broken. Can you go? (No; report it first.)
+
+=== Lesson 3.7
+Coastguard membership is included with your SBC membership. They're there to help you on the water.
+»» **Emergency:** VHF Channel 16, or call 111 and ask for Police for maritime search and rescue.
+»» **Non-urgent assistance, such as breakdown or tow:** *500 from a mobile, or 0800 BOATIE (0800 262 843), select 1.
+»» **Medical help:** use Channel 16 or 111 as appropriate; emergency services can coordinate advice and a meeting point.
+»» **Trip Reports:** file and close them as described in [Lesson 2.8](m2.html#m2-2-8).
+Let SBC know through in-app messaging when it's safe to do so; the plotter also keeps our operations team aware of your position. Call emergency services first when life is at risk.
+KNOWLEDGE CHECK » Engine won't start, you're safely anchored 3 nm from the marina, no immediate danger. Who can help? (Coastguard on *500 or 0800 BOATIE. Let SBC know.)

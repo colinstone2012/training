@@ -1,0 +1,92 @@
+=== INTRO
+**SBC Skipper · Module 1 of 9 · ≈ 45 minutes · Quiz: 10 questions, 80% to pass**
+Before you learn to drive, let's get to know the boat. During your induction, we'll show you where everything is and how the controls work. Knowing your way around an SBC boat makes every trip easier.
+
+=== Lesson 1.1
+[[K1]]   #! <div > » CLUB MEDIA SLOT VIDEO - M1-01 slow walkaround
+[[K2]]   #! <div > » CLUB MEDIA SLOT VIDEO - M1-02 cockpit 360°
+The Haines Hunter SF545 is a 5.95-metre New Zealand-built sportfisher with a 21° deep-V fibreglass hull, designed to cut through chop for a more comfortable ride rather than slamming over it. It has a walk-around cabin, a folding Bimini canopy for shade and a self-draining cockpit. Deck water drains through outlets called scuppers, the drain holes along the deck edge, so keep them clear: a bucket or bait board sitting over a scupper stops the cockpit draining. The bilge pump removes water that collects inside the hull; it's at the back of the boat, and we'll show you where at induction.
+**Boat specifications:**
+»» **Length overall:** 5.95 m; beam (width): 2.24 m.
+»» **Hull:** fibreglass (GRP), 21° deep-V.
+»» **Surveyed capacity:** maximum six people including the skipper, and 440 kg total for people and gear.
+Both limits apply, and they are legal stability limits, not suggestions. Food, ice, tackle and equipment all count towards the weight limit. Distribute the load evenly and avoid crowding everyone at the stern.
+All 24 boats are virtually identical inside, but every boat has its own name on the side (Taika, Ari, Kai, Tane…) and its own Maritime NZ number. Quote either if you need to contact us about a particular boat.
+KNOWLEDGE CHECK » Locate the bow, scuppers, Bimini, bait board and transom on the annotated photo.
+KNOWLEDGE CHECK » Can you take seven people for a short trip? (No. Six including the skipper is the surveyed maximum; the weight limit also applies.)
+
+=== Lesson 1.2
+[[K1]]   #! <div > » CLUB MEDIA SLOT VIDEO - M1-03 engine start + kill cord
+[[K2]]   #! <div > » CLUB MEDIA SLOT VIDEO - M1-04 trim & tilt demo
+Our boats have a Yamaha 115 hp petrol outboard. Take a moment to become familiar with the ignition, throttle, steering and trim switches.
+**Starting the engine:**
+1. Attach the kill cord to the kill switch, the small button below the key hole. If it isn't connected properly, the engine alarm will sound and it will fail to start. This is a common mistake early in the morning.
+2. Always lower the engine into the water first; it never runs half-up. Make sure the throttle is in neutral.
+3. Turn the key to ON. Check fuel, battery voltage and trim on the engine display.
+4. Start the engine. Look for the tell-tale, the small stream of cooling water from the outboard. If it is missing, stop the engine and contact SBC.
+Trim controls the angle of the engine. Trim right down when leaving the berth and getting onto the plane (when the hull rises and skims over the water); this gives you maximum steering and an easy take-off. Once on the plane, trim up gradually for a drier, faster and more comfortable ride, adjusting for conditions. You'll practise this at induction. There are two trim switches: one on the throttle and a backup on the engine itself.
+Tilt the engine fully up for berthing, beaching and shallow water. Remove the bait board first so the engine can't hit it; otherwise both the bait board and the cowling (engine cover) get damaged. Never run the engine out of the water.
+Check the steering fully from left to right at every pre-departure check. Report stiffness or sticking and don't leave until the issue is resolved.
+KNOWLEDGE CHECK » Put the start-up steps in order. (Kill cord, engine down, neutral, key ON, check display, start, check tell-tale.)
+KNOWLEDGE CHECK » What must come off before the engine is tilted fully up? (The bait board.)
+
+=== Lesson 1.3
+[[K1]]   #! <div > » CLUB MEDIA SLOT VIDEO - M1-05 fuel gauge + fuel dock fill
+The boat carries a 130-litre petrol tank (91/95 grade as specified by SBC). Each of the ten gauge blocks represents roughly 13 litres. The plotter and the Yamaha gauge show the fuel level when the batteries and key are ON. Fuel readings can vary with boat angle, movement and loading, so don't rely on the gauge alone.
+At the fuel dock, turn all electrics off at the battery, including the plotter, and keep the ignition and electrics OFF until refuelling is complete. The non-negotiables are: engine and electrics off, no smoking or naked flames, the fire extinguisher ready, everyone off the boat, hatches closed so fumes can't get in, and watch for spills. Check the estimated fuel used in the app before you fill. [Lesson 9.2](m9.html#m9-9-2) has the full fuel dock procedure.
+Plan your fuel before leaving. Real fleet data from over 500 trips gives averages of approximately 1.06 litres per nautical mile (nm) and 21.6 knots in open water, plus about 14 minutes each way for the slower marina and harbour speed limits. So, one way: time ≈ 14 min + (distance ÷ 21.6 kn), and fuel ≈ 1.06 L × distance. These are planning estimates, not guarantees.
+**Example journeys, one way from the club's reference table:**
+»» **Kawau, 29.5 nm:** about 31 L; allow around 1 hr 35 min.
+»» **Rakino, 14.5 nm:** about 15 L; allow around 55 min.
+»» **Motuihe, 10.5 nm:** about 11 L; allow around 45 min.
+Allow more for adverse wind, waves, current, extra cruising and detours. Use the thirds rule: up to one third out, one third back, one third spare. Start with a full tank: check it's full at your pre-departure check, not after you've left, and refuel before you return. The app shows an estimate of the fuel you've used during check-out.
+At the induction we'll show you the priming bulb near the fuel filter (squeeze it until firm if the engine runs rough after idling) and the emergency fuel shut-off, including how to close it. Only troubleshoot fuel problems as trained; if you suspect a leak, stop the engine and contact SBC.
+KNOWLEDGE CHECK » Westhaven to Oneroa is 15.2 nm. Approximately how much fuel one way? (16 L, before allowances.)
+KNOWLEDGE CHECK » What does 2.5 gauge blocks represent? (Roughly 33 L, but the gauge is only an estimate.)
+
+=== Lesson 1.4
+[[K1]]   #! <div > » CLUB MEDIA SLOT VIDEO - M1-06 battery switch panel
+There are two batteries: the start battery starts the engine; the house battery powers equipment such as the plotter, sounder, lights and stereo. For departure, switch both on and check the voltage is above 12 V.
+The parallel switch sits beside them. If the start battery is flat, it links the house battery to the start battery for an emergency start. Use it only as demonstrated at induction, then switch it off once the engine is running; the alternator (the engine's generator, typically around 14.3 V) then recharges the start battery on its own.
+»» **Bilge pump:** operated at the helm, with an automatic float switch for water collecting in the bilge. At your checks, listen for it working and, when there is water present, confirm it discharges over the starboard side. Never leave it running dry; that ruins the pump.
+»» **Navigation and anchor lights:** navigation lights when underway, the anchor light when anchored in low light. Test both at the dash before departure.
+»» **On return:** switch off the required equipment and batteries according to the shutdown checklist, every time. The stereo, a plotter left on and the 12 V sockets can flatten a battery and strand the next member's trip.
+KNOWLEDGE CHECK » The starter won't crank and the start battery reads 11.4 V. What may help? (The parallel switch, used as trained; turn it off after starting. Contact SBC if unsure.)
+KNOWLEDGE CHECK » Which battery powers the stereo? (The house battery.)
+
+=== Lesson 1.5
+[[K1]]   #! <div > » CLUB MEDIA SLOT VIDEO - M1-07 plotter boot + waypoint set
+The plotter switches on with the first click of the ignition key; the engine doesn't have to be running. First check that the displayed GPS position matches where you are. Electronics are a great aid, but they don't replace looking out or checking the chart.
+**At induction you'll learn to:**
+»» Choose a north-up or heading-up chart display, and stay consistent with it.
+»» Mark a person-overboard position using the MOB function. Tap the screen to save the position, so you can steer straight back to the person in the water.
+»» Use the depth sounder and fishfinder (turned on at the helm switch), and set the depth alarm. It's your warning before the hull meets the bottom.
+»» Create waypoints and check the whole route for hazards before using Go To.
+Check the day's operating area in the SBC app's Charts section. It is an absolute limit under Maritime NZ rules, and you must stay inside it ([Module 2](m2.html) explains the limits and why they change). The plotter alerts you if you cross the boundary and shares position and other boat information with our operations team, so if you are ever overdue or in trouble, we already know where to look. We can also send messages directly to the plotter. Keep it switched on whenever you are moving or about to move, and pay attention to messages and alarms.
+If you need to change your route or study the screen, slow down or stop safely first, as you would with a phone in the car. This is one of the Conditions of Use: using the plotter at speed is how people hit things.
+KNOWLEDGE CHECK » Set a waypoint for Motuihe; from Westhaven it is approximately 10.5 nm.
+KNOWLEDGE CHECK » The app shows Enclosed Water Limits. Can you go beyond that boundary? (No. Plan a trip within today's permitted area.)
+
+=== Lesson 1.6
+[[K1]]   #! <div > » CLUB MEDIA SLOT VIDEO - M1-11 safety gear locker
+Take a few minutes to locate the equipment before your first trip. In an emergency, you and your crew should know where to find it without having to search.
+»» **Lifejackets (six adult and one child):** under passenger seating.
+»» **Grab bag:** under passenger seating.
+»» **Throw rope:** port cubby beside passenger seating.
+»» **EPIRB emergency beacon:** port-side wall in front of passenger seating.
+»» **Emergency torch:** inside port cabin bulkhead wall.
+»» **Fire extinguisher:** starboard wall in front of helm seat.
+»» **Fire buckets and bailer:** underfloor storage locker.
+»» **Boat hook and spare lines:** starboard cockpit shelf.
+Check everything is present and accessible; put it back in its correct location afterwards. [Module 3](m3.html) explains the safety equipment, with fitting lifejackets covered in [Lesson 2.6](m2.html#m2-2-6).
+KNOWLEDGE CHECK » Locate the lifejackets, grab bag, throw rope, EPIRB, torch and extinguisher within 60 seconds.
+
+=== Lesson 1.7
+[[K1]]   #! <div > » CLUB MEDIA SLOT VIDEO - M1-10 cleats, lines, fenders detail
+You'll use three main knots on our boats: bowline (fixed loop), cleat hitch (securing to a cleat) and clove hitch (for fenders on suitable rails). Practise all three at induction and refer to [Lesson 6.1](m6.html#m6-6-1).
+A bowline is your everyday dock knot: tie it in the end of the line and slip the loop over a horn of the dock cleat. It holds hard and releases instantly with one hand. To tie a cleat hitch, the berthing and securing knot, take the line around the cleat, make two figure-eights and finish with a half hitch under the standing part. Coil spare lines neatly in clockwise loops so they run freely without kinks and don't become trip hazards.
+Fenders protect your boat when alongside. Set the fattest part at dock level, not at gunwale level (the top edge of the boat's side), with protection forward and aft of the contact point. Tie them to a cleat or suitable rail, never to a lifeline that can't take the load.
+Before travelling at speed, bring fenders in, coil and stow lines, secure the front hatch and bait board, and stow loose gear in the cabin. A fender that flies off at 20 knots becomes someone else's emergency.
+For final berthing, use the bow line, stern line and two springs (diagonal lines that prevent movement forwards and backwards). That's the shutdown standard: four points hold the boat without loading any one line. Check the fenders are properly positioned.
+KNOWLEDGE CHECK » Identify the correct fender height for the dock in the photo.
+KNOWLEDGE CHECK » What should you do with fenders before getting onto the plane? (Retrieve and stow them.)

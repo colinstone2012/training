@@ -1,0 +1,92 @@
+=== INTRO
+**SBC Skipper · Module 4 of 9 · ≈ 71 minutes · Quiz: 10 questions served from a 30-question bank, 80% to pass**
+Driving a boat is different from driving a car. Boats continue moving when you take them out of gear, and wind and tide can move them sideways. You'll practise these manoeuvres with your instructor; don't be afraid to take your time.
+
+=== Lesson 4.1
+[[K1]]   #! <div > » CLUB MEDIA SLOT VIDEO - M1-03/04 refresher
+Before moving, make sure you're comfortable with forward, neutral, reverse, steering and trim. Check throttle friction as shown at induction, so the lever doesn't creep: set it once and check it every trip.
+The trim switches are on the throttle, with a backup switch on the engine itself. Trim down for low-speed control and getting onto the plane, then trim up for the ride. Move the throttle smoothly, avoid erratic steering and reverse only slowly in suitable conditions.
+[CALLOUT |» SBC RULE] **Club conditions while underway:** everyone stays seated with arms and legs inside the boat, **no bow riding, ever**, no hard, fast, sharp or erratic steering, and **reverse only at very slow speed in calm conditions**. Reversing into chop or at speed can swamp a boat this size.
+KNOWLEDGE CHECK » Which two steering habits are important? (Avoid sharp or erratic steering; reverse slowly in calm conditions.)
+
+=== Lesson 4.2
+[[K1]]   #! <div > » CLUB MEDIA SLOT VIDEO - M4-02 throttle bursts + pivot
+An outboard steers by directing thrust: no flow past the leg, no steering. In neutral, the boat continues on its momentum and has limited steering control. At low speed:
+»» Use brief idle-speed bursts in gear, returning to neutral between them.
+»» Turn the helm before applying gentle thrust. A short burst with the helm over kicks the stern around; this is the tight-turn technique from your induction sea trial.
+»» Trim right down for the best grip at low speed. Keep enough momentum to steer and manoeuvre, and use reverse as your brake to take the way off the boat.
+»» In reverse, the outboard pulls the stern in the direction of its thrust. Practise with your instructor before using reverse near other boats.
+
+=== Lesson 4.3
+[[K1]]   #! <div > » CLUB MEDIA SLOT VIDEO - M4-05 hold station
+Holding station means keeping the boat in approximately the same position against wind and tide. Face the stronger force and make small corrections with short bursts of thrust. At induction, practise holding within a boat length for 30 seconds.
+Pivoting helps you turn in a small space: use steering and alternating gentle forward and reverse thrust, pausing in neutral when changing gear. Practise in clear water before trying it in a marina.
+KNOWLEDGE CHECK » Wind is blowing onto the boat's port side. Which way will it drift? (Towards starboard. Turn into the wind if safe and use gentle thrust to hold position.)
+
+=== Lesson 4.4
+[[K1]]   #! <div > » CLUB MEDIA SLOT VIDEO - M4-04 marina transit
+Inside a marina, everything counts as a structure, so travel at 5 knots or less, with no exceptions, and minimise your wake. A wake can damage boats and cause people to lose their footing on pontoons.
+You may encounter drive-in or reverse-in pens, pole berths and side-tie docks. Prepare lines and fenders early, look at the wind and current, and give boats already in the fairway (channel between berths) room to pass. Don't block a pen while you sort yourself out, and keep your crew's instructions clear and calm.
+KNOWLEDGE CHECK » Why travel slowly even in an apparently empty marina? (Everything in a marina is a structure, and the 5-knot limit applies within 200 m of any structure. Your wash can also affect moored boats and people.)
+
+=== Lesson 4.5
+[[K1]]   #! <div > » CLUB MEDIA SLOT VIDEO - M4-03 departing berth
+Before leaving, check traffic, wind and current. Brief your crew, arrange fenders and prepare lines so they can be released from aboard.
+1. Start the engine with the kill cord attached and trim down.
+2. Release the lines in a sequence appropriate to the conditions. Keep the line controlling the boat against the wind/current until last.
+3. Push off gently and let the boat fall away from the dock, retrieving lines so they cannot reach the propeller. Fend off the neighbouring hulls if you need to.
+4. Leave the pen at idle speed, then keep to 5 knots until you're clear of the marina structures.
+Wind is the thing to watch as you leave. There are three common departure problems, and you'll practise each one with your instructor:
+»» **Crosswind:** a crosswind pushes the bow (or stern) onto the dock as you leave. Plan your push-off so the wind works for you, and never let the bow blow back onto the neighbour's hull.
+»» **Wind pinning you onto the dock:** hold the forward spring and power gently ahead so the stern kicks out, then slip the spring and reverse clear.
+»» **Wind blowing you off:** hold the stern line, let the bow fall away on the wind, slip the line when the bow is clear and motor out.
+If you're unsure in a difficult crosswind, ask for assistance or wait for safer conditions.
+KNOWLEDGE CHECK » The wind is pinning the boat to the dock. What should you do? (Hold the forward spring and power gently ahead so the stern swings out, then slip the spring and reverse clear, fending off the neighbours' hulls. If you're unsure, ask for help rather than forcing a departure.)
+
+=== Lesson 4.6
+[[K1]]   #! <div > » CLUB MEDIA SLOT VIDEO - M4-08 choppy-day run with trim demo
+Once clear of speed restrictions and hazards, make sure everyone is seated and holding securely. The deep-vee hull rewards good trim.
+»» To get onto the plane, trim right down and increase power steadily. As the boat settles onto the plane, trim up. Trim up for speed and a drier ride in a head chop; trim down when it's rough or the load is light.
+»» **Head seas:** reduce speed and adjust course and trim so the hull rides comfortably without slamming. Meet the seas at a slight angle if needed.
+»» **Following seas:** these are the dangerous ones. Match your speed to the sea: too slow and the sea overtakes you and surfs the boat; too fast and you bury the bow. Keep steering control, trim down slightly, and if the sea is chasing you, change course or speed early. Practise rough-water techniques with your instructor.
+»» **Turning:** reduce speed before the turn and turn smoothly, with passengers and gear positioned for the lean.
+»» **Stopping:** for an emergency stop from speed, keep the helm straight, bring the throttle back in one decisive motion and let the boat settle. You'll practise this at induction, so you know how far your boat carries at 20 knots.
+Keep checking fuel, temperature, other engine readings, voltage, weather and crew comfort, and respond to plotter alarms.
+KNOWLEDGE CHECK » You have a 1 m following sea behind you at 18 knots. Why can this be dangerous? (The sea can overtake and surf the boat, causing loss of control or burying the bow. Match your speed to the sea, or change course, before it pushes you.)
+
+=== Lesson 4.7
+[[K1]]   #! <div > » CLUB MEDIA SLOT VIDEO - M4N-01 steering home on a compass and a landmark
+The plotter is a screen; the boat still steers. Before leaving, know your route and check the paper chart is in the grab bag. Note the compass heading you'd steer home (write it on the back of your briefing) and set your route home in the club app on your phone at the dock. If the plotter or the electrics fail:
+1. Slow down and confirm your position. Steer on a landmark or transit: pick the farthest thing on your home line, such as a headland or two marks in line, and keep it where you put it. If you drift off, pick the next one (see [Lesson 5.9](m5.html#m5-5-9)).
+2. Use the compass. It shows your heading; steer the reciprocal course home with small corrections, not big swings, allowing for current and hazards.
+3. Use the chart app on your phone as the backup. Its GPS works with the screen off, in a waterproof bag, but the battery runs down faster than you think.
+Don't proceed into unfamiliar water without reliable navigation. With no plotter, no phone and poor visibility, slow down, switch on your navigation lights, use the appropriate sound signals, and call SBC while you still have a plan (see [Lesson 8.2](m8.html#m8-8-2)). If you cannot establish a safe route, seek safe water or shelter and call Coastguard for advice.
+
+=== Lesson 4.8
+**If conditions worsen:**
+1. Check everyone's lifejackets are secure.
+2. Secure hatches and gear; keep passengers seated low and central.
+3. Reduce speed to maintain control and adjust your course for the sea.
+4. Head for suitable shelter at the first sign of real deterioration, avoiding shallow hazards and restricted areas. The forecast, the tide and your distance from home all argue for leaving early, not late.
+5. Explain what is happening to your crew. Contact Coastguard/SBC if concerned.
+KNOWLEDGE CHECK » The forecast was 12 knots, but it's now blowing 22 knots against the tide. What should you do? (This is the Enclosed Water band. Reduce speed, make for safe shelter and check in with SBC; the sea will be steeper than the numbers suggest.)
+[[K1]]   #! <p > ↩ Refresher: reading wind against tide and the day’s limits — Module 2.1.
+
+=== Lesson 4.9
+[[K1]]   #! <div > » CLUB MEDIA SLOT VIDEO - M4-07 pontoon alongside
+Prepare lines and fenders before approaching a wharf, pontoon or jetty. Approach into the stronger wind or current if practical. The 5-knot limit is the ceiling, but reduce to walking pace or below for the final approach and bring the boat to a controlled stop.
+Give your crew clear instructions about which line to secure, such as "bow line first", "hold her there" or "make fast stern": one voice, the skipper's. Your crew can hold the boat and fend off the hull, but no jumping, and nobody gets on or off while the boat or dock is moving. Engine off before anyone uses the boarding ladder, which is beside the propeller, including at a beach pick-up of swimmers.
+KNOWLEDGE CHECK » When should passengers step off, and when does the engine stop? (Only once the boat is stopped, secure and the skipper says it's safe. The engine is off before anyone uses the ladder or steps aboard.)
+
+=== Lesson 4.10
+[[K1]]   #! <div > » CLUB MEDIA SLOT VIDEO - M4-06a berth approach
+[[K2]]   #! <div > » CLUB MEDIA SLOT VIDEO - M4-06b securing
+Fenders should be down at dock height (see Module 1) and bow, stern and spring lines ready. Brief your crew before entering the berth, including which line is to be secured first, where they step and what they hold.
+1. Assess wind, tide and nearby traffic. Plan to approach into whichever is pushing you, so it slows you rather than speeds you up.
+2. The 5-knot limit is the ceiling, but approach at walking pace or less, near idle, at about 30–45° to the dock, aiming to stop alongside with your bow line point abeam of the dock. Aim to arrive nearly stopped.
+3. For the last 5 m, use neutral between gentle steering bursts and let the boat glide in; avoid building momentum.
+4. Bring the boat to a stop and get the first line onto the dock (bow or stern, depending on the wind and tide). Put the engine in neutral, then make fast the other lines.
+5. Secure bow, stern and both springs. Adjust fenders once the boat settles and check clearance.
+If you are not happy with the approach, or it goes wrong at about 3 m off, abort early, go around safely and try again. Aborting is good seamanship. You'll practise controlled docking in at least two different berths during induction, because every berth has its own wind shadow and current.
+KNOWLEDGE CHECK » The wind is blowing you onto the dock. What changes? (A wider, earlier, slower and more controlled approach. Allow for drift, get the bow line on early before the wind sets you down, and fend off.)
+KNOWLEDGE CHECK » Which four lines secure the boat for the night? (Bow, stern and two springs.)
