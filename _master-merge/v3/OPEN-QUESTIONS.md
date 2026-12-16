@@ -1,5 +1,14 @@
 # Open questions from the 14 Dec rebuild — decisions needed from Colin
 
+> **17 Dec update:** the 17 Dec master (`SBC-Skipper-Course-content-MASTER-2026-12-10 (2).docx`)
+> resolved #1 — L8.2 now opens the ladder with "if there is no immediate danger,
+> call SBC Operations first". The routine-assistance bullet (m3.7, m8.2, m8.4),
+> the m3.7 knowledge check and quiz M6-Q31 were aligned to the same order
+> (Ops first, Coastguard *500/0800 BOATIE as fallback). See
+> `_master-merge/v4/AUDIT-2026-12-17.md`.
+
+## 1. Non-urgent help: who is called first? (RESOLVED 17 Dec — see note above)
+
 Per-module detail: `_master-merge/v3/site/moduleN-notes.md`. Committed wording is
 NOT patched where a decision is pending; the site text carries both sides of these
 tensions until you rule.

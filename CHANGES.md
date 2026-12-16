@@ -226,3 +226,24 @@ Not built. The WakaOps data notes were NOT written either (they belong to sectio
 - Verified in browser: video loads, gate bar fills from timeupdate, unlock at >=90%, Continue navigates the page sequence (p-1-1-1-2 -> p-1-1-2-1), module map lists all 96 pages. Brand CSS travels with the build (navy band, gold em, Space Mono eyebrows, cream cards).
 - Build artifact (gated/dist/) is gitignored; commit the tool only.
 - CORRECTION (same day, later): the watch-gate as first shipped tracked the FURTHEST playback position, so seeking to the end unlocked the page - and the browser "verification" used exactly that seek, which proved the loophole, not the gate. Rebuilt as watched-time coverage: played intervals are merged (sbc.cover.* in localStorage), 2s-gap seek jumps are excluded from coverage, unlock requires >=90% GENUINE coverage (ended alone no longer unlocks). Re-verified in browser: seek to the end keeps the page locked at 0%; real playback accumulates coverage (5% -> 92%) and unlocks at >=90%; the interval log confirms skipped ranges are not counted. Also fixed: the video element was rendered twice on video pages (content + vid_block) - now once. Access wording fixed in GATED-BUILD.md: /training/ staff-only status is UNVERIFIED until the Nginx basic-auth rule is installed and tested on the VM; the noindex meta is discoverability only, not access control.
+
+## 17 Dec 2026 — master (2) sync + gap content
+
+Source: `SBC-Skipper-Course-content-MASTER-2026-12-10 (2).docx` (delta vs its
+parent `12-10 (1)`; full audit with per-line detail and open questions in
+`_master-merge/v4/AUDIT-2026-12-17.md`).
+
+- Applied Colin's finalised edits across m1/m2/m6/m7/m8/m9 (~40 deltas): 18-or-older
+  authorised skipper, SBC-Operations-first policy across the ladder/m8/m9 (+ m3.7
+  alignment, quiz M6-Q31), towing-approval rewrite, grounding checklist renumber,
+  late-back/plotter procedure, measuring mats, HPA fines, overnight and mooring
+  wording, Maritime-Radio hourly forecasts.
+- NEW Lesson 2.9 "Operational areas & restricted areas" (app-guide anchored, no
+  boundary geometry); M2 duration 68→73 min, objectives updated.
+- NEW media slot M9N-04 (lesson 9.3 docking); M9N-03 (9.5 checkout) and M7N-01
+  (7.5 caulerpa) slots already wired — drop files at `vid/M9N-04.mp4`,
+  `vid/M9N-03.mp4`, `img/M7N-01.jpg` to load them.
+- m1: removed the annotated-photo knowledge check per the doc.
+- OPEN-QUESTIONS #1 (tow-call policy) RESOLVED by the new master; audit lists 4
+  new open questions (rode spec, 8.7 policy wording, 2.9 boundary geometry,
+  overdue-trigger phrasing).

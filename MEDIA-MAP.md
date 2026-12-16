@@ -60,6 +60,7 @@ Status: LOADED = media exists (vid/ videos, img/ stills) and fills the slot; WAI
 - **M9N-01** — m9.html lesson 9.2 — `VIDEO - M9N-01 fuel dock fill on camera` — WAITING (new slot)
 - **M9N-02** — m9.html lesson 9.4 — `VIDEO - M9N-02 wash-down walkthrough` — WAITING (new slot)
 - **M9N-03** — m9.html lesson 9.5 — `VIDEO - M9N-03 check-out in the app` — WAITING (new slot)
+- **M9N-04** — m9.html lesson 9.3 — `VIDEO - M9N-04 docking approach and securing` — WAITING (new slot, added 17 Dec)
 
 ## Status summary
 
@@ -122,3 +123,4 @@ Status: LOADED = media exists (vid/ videos, img/ stills) and fills the slot; WAI
 - **M9N-01** — WAITING (new slot)
 - **M9N-02** — WAITING (new slot)
 - **M9N-03** — WAITING (new slot)
+- **M9N-04** — WAITING (new slot, added 17 Dec)
