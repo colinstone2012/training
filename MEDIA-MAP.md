@@ -17,7 +17,7 @@ Status: LOADED = media exists (vid/ videos, img/ stills) and fills the slot; WAI
 - **M2-02** — m2.html lesson 2.7 — `VIDEO - M2-02 the skipper's briefing` — WAITING
 - **M2-03** — m2.html lesson 2.5 — `VIDEO - M2-03 checklist on camera` — LOADED (video)
 - **M2-04** — m2.html lesson 2.1 — `VIDEO - M2-04 marine forecast reading` — LOADED (video; re-recorded take 8 Dec — taps through the marina forecasts)
-- **M2-05** — m2.html lesson 2.8 — `VIDEO - M2-05 trip report filed in app` — WAITING
+- **M2-05** — m2.html lesson 2.8 (Always have multiple means of contact) — `VIDEO - M2-05 trip report filed in app` — WAITING
 - **M2-08** — m2.html lesson 2.1 — `VIDEO - M2-08 app recording weather` — WAITING
 - **M2N-01** — m2.html lesson 2.1 — `VIDEO - M2N-01 a sea breeze building on the harbour` — WAITING (new slot)
 - **M3-05** — m5.html lesson 5.10 — `STILLS - M3-05 flag cards + phonetic list` — LOADED (stills: six flag cards embedded as tiles 8 Dec; phonetic list taught in M3.1)

@@ -247,3 +247,33 @@ parent `12-10 (1)`; full audit with per-line detail and open questions in
 - OPEN-QUESTIONS #1 (tow-call policy) RESOLVED by the new master; audit lists 4
   new open questions (rode spec, 8.7 policy wording, 2.9 boundary geometry,
   overdue-trigger phrasing).
+
+## 17 Dec 2026 (PM) — Colin's rulings applied
+- **Rode spec settled: 10 m chain + 50 m rope.** m6 6.2/6.4/6.8 body, KCs and
+  takeaway reworded to rode (chain+rope); quiz M5-Q01 answer → "Chain plus rope
+  warp", M5-Q05/06 stems → scope/rode, M5-Q22 → "A shackle - into the chain".
+  Open question #1 from the audit CLOSED.
+- **8.7 grounding policy confirmed** (SBC Operations first for non-urgent; the
+  ladder and 8.10's Channel 16 remain the immediate-danger paths). Open
+  question #2 CLOSED.
+- **2.9 maps:** Colin will add the operational-area maps himself; lesson text
+  stays app-guide-anchored until then. Open question #3 stays open for the maps.
+- **2.8 rewritten** (site + master doc) to "Always have multiple means of
+  contact": Trip Report filing/close paragraphs removed; plotter link is a
+  safety layer, NOT a substitute for a working communications device; KC3
+  answer corrected ("No — you have one"); the 15:20-close KC removed; objectives
+  and takeaway updated; M2 quiz items M2-Q27/28/29 removed (untaught), bank 29→26.
+- **9.7 rewritten** (site + master doc) to "Close your trip": overdue-prevention
+  sentence kept, 30-minute Trip Report close sentence dropped; marina checklist
+  and thank-you kept. m3.7 Trip Report bullet now states the procedure directly
+  (no dead Lesson 2.8 reference); m2.3 keeps its Trip Report sentence.
+- **Distances updated** (m1 + master doc): Kawau from Gulf Harbour 17 nm ~18 L
+  40–50 min; Rakino from Westhaven 14.5 nm ~15 L 45 min; Motuihe from Half Moon
+  Bay 2.7 nm ~4 L 25 min.
+- **Master docx updated in place** (`SBC-Skipper-Course-content-MASTER-2026-12-10 (2).docx`,
+  backup at /tmp/sbc-up/MASTER-backup-2026-12-17.docx): 2.9 lesson + M9N-04 slot
+  line inserted, 2.8/9.7/3.7/rode/distances synced, KC3 fixed. Colin to add the
+  2.9 maps in Word.
+- **Doc-vs-site sweep** (`_master-merge/v4/SWEEP-NOTES.md`): one genuine gap
+  found and applied (2.1 "they are different"); everything else classified as
+  rulings/repairs/trivial phrasing.
