@@ -52,11 +52,17 @@ the rebuild) and add it to the report for tracking.
 - **Quizzes**: modules 0/7/9 have no quiz bank (0 is acknowledgement-only; 7 and
   9 are "Quiz coming" placeholders).
 
-## Deploy state
+## Deploy state (17 Dec update)
 - Rebuild committed as `fc32335` and pushed to `origin/main`.
-- `gated/dist` regenerated (94 micro-pages) and `/var/www/training` synced.
-- **No deploy occurred**: training.nzsbc.com is gated (302 → cloudflareaccess.com)
-  but which build sits behind the gate is unverified — a logged-out 302 shows no
-  content. Blocked on a Cloudflare credential with Pages scope:
-  `CLOUDFLARE_API_TOKEN=<token> npx wrangler@3 pages deploy /var/www/training
-  --project-name=sbc-training`
+- 17 Dec sync committed as `0151497` and pushed; GitHub Pages built it
+  (`colinstone2012.github.io/training/` — public, per Colin's choice).
+- `gated/dist` regenerated (95 micro-pages, includes lesson 2.9 + M9N-04) and
+  `/var/www/training` synced (100 files).
+- Access IS now enforced: logged-out `https://training.nzsbc.com/` and
+  `https://sbc-training.pages.dev/` (plus an encoded-path probe) all 302 to
+  cloudflareaccess.com — verified 17 Dec.
+- **Cloudflare Pages upload still pending**: both `CLOUDFLARE_API_TOKEN` and
+  `CLOUDFLARE_NZSBC_TOKEN` in `/root/sealogs/.env` fail the Pages API
+  (authentication error 10000 — no Pages scope). Deploy with a Pages-scoped
+  token: `CLOUDFLARE_API_TOKEN=<token> npx wrangler@3 pages deploy
+  /var/www/training --project-name=sbc-training --branch main`
