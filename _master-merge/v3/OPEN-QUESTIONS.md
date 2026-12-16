@@ -63,6 +63,8 @@ the rebuild) and add it to the report for tracking.
   cloudflareaccess.com — verified 17 Dec.
 - **Cloudflare Pages upload still pending**: both `CLOUDFLARE_API_TOKEN` and
   `CLOUDFLARE_NZSBC_TOKEN` in `/root/sealogs/.env` fail the Pages API
-  (authentication error 10000 — no Pages scope). Deploy with a Pages-scoped
-  token: `CLOUDFLARE_API_TOKEN=<token> npx wrangler@3 pages deploy
-  /var/www/training --project-name=sbc-training --branch main`
+  (authentication error 10000 — no Pages scope). Do NOT paste a token into chat:
+  write it to a root-only file on the dev box instead (e.g.
+  `install -m 600 /dev/stdin /root/.cf-pages-token <<< '<token>'`), then deploy
+  with `CLOUDFLARE_API_TOKEN=$(cat /root/.cf-pages-token) npx wrangler@3 pages
+  deploy /var/www/training --project-name=sbc-training --branch main`
