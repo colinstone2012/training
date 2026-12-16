@@ -61,6 +61,10 @@ the rebuild) and add it to the report for tracking.
 - Access IS now enforced: logged-out `https://training.nzsbc.com/` and
   `https://sbc-training.pages.dev/` (plus an encoded-path probe) all 302 to
   cloudflareaccess.com — verified 17 Dec.
+- **17 Dec 20:11 UTC: REDEPLOYED** (`64ff358c`) — the doc-wins pass is on the
+  gated site too; gated and GitHub now serve identical content. Prior token
+  rotated by Colin; second token deleted from the box after this deploy — rotate
+  this one too (it also passed through chat).
 - **17 Dec 19:55 UTC: DEPLOYED.** Production deployment `f5b017f9` live
   (159 files, 32 new; the 17 Dec course incl. lesson 2.9 + M9N-04). The token
   from Colin worked once `CLOUDFLARE_ACCOUNT_ID` was set explicitly — wrangler's
