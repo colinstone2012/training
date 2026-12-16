@@ -61,11 +61,13 @@ the rebuild) and add it to the report for tracking.
 - Access IS now enforced: logged-out `https://training.nzsbc.com/` and
   `https://sbc-training.pages.dev/` (plus an encoded-path probe) all 302 to
   cloudflareaccess.com — verified 17 Dec.
-- **Cloudflare Pages upload still pending**: both `CLOUDFLARE_API_TOKEN` and
-  `CLOUDFLARE_NZSBC_TOKEN` in `/root/sealogs/.env` fail the Pages API
-  (authentication error 10000 — no Pages scope). Do NOT paste a token into chat
-  or onto a command line (shell history records both). On the dev box run
-  `umask 077; read -rs -p "Pages token: " T && printf '%s' "$T" > /root/.cf-pages-token && unset T`
-  (silent prompt, root-only file), then deploy with
-  `CLOUDFLARE_API_TOKEN=$(cat /root/.cf-pages-token) npx wrangler@3 pages
-  deploy /var/www/training --project-name=sbc-training --branch main`
+- **17 Dec 19:55 UTC: DEPLOYED.** Production deployment `f5b017f9` live
+  (159 files, 32 new; the 17 Dec course incl. lesson 2.9 + M9N-04). The token
+  from Colin worked once `CLOUDFLARE_ACCOUNT_ID` was set explicitly — wrangler's
+  /memberships lookup was the real blocker all along, not Pages scope. Logged-out
+  verification passed: training.nzsbc.com/, vid paths, sbc-training.pages.dev,
+  /%2F and //path probes all 302 to Access; /%2e%2e/%2e%2e is 400-rejected at the
+  edge (nothing served). Human checks remaining: staff email login shows the
+  course map + watch-gate; personal email rejected. The chat-exposed token was
+  deleted from the box — rotate it and hand future tokens over via the silent
+  file method.
