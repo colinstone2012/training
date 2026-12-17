@@ -11,6 +11,13 @@ This is the testable copy of the whole learning experience.
 python3 tools/split_generator.py --site . --out gated/dist
 ```
 
+Deploy (token read from the secure file; account ID set so wrangler skips the
+`/memberships` lookup that fails on Pages-scoped tokens):
+
+```bash
+CLOUDFLARE_ACCOUNT_ID=3b92d5ee899c11de927021c8e0507347 CLOUDFLARE_API_TOKEN=$(cat /var/www/.cf-pages-token) npx wrangler@3 pages deploy /var/www/training --project-name=sbc-training --branch main --commit-dirty=true
+```
+
 Reads the course HTML, emits `gated/dist/` (pages + `manifest.json` + map
 `index.html` + `vid/` `img/`). The build contains **no content of its own** —
 it is always regenerated from the course, never hand-edited.
