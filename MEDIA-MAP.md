@@ -125,6 +125,10 @@ Status: LOADED = media exists (vid/ videos, img/ stills) and fills the slot; WAI
 - **M9N-03** — WAITING (new slot)
 - **M9N-04** — WAITING (new slot, added 17 Dec)
 ## 17 Dec restructure (PM3)
+- 2.9 limit maps use Colin's handbook JPGs from /root (source filenames:
+  `handbook-open-limits.jpg`, `handbook-enclosed-westhaven-hmb.jpg`,
+  `handbook-enclosed-gulf-harbour.jpg`) copied to `img/ops-limits-*.jpg`.
+
 - 6.1 removed (knots moved to 1.7, M5-06 slot now in m1.html lesson 1.7, shown first).
 - M5-02 slot renamed `VIDEO - M5-02 windlass` (club has no chain counter).
 - NEW slot **M7N-05** — m7.html lesson 7.5 — `STILLS - M7N-05 caulerpa photos` — WAITING (added alongside the M7N-01 video slot).
