@@ -229,6 +229,19 @@ MAP_JS = """
 """
 
 
+def slot_ids(slot_text):
+    """All media slot IDs in a slot-body string, matching media.js idsOf():
+    slash notation (M1-03/04) expands to per-ID list; letter suffixes stay
+    their own IDs (M5-02a M5-02b ...)."""
+    ids = []
+    for raw in re.findall(r'\b[MS]\dN?-\d\d[a-z]?(?:/\d\d)?\b', slot_text or ''):
+        parts = raw.split('/')
+        prefix = parts[0].split('-')[0] + '-'
+        ids.append(parts[0])
+        ids.extend(prefix + p for p in parts[1:])
+    return list(dict.fromkeys(ids))
+
+
 def build_map(manifest, fonts_links, page_total):
     """Module map: the course drawn as a plotted track, one waypoint per module."""
     esc = htmlmod.escape
@@ -423,7 +436,21 @@ def main():
                                        f'style="width:100%;border-radius:4px" src="{fname_v}"></video>')
                             content.append(vid_tag)
                         else:
-                            content.append(f'<div class="slot">CLUB MEDIA SLOT · {slot_text}</div>')
+                            imgs = []
+                            for sid in slot_ids(slot_text):
+                                for ext in ("jpg", "png"):
+                                    f_img = f"img/{sid}.{ext}"
+                                    if os.path.exists(os.path.join(args.site, f_img)):
+                                        imgs.append(f_img)
+                                        break
+                            if imgs:
+                                desc = re.sub(r'\b[MS]\dN?-\d\d[a-z]?(?:/\d\d)?\b', '', slot_text)
+                                desc = desc.replace("STILLS - ", "").replace("VIDEO - ", "").strip(" \u00b7-\u2014")
+                                for f_img in imgs:
+                                    content.append(f'<img src="{f_img}" alt="{desc}" '
+                                                   f'style="width:100%;border-radius:4px;margin:6px 0">')
+                            else:
+                                content.append(f'<div class="slot">CLUB MEDIA SLOT · {slot_text}</div>')
                     elif k == "h3":
                         content.append(f"<h3>{runs_to_html(inline_runs(b))}</h3>")
                     elif k == "check":

@@ -79,7 +79,11 @@
       var vidProbes = [];
       ids.forEach(function (id) { vidProbes.push(probe('vid/' + id + '.mp4').then(function (ok) { return ok ? 'vid/' + id + '.mp4' : null; })); });
       var imgProbes = [];
-      ids.forEach(function (id) { imgProbes.push(probe('img/' + id + '.jpg').then(function (ok) { return ok ? 'img/' + id + '.jpg' : null; })); });
+      ids.forEach(function (id) {
+        imgProbes.push(probe('img/' + id + '.jpg').then(function (ok) {
+          return ok ? 'img/' + id + '.jpg' : probe('img/' + id + '.png').then(function (ok2) { return ok2 ? 'img/' + id + '.png' : null; });
+        }));
+      });
       return Promise.all(vidProbes).then(function (vids) {
         return Promise.all(imgProbes).then(function (imgs) {
           var found = vids.filter(Boolean).concat(imgs.filter(Boolean));
