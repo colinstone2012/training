@@ -148,6 +148,9 @@ def parse_module(path):
         seg_start = m.end()
         seg_end = opens[k + 1].start() if k + 1 < len(opens) else len(html)
         seg = html[seg_start:seg_end]
+        minis = re.findall(r'<section class="quiz mini".*?</section>', seg, flags=re.S)
+        if minis:
+            seg = re.sub(r'<section class="quiz mini".*?</section>', '', seg, flags=re.S)
         cut = seg.find("</section>")
         if cut >= 0:
             seg = seg[:cut]
@@ -157,6 +160,7 @@ def parse_module(path):
             "title": decode(m.group(3)).strip(),
             "mins": decode(m.group(4)).replace("≈", "").strip(),
             "tokens": lesson_tokens(seg),
+            "miniquiz": minis,
         })
     return {"module_number": mod_no, "module_title": decode(mod_title).strip(),
             "file": os.path.basename(path), "intro": plain(intro), "lessons": lessons}

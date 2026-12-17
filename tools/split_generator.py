@@ -301,6 +301,24 @@ def main():
         if not os.path.exists(path):
             continue
         mod = parse_module(path)
+        # per-section quiz support: module pages carry a self-contained quiz
+        # script (bank + engine); lessons may carry inline mini-quiz sections
+        mtxt = open(path, encoding="utf-8").read()
+        sm = re.search(r"<script>(const BANK=.*?)</script>", mtxt, re.S)
+        quiz_script = sm.group(1) if sm else ""
+        quiz_css = ""
+        cssm = re.search(r"<style>(.*?)</style>", mtxt, re.S)
+        if cssm:
+            qrules = [r.strip() for r in re.findall(r"[^{}]+\{[^}]*\}", cssm.group(1))
+                      if re.search(r"\.quiz|\.qcard|\.opt|\.why|\.dots|\.dot|\.score|\.startbtn",
+                                   r.split("{")[0])]
+            quiz_css = "\n".join(qrules)
+        has_minis = any(les.get("miniquiz") for les in mod["lessons"])
+        qb_name = ""
+        if has_minis and quiz_script:
+            qb_name = "qb-" + os.path.splitext(fname)[0] + ".js"
+            with open(os.path.join(dist, qb_name), "w", encoding="utf-8") as qf:
+                qf.write(quiz_script)
         mmod = {
             "module": mod["module_number"], "title": mod["module_title"],
             "file": fname, "lessons": [],
@@ -410,6 +428,8 @@ def main():
                         content.append(b)
                     elif k in ("diagram", "figure", "tilegrid", "svgdiagram"):
                         content.append(b)
+                if les.get("miniquiz") and si == len(pages):
+                    content.append("".join(les["miniquiz"]))
 
                 gate = ""
                 if vid_tag:
@@ -450,6 +470,10 @@ border-radius:2px 12px 2px 12px;font-size:14px;font-weight:700;opacity:.45;curso
 <script>window.__next = function(){{ try {{ localStorage.setItem('sbc.done.{pid}', '1'); }} catch (e) {{}} location.href = 'NEXT'; }};</script>
 <script>{GATE_JS}</script>
 </body></html>"""
+                if les.get("miniquiz") and qb_name and si == len(pages):
+                    doc = doc.replace("</body>",
+                                      f'<style>{quiz_css}</style>'
+                                      f'<script src="{qb_name}"></script></body>')
                 with open(os.path.join(dist, pid + ".html"), "w", encoding="utf-8") as fh:
                     fh.write(doc)
             mmod["lessons"].append({"lesson": lno, "title": les["title"], "pages": lpages})
