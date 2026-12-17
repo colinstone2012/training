@@ -124,3 +124,9 @@ Status: LOADED = media exists (vid/ videos, img/ stills) and fills the slot; WAI
 - **M9N-02** — WAITING (new slot)
 - **M9N-03** — WAITING (new slot)
 - **M9N-04** — WAITING (new slot, added 17 Dec)
+## 17 Dec restructure (PM3)
+- 6.1 removed (knots moved to 1.7, M5-06 slot now in m1.html lesson 1.7, shown first).
+- M5-02 slot renamed `VIDEO - M5-02 windlass` (club has no chain counter).
+- NEW slot **M7N-05** — m7.html lesson 7.5 — `STILLS - M7N-05 caulerpa photos` — WAITING (added alongside the M7N-01 video slot).
+- NEW slot **M10-01** — m10.html lesson 10.0 — `VIDEO - M10-01 welcome to SBC` — WAITING (new Module 10 welcome/sign-off page).
+- Gated build now merges consecutive video slots onto one page and supports per-lesson one-page lessons (2.1, 6.6, 1.7); the watch-gate requires ALL videos on a page to be watched.
