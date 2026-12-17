@@ -326,7 +326,7 @@ def main():
         cssm = re.search(r"<style>(.*?)</style>", mtxt, re.S)
         if cssm:
             qrules = [r.strip() for r in re.findall(r"[^{}]+\{[^}]*\}", cssm.group(1))
-                      if re.search(r"\.quiz|\.qcard|\.opt|\.why|\.dots|\.dot|\.score|\.startbtn|\.nextq",
+                      if re.search(r"\.quiz|\.qcard|\.opt|\.why|\.dots|\.dot|\.score|\.startbtn|\.nextq|\.qmeta|\.qstem",
                                    r.split("{")[0])]
             quiz_css = "\n".join(qrules)
         has_quiz = fname in QUIZ_MODULES
