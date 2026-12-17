@@ -37,7 +37,7 @@ Status: LOADED = media exists (vid/ videos, img/ stills) and fills the slot; WAI
 - **M4-08** — m4.html lesson 4.6 — `VIDEO - M4-08 choppy-day run with trim demo` — WAITING
 - **M4N-01** — m4.html lesson 4.7 — `VIDEO - M4N-01 steering home on a compass and a landmark` — WAITING (new slot)
 - **M5-01** — m6.html lesson 6.3 — `VIDEO - M5-01 anchorage selection overhead` — WAITING
-- **M5-02** — m6.html lesson 6.2 — `VIDEO - M5-02 windlass + chain counter` — WAITING
+- **M5-02** — m6.html lesson 6.2 — `VIDEO - M5-02 windlass` — WAITING
 - **M5-03** — m6.html lesson 6.4 — `VIDEO - M5-03 deploy + set` — WAITING
 - **M5-05** — m6.html lesson 6.5 — `VIDEO - M5-05 retrieve + trip reset` — WAITING
 - **M5-06** — m6.html lesson 6.1 — `VIDEO - M5-06 knot tutorial` — LOADED (video)
