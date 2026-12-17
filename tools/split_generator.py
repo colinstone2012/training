@@ -30,6 +30,11 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from content_model import MODULE_FILES, parse_module, inline_runs, plain, decode  # noqa: E402
 
+# modules whose end-of-course "Section N Quiz" page is generated (gates the
+# next module behind an 80% pass). Add a module here once its bank is rebuilt
+# from the current taught text - stale banks must not gate progression.
+QUIZ_MODULES = {"m1.html"}
+
 GATE_JS = """
 (function () {
   var vs = Array.prototype.slice.call(document.querySelectorAll('video[data-gate]'));
@@ -172,6 +177,8 @@ details[open] .mt::after{transform:rotate(-135deg);top:.55em}
   .dots{grid-column:2}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.lessons a.locked{opacity:.4;cursor:not-allowed}
+.lessons a.locked .ln::after{content:" \1F512";font-size:.8em}
 """
 
 MAP_JS = """
@@ -209,6 +216,15 @@ MAP_JS = """
   }
   document.getElementById('overall-n').textContent = finished + ' of ' + total + ' pages done';
   document.getElementById('overall-bar').style.width = (100 * finished / total) + '%';
+  // sequential unlock: a page opens only after every earlier page is done
+  // (review of completed pages stays possible; the frontier page is next)
+  var flat = [];
+  C.forEach(function(m){ m.l.forEach(function(l){ l.p.forEach(function(id){ flat.push(id); }); }); });
+  function unlocked(idx){ for (var k = 0; k < idx; k++) { if (!done(flat[k])) return false; } return true; }
+  document.querySelectorAll('a[data-first]').forEach(function(a){
+    var idx = flat.indexOf(a.getAttribute('data-first'));
+    if (idx < 0 || !unlocked(idx)) { a.classList.add('locked'); a.removeAttribute('href'); }
+  });
 })();
 """
 
@@ -229,7 +245,7 @@ def build_map(manifest, fonts_links, page_total):
         rows = []
         for l in lessons:
             dots = "".join(f'<i data-dot="{p["id"]}"></i>' for p in l["pages"])
-            rows.append(f'<li><a href="{l["pages"][0]["id"]}.html"><span class="ln">{esc(l["lesson"])}</span>'
+            rows.append(f'<li><a href="{l["pages"][0]["id"]}.html" data-first="{l["pages"][0]["id"]}"><span class="ln">{esc(l["lesson"])}</span>'
                         f'<span class="ltt">{esc(l["title"])}</span><span class="dots" aria-hidden="true">{dots}</span></a></li>')
         legs.append(
             f'<li class="leg" data-mod="{esc(m["module"])}"><details>'
@@ -310,12 +326,12 @@ def main():
         cssm = re.search(r"<style>(.*?)</style>", mtxt, re.S)
         if cssm:
             qrules = [r.strip() for r in re.findall(r"[^{}]+\{[^}]*\}", cssm.group(1))
-                      if re.search(r"\.quiz|\.qcard|\.opt|\.why|\.dots|\.dot|\.score|\.startbtn",
+                      if re.search(r"\.quiz|\.qcard|\.opt|\.why|\.dots|\.dot|\.score|\.startbtn|\.nextq",
                                    r.split("{")[0])]
             quiz_css = "\n".join(qrules)
-        has_minis = any(les.get("miniquiz") for les in mod["lessons"])
+        has_quiz = fname in QUIZ_MODULES
         qb_name = ""
-        if has_minis and quiz_script:
+        if has_quiz and quiz_script:
             qb_name = "qb-" + os.path.splitext(fname)[0] + ".js"
             with open(os.path.join(dist, qb_name), "w", encoding="utf-8") as qf:
                 qf.write(quiz_script)
@@ -428,8 +444,6 @@ def main():
                         content.append(b)
                     elif k in ("diagram", "figure", "tilegrid", "svgdiagram"):
                         content.append(b)
-                if les.get("miniquiz") and si == len(pages):
-                    content.append("".join(les["miniquiz"]))
 
                 gate = ""
                 if vid_tag:
@@ -470,13 +484,48 @@ border-radius:2px 12px 2px 12px;font-size:14px;font-weight:700;opacity:.45;curso
 <script>window.__next = function(){{ try {{ localStorage.setItem('sbc.done.{pid}', '1'); }} catch (e) {{}} location.href = 'NEXT'; }};</script>
 <script>{GATE_JS}</script>
 </body></html>"""
-                if les.get("miniquiz") and qb_name and si == len(pages):
-                    doc = doc.replace("</body>",
-                                      f'<style>{quiz_css}</style>'
-                                      f'<script src="{qb_name}"></script></body>')
                 with open(os.path.join(dist, pid + ".html"), "w", encoding="utf-8") as fh:
                     fh.write(doc)
             mmod["lessons"].append({"lesson": lno, "title": les["title"], "pages": lpages})
+
+        # ---- end-of-course "Section N Quiz" page (gates the next module) ----
+        if has_quiz and quiz_script and qb_name:
+            n = mod["module_number"]
+            qpid = f"p-{n}-quiz"
+            qtitle = f"Section {n} Quiz"
+            quiz_sec_m = re.search(r'<section class="quiz" id="quiz">.*?</section>', mtxt, re.S)
+            quiz_sec = quiz_sec_m.group(0) if quiz_sec_m else ""
+            qdoc = f"""<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>{qtitle} · SBC Skipper</title>
+{fonts_links}
+<link rel="stylesheet" href="gated.css">
+<style>.lesson{{max-width:720px}}
+.nextbtn{{font-family:'DM Sans',sans-serif;background:var(--gold);color:var(--navy);border:none;padding:11px 22px;
+border-radius:2px 12px 2px 12px;font-size:14px;font-weight:700;opacity:.45;cursor:not-allowed}}
+.nextbtn.unlocked{{opacity:1;cursor:pointer}}
+.qhint{{font-family:'DM Sans',sans-serif;font-size:13px;color:var(--muted);margin:10px 0}}
+</style>
+<style>{quiz_css}</style>
+</head><body data-page="{qpid}">
+<header><div class="wrap"><div class="eyebrow">MODULE {n} · SBC · SUBSCRIPTION BOAT CLUB · AUCKLAND</div>
+<h1>Lesson {n}.8 — <em>{qtitle}</em></h1></div></header>
+<nav class="toc2"><a href="index.html">← Module map</a></nav>
+<main><div class="wrap"><section class="lesson">
+{quiz_sec}
+<p class="qhint" id="qhint">Pass the quiz (80%) to continue to the next module.</p>
+<button id="nextbtn" class="nextbtn" disabled onclick="window.__next && window.__next()">Continue »»</button>
+</section></div></main>
+<script>window.__next = function(){{ try {{ localStorage.setItem('sbc.done.{qpid}', '1'); }} catch (e) {{}} location.href = 'NEXT'; }};</script>
+<script src="{qb_name}"></script>
+</body></html>"""
+            with open(os.path.join(dist, qpid + ".html"), "w", encoding="utf-8") as fh:
+                fh.write(qdoc)
+            mmod["lessons"].append({"lesson": f"{n}.8", "title": qtitle,
+                                    "pages": [{"id": qpid, "title": qtitle, "video": None, "blocks": []}]})
+            page_no += 1
 
         manifest["modules"].append(mmod)
 
