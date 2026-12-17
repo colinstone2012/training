@@ -60,7 +60,7 @@ Status: LOADED = media exists (vid/ videos, img/ stills) and fills the slot; WAI
 - **M9N-01** — m9.html lesson 9.2 — `VIDEO - M9N-01 fuel dock fill on camera` — WAITING (new slot)
 - **M9N-02** — m9.html lesson 9.4 — `VIDEO - M9N-02 wash-down walkthrough` — WAITING (new slot)
 - **M9N-03** — m9.html lesson 9.5 — `VIDEO - M9N-03 check-out in the app` — WAITING (new slot)
-- **M9N-04** — m9.html lesson 9.3 — `VIDEO - M9N-04 docking approach and securing` — WAITING (new slot, added 17 Dec)
+- **M9N-04** — m9.html lesson 9.3 — `VIDEO - M9N-04 docking approach and securing` — LOADED (video; Drive file M9N-04.MP4, 17 Dec refresh)
 
 ## Status summary
 
@@ -134,3 +134,9 @@ Status: LOADED = media exists (vid/ videos, img/ stills) and fills the slot; WAI
 - NEW slot **M7N-05** — m7.html lesson 7.5 — `STILLS - M7N-05 caulerpa photos` — WAITING (added alongside the M7N-01 video slot).
 - NEW slot **M10-01** — m10.html lesson 10.0 — `VIDEO - M10-01 welcome to SBC` — WAITING (new Module 10 welcome/sign-off page).
 - Gated build now merges consecutive video slots onto one page and supports per-lesson one-page lessons (2.1, 6.6, 1.7); the watch-gate requires ALL videos on a page to be watched.
+
+## 17 Dec video refresh
+All 16 used-slot videos refreshed from Colin's Drive folder (link 1ALJwqv9…): 14
+landscape 720p H.264; M2-04 and M7-02 are portrait (phone takes). M1-03/06/07 and
+M2-03 are the new captioned takes. M1-01/02/10 + M2-04 came off Drive as .mov and
+were transcoded. Backups of the previous takes: /tmp/sbc-up/vid-backup/.
