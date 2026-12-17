@@ -28,9 +28,10 @@ it is always regenerated from the course, never hand-edited.
 `training.nzsbc.com`, `sbc-training.pages.dev` and per-deploy `*.pages.dev`
 preview hosts: logged-out requests 302 to Cloudflare Access on all of them,
 including the encoded-path probes (`/%2F`, `/vid%2F…`, `//…`, `/./…`,
-uppercase host); `/%2e%2e/%2e%2e` is rejected at the edge with **400** (no
-content served) — that has been the steady edge behaviour on every check since
-14 Dec 2026 and meets the probe's intent (nothing reaches origin). Latest full
+uppercase host). `/%2e%2e/%2e%2e` returns **400** — an exception to the 302
+expectation; it has returned the identical 400 on every check since 14 Dec
+2026 (including the 14 Dec green run) and serves no content, but it has not
+been verified where the rejection happens. Latest full
 re-check: **18 Dec 2026**, after the 18 Dec deploy (`9783a929` preview).
 **Authenticated checks (allowlisted staff login → watch-gate; non-allowlisted
 email rejected) were last verified 14 Dec 2026; the Access config has not
