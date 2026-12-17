@@ -24,10 +24,18 @@ it is always regenerated from the course, never hand-edited.
 
 ## Deploy: training.nzsbc.com via a dedicated Pages project + hostname Access (STAFF ONLY until green light)
 
-**Access status: NOT YET ENFORCED.** Files sit ready at `/var/www/training/` on
-the dev box (160 files, identical to `gated/dist`). On this stack there is no
-nginx — the gate is **Cloudflare Access at the edge**, and it must exist BEFORE
-the files are deployed.
+**Access status: ENFORCED (verified).** The gate is live at the edge on
+`training.nzsbc.com`, `sbc-training.pages.dev` and per-deploy `*.pages.dev`
+preview hosts: logged-out requests 302 to Cloudflare Access on all of them,
+including the encoded-path probes (`/%2F`, `/vid%2F…`, `//…`, `/./…`,
+uppercase host); `/%2e%2e/%2e%2e` is rejected at the edge with **400** (no
+content served) — that has been the steady edge behaviour on every check since
+14 Dec 2026 and meets the probe's intent (nothing reaches origin). Latest full
+re-check: **18 Dec 2026**, after the 18 Dec deploy (`9783a929` preview).
+**Authenticated checks (allowlisted staff login → watch-gate; non-allowlisted
+email rejected) were last verified 14 Dec 2026; the Access config has not
+changed since.** `/var/www/training/` on the dev box mirrors the deployed
+project (174 files after 18 Dec) and is refreshed by every deploy.
 
 Why a separate project (not `nzsbc-web/public/training/`): an Access app on
 the **whole hostname** has no path component to disguise (encoding, case,
