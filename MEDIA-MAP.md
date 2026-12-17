@@ -31,7 +31,7 @@ Status: LOADED = media exists (vid/ videos, img/ stills) and fills the slot; WAI
 - **M4-03** — m4.html lesson 4.5 — `VIDEO - M4-03 departing berth` — WAITING
 - **M4-04** — m4.html lesson 4.4 — `VIDEO - M4-04 marina transit` — WAITING
 - **M4-05** — m4.html lesson 4.3 — `VIDEO - M4-05 hold station` — WAITING
-- **M4-06a** — m4.html lesson 4.10 — `VIDEO - M4-06a berth approach` — WAITING
+- **M4-06a** — m4.html lesson 4.10 — `VIDEO - M4-06a berth approach` — LOADED (video; 17 Dec, Colin's Drive)
 - **M4-06b** — m4.html lesson 4.10 — `VIDEO - M4-06b securing` — WAITING
 - **M4-07** — m4.html lesson 4.9 — `VIDEO - M4-07 pontoon alongside` — WAITING
 - **M4-08** — m4.html lesson 4.6 — `VIDEO - M4-08 choppy-day run with trim demo` — WAITING
@@ -57,8 +57,8 @@ Status: LOADED = media exists (vid/ videos, img/ stills) and fills the slot; WAI
 - **M7N-03** — m7.html lesson 7.7 — `VIDEO - M7N-03 plotting a route on the SF545 plotter` — WAITING (new slot)
 - **M7N-04** — m7.html lesson 7.8 — `VIDEO - M7N-04 crew care on the water` — WAITING (new slot)
 - **M8N-01** — m8.html lesson 8.5 — `VIDEO - M8N-01 towing another boat, line and bridle` — WAITING (new slot)
-- **M9N-01** — m9.html lesson 9.2 — `VIDEO - M9N-01 fuel dock fill on camera` — WAITING (new slot)
-- **M9N-02** — m9.html lesson 9.4 — `VIDEO - M9N-02 wash-down walkthrough` — WAITING (new slot)
+- **M9N-01** — m9.html lesson 9.2 — `VIDEO - M9N-01 fuel dock fill on camera` — LOADED (video; 17 Dec, Colin's Drive)
+- **M9N-02** — REMOVED with lesson 9.4 (17 Dec — wash-down already covered by prior videos/content).
 - **M9N-03** — m9.html lesson 9.5 — `VIDEO - M9N-03 check-out in the app` — WAITING (new slot)
 - **M9N-04** — m9.html lesson 9.3 — `VIDEO - M9N-04 docking approach and securing` — LOADED (video; Drive file M9N-04.MP4, 17 Dec refresh)
 
