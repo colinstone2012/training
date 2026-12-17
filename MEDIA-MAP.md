@@ -59,7 +59,7 @@ Status: LOADED = media exists (vid/ videos, img/ stills) and fills the slot; WAI
 - **M8N-01** — m8.html lesson 8.5 — `VIDEO - M8N-01 towing another boat, line and bridle` — WAITING (new slot)
 - **M9N-01** — m9.html lesson 9.2 — `VIDEO - M9N-01 fuel dock fill on camera` — LOADED (video; 17 Dec, Colin's Drive)
 - **M9N-02** — REMOVED with lesson 9.4 (17 Dec — wash-down already covered by prior videos/content).
-- **M9N-03** — m9.html lesson 9.5 — `VIDEO - M9N-03 check-out in the app` — WAITING (new slot)
+- **M9N-03** — m9.html lesson 9.4 (check-out, renumbered 17 Dec) — `VIDEO - M9N-03 check-out in the app` — WAITING (new slot)
 - **M9N-04** — m9.html lesson 9.3 — `VIDEO - M9N-04 docking approach and securing` — LOADED (video; Drive file M9N-04.MP4, 17 Dec refresh)
 
 ## Status summary
