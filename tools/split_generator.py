@@ -32,14 +32,20 @@ from content_model import MODULE_FILES, parse_module, inline_runs, plain, decode
 
 GATE_JS = """
 (function () {
-  var v = document.querySelector('video[data-gate]');
+  var vs = Array.prototype.slice.call(document.querySelectorAll('video[data-gate]'));
   var btn = document.getElementById('nextbtn');
   var bar = document.getElementById('gatebar');
   var label = document.getElementById('gatelabel');
-  if (!v || !btn) { return; }
+  if (!vs.length || !btn) { return; }
   var KEY = 'sbc.cover.' + document.body.dataset.page;
-  var state = JSON.parse(localStorage.getItem(KEY) || '{"iv":[]}');
-  var lastPos = null;
+  var saved = null;
+  try { saved = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) {}
+  var ivs;
+  if (saved && saved.ivs && saved.ivs.length === vs.length) { ivs = saved.ivs; }
+  else if (saved && saved.iv && vs.length === 1) { ivs = [saved.iv]; }
+  else { ivs = vs.map(function () { return []; }); }
+  while (ivs.length < vs.length) { ivs.push([]); }
+  var lastPos = vs.map(function () { return null; });
   function merge(a, b) {
     // merge interval [b[0], b[1]] into sorted disjoint array a
     var iv = a.concat([b]).sort(function (x, y) { return x[0] - y[0]; });
@@ -51,14 +57,20 @@ GATE_JS = """
     }
     return out;
   }
-  function watched() {
+  function watched(i) {
     var s = 0;
-    for (var i = 0; i < state.iv.length; i++) { s += state.iv[i][1] - state.iv[i][0]; }
+    var iv = ivs[i], v = vs[i];
+    for (var k = 0; k < iv.length; k++) { s += iv[k][1] - iv[k][0]; }
     return Math.min(s, v.duration || 1e9);
   }
   function pct() {
-    if (!v.duration) return 0;
-    return Math.min(100, Math.round(100 * watched() / v.duration));
+    // every grouped video must be genuinely watched; the page opens at the worst one
+    var worst = 100;
+    for (var i = 0; i < vs.length; i++) {
+      if (!vs[i].duration) { return 0; }
+      worst = Math.min(worst, Math.min(100, Math.round(100 * watched(i) / vs[i].duration)));
+    }
+    return worst;
   }
   function render() {
     var p = pct();
@@ -68,17 +80,19 @@ GATE_JS = """
     btn.disabled = !unlocked;
     btn.classList.toggle('unlocked', unlocked);
   }
-  v.addEventListener('timeupdate', function () {
-    var t = v.currentTime;
-    if (lastPos !== null && t > lastPos && t - lastPos <= 2.0) {
-      // contiguous forward playback (2s gap threshold filters seek jumps)
-      state.iv = merge(state.iv, [lastPos, t]);
-    }
-    lastPos = t;
-    try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {}
-    render();
+  vs.forEach(function (v, i) {
+    v.addEventListener('timeupdate', function () {
+      var t = v.currentTime;
+      if (lastPos[i] !== null && t > lastPos[i] && t - lastPos[i] <= 2.0) {
+        // contiguous forward playback (2s gap threshold filters seek jumps)
+        ivs[i] = merge(ivs[i], [lastPos[i], t]);
+      }
+      lastPos[i] = t;
+      try { localStorage.setItem(KEY, JSON.stringify({ ivs: ivs })); } catch (e) {}
+      render();
+    });
+    v.addEventListener('seeked', function () { lastPos[i] = v.currentTime; });
   });
-  v.addEventListener('seeked', function () { lastPos = v.currentTime; });
   render();
 })();
 """
@@ -295,6 +309,7 @@ def main():
 
         for les in mod["lessons"]:
             lno = les["lesson_number"]
+            onepage = les.get("onepage", False)
             pages = []          # each: {"title":..., "blocks":[(kind, raw)]}
             cur = {"title": f"Lesson {lno} — {les['title']}", "blocks": []}
             first_para_done = False
@@ -307,7 +322,7 @@ def main():
 
             for kind, raw in les["tokens"]:
                 if kind == "p":
-                    if "of 9" in raw and "SBC Skipper ·" in raw:
+                    if re.search(r"of \d+", raw) and "SBC Skipper ·" in raw:
                         continue
                     t = plain(raw)
                     if not t:
@@ -318,15 +333,23 @@ def main():
                     else:
                         cur["blocks"].append(("p", raw))
                 elif kind == "slot":
-                    flush()
+                    # consecutive video slots share one page (e.g. 1.1's two
+                    # walkthrough videos, 1.2's engine videos, 4.10's berth pair);
+                    # a data-onepage lesson keeps every slot and h3 on one page
+                    if onepage or (cur["blocks"] and all(k == "slot" for k, _ in cur["blocks"])):
+                        pass
+                    else:
+                        flush()
                     sb_m = re.search(r'<span class="slot-body">([^<]*)</span>', raw)
-                    if sb_m:
+                    if sb_m and not cur["title"]:
                         cur["title"] = decode(sb_m.group(1)).replace("VIDEO - ", "").replace("STILLS - ", "").strip() or None
                     cur["blocks"].append(("slot", raw))
                     first_para_done = True
                 elif kind == "h3":
-                    flush()
-                    cur["title"] = plain(raw) or None
+                    if not onepage:
+                        flush()
+                    if not cur["title"]:
+                        cur["title"] = plain(raw) or None
                     cur["blocks"].append(("h3", raw))
                 elif kind in ("chevlist", "ul", "ol", "table", "check", "diagram",
                               "figure", "tilegrid", "svgdiagram"):

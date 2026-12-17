@@ -18,7 +18,7 @@ import html as htmlmod
 import json
 import re
 
-MODULE_FILES = [f"m{i}.html" for i in range(10)]
+MODULE_FILES = [f"m{i}.html" for i in range(11)]
 
 
 def decode(text):
@@ -139,7 +139,7 @@ def parse_module(path):
     mi = re.search(r'<div class="modintro">(.*?)</div>', html, re.S)
     if mi:
         paras = re.findall(r"<p[^>]*>(.*?)</p>", mi.group(1), re.S)
-        paras = [p for p in paras if "of 9" not in p or len(p) > 400]
+        paras = [p for p in paras if not re.search(r"of \d+", p) or len(p) > 400]
         intro = " ".join(paras)
 
     lessons = []
@@ -152,6 +152,7 @@ def parse_module(path):
         if cut >= 0:
             seg = seg[:cut]
         lessons.append({
+            "onepage": "data-onepage" in m.group(0),
             "lesson_number": m.group(2),
             "title": decode(m.group(3)).strip(),
             "mins": decode(m.group(4)).replace("≈", "").strip(),
