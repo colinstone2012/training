@@ -58,9 +58,9 @@ Status: LOADED = media exists (vid/ videos, img/ stills) and fills the slot; WAI
 - **M7N-04** — m7.html lesson 7.8 — `VIDEO - M7N-04 crew care on the water` — WAITING (new slot)
 - **M8N-01** — m8.html lesson 8.5 — `VIDEO - M8N-01 towing another boat, line and bridle` — WAITING (new slot)
 - **M9N-01** — m9.html lesson 9.2 — `VIDEO - M9N-01 fuel dock fill on camera` — LOADED (video; 17 Dec, Colin's Drive)
-- **M9N-02** — REMOVED with lesson 9.4 (17 Dec — wash-down already covered by prior videos/content).
+- **M9N-02** — m9.html lesson 9.3 (wash-down) — `VIDEO - M9N-02 wash-down walkthrough` — WAITING (lesson 9.4→9.3 swap 17 Dec: wash-down restored, Berthing removed).
 - **M9N-03** — m9.html lesson 9.4 (check-out, renumbered 17 Dec) — `VIDEO - M9N-03 check-out in the app` — WAITING (new slot)
-- **M9N-04** — m9.html lesson 9.3 — `VIDEO - M9N-04 docking approach and securing` — LOADED (video; Drive file M9N-04.MP4, 17 Dec refresh)
+- **M9N-04** — REMOVED with lesson 9.3 Berthing (17 Dec swap); docking video file kept in vid/ for reuse.
 
 ## Status summary
 
@@ -121,9 +121,9 @@ Status: LOADED = media exists (vid/ videos, img/ stills) and fills the slot; WAI
 - **M7N-04** — WAITING (new slot)
 - **M8N-01** — WAITING (new slot)
 - **M9N-01** — WAITING (new slot)
-- **M9N-02** — WAITING (new slot)
+- **M9N-02** — m9.html lesson 9.3 (wash-down) — `VIDEO - M9N-02 wash-down walkthrough` — WAITING (lesson 9.4→9.3 swap 17 Dec: wash-down restored, Berthing removed).
 - **M9N-03** — WAITING (new slot)
-- **M9N-04** — WAITING (new slot, added 17 Dec)
+- **M9N-04** — REMOVED with lesson 9.3 Berthing (17 Dec swap); docking video file kept in vid/ for reuse.
 ## 17 Dec restructure (PM3)
 - 2.9 limit maps use Colin's handbook JPGs from /root (source filenames:
   `handbook-open-limits.jpg`, `handbook-enclosed-westhaven-hmb.jpg`,
